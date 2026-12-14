@@ -61,4 +61,4 @@ You can [verify the results](#reproduce-the-analysis-without-fitting-models) usi
 
 The audio and annotations come from Olga Kazakevich and Elena Klyachko’s [Evenki DoReCo 2.0 dataset](https://doreco.huma-num.fr/languages/even1259) (2024, CC BY).
 
-Quinn Weisenfeld chose the five clip selection strategies and ran the comparison. The [report appendix](stage5/Evenki_final_report.pdf) describes how Gemini and Codex assisted with the project.
+Made using OpenAI Codex and Google Gemini
