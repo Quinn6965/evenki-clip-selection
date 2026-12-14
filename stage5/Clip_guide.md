@@ -23,4 +23,4 @@ The study replayed selections using existing Evenki DoReCo 2.0 annotations. In t
 
 The `uncertainty` and `hybrid` orders depend on models trained in earlier rounds. Keep the recorded order because scores change with the available choices. Blank scores indicate unused components. High uncertainty can reflect noise.
 
-At ten minutes, hybrid averaged 3.83 percentage points less uncommon-phone recall than balanced. The recognizer missed its held-out error target, so the [policy comparison](../STAGE4.md) is exploratory. Choose balanced for speaker coverage. No strategy guarantees better recovery of uncommon sounds.
+At ten minutes, hybrid averaged 3.83 percentage points less uncommon-phone recall than balanced. The recognizer missed its held-out error target, so the [policy comparison](../docs/STAGE4.md) is exploratory. Choose balanced for speaker coverage. No strategy guarantees better recovery of uncommon sounds.

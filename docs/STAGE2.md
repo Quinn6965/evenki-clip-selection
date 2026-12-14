@@ -8,7 +8,7 @@ The [Stage 2 protocol](PROJECT_PLAN.md#stage-2-qualification-protocol-frozen-dec
 
 The 40-channel XLS-R model cleared the 30% mean PER threshold. It beat the linear baseline three times, and its highest mean PER for an individual speaker was 32.52%, below the 50% limit. The log-Mel CNN also beat the linear model three times, but its pooled mean and all four speaker means exceeded the respective limits.
 
-Each cell below shows a percentage. The final column gives the arithmetic mean and sample standard deviation in percentage points. The nine fits used the same 1,327 training clips and 497 development excerpts. [Qualification decisions](runs/stage2_qualification/full_report/qualification.json) · [Per-run evidence](runs/stage2_qualification/full_report/development_scores.json) · [Reproduction commands](README.md#reproduce-stage-2-qualification)
+Each cell below shows a percentage. The final column gives the arithmetic mean and sample standard deviation in percentage points. The nine fits used the same 1,327 training clips and 497 development excerpts. [Qualification decisions](../runs/stage2_qualification/full_report/qualification.json) · [Per-run evidence](../runs/stage2_qualification/full_report/development_scores.json) · [Reproduction commands](../README.md#reproduce-stage-2-qualification)
 
 | Development metric and model | Seed 399 | Seed 400 | Seed 401 | Mean ± SD |
 | --- | ---: | ---: | ---: | ---: |
@@ -21,9 +21,9 @@ Each cell below shows a percentage. The final column gives the arithmetic mean a
 
 Relative to the log-Mel CNN, XLS-R reduced PER by 26.24, 25.86 and 26.65 percentage points (mean 26.25, SD 0.40) and increased uncommon recall by 19.62, 21.79 and 17.49 points (mean 19.63, SD 2.15). These comparisons concern features and models trained on the complete pool. They do not establish a benefit from ranking clips.
 
-![Training and development losses above development PER for all three XLS-R seeds](runs/stage2_qualification/full_report/xlsr.png)
+![Training and development losses above development PER for all three XLS-R seeds](../runs/stage2_qualification/full_report/xlsr.png)
 
-All three [XLS-R fits](runs/stage2_qualification/full_report/xlsr.png) showed rising development loss late in training. The development loss minima occurred at epochs 7, 5 and 8. PER selected epochs 7, 14 and 12. Log loss responds to the probability assigned to the reference, while a change in probabilities can leave a greedy prediction unchanged. The same distinction is visible in the [linear baseline](runs/stage2_qualification/full_report/linear.png) and [log-Mel CNN](runs/stage2_qualification/full_report/cnn.png) curves.
+All three [XLS-R fits](../runs/stage2_qualification/full_report/xlsr.png) showed rising development loss late in training. The development loss minima occurred at epochs 7, 5 and 8. PER selected epochs 7, 14 and 12. Log loss responds to the probability assigned to the reference, while a change in probabilities can leave a greedy prediction unchanged. The same distinction is visible in the [linear baseline](../runs/stage2_qualification/full_report/linear.png) and [log-Mel CNN](../runs/stage2_qualification/full_report/cnn.png) curves.
 
 ### How much does each speaker matter?
 
@@ -40,7 +40,7 @@ Omitting IIT raises mean recall from 40.42% to 47.29%. It also leaves just two e
 
 ### Which sounds remain difficult?
 
-XLS-R matched none of the nine `e` references in any seed, despite predicting `e` 1, 1 and 8 times. It matched only 0, 2 and 0 of 22 `@:` references. Conversely, it matched 30, 33 and 36 of 42 `n_j` references. The macro average hides this range. The [per-phone results](runs/stage2_qualification/full_report/development_scores.json) also include false positives.
+XLS-R matched none of the nine `e` references in any seed, despite predicting `e` 1, 1 and 8 times. It matched only 0, 2 and 0 of 22 `@:` references. Conversely, it matched 30, 33 and 36 of 42 `n_j` references. The macro average hides this range. The [per-phone results](../runs/stage2_qualification/full_report/development_scores.json) also include false positives.
 
 The exploratory long-vowel finding did **not** repeat consistently. Out of 95 long `a:` tokens, XLS-R correctly matched 25, 36 and 27, compared with 2, 4 and 10 for the log-Mel CNN. XLS-R shortened 50, 37 and 52 to `a`, compared with 57, 54 and 37. The direction of that substitution difference changed across seeds. The earlier seed 398 remains an example of a possible trade-off, with no evidence here of a consistent penalty for XLS-R.
 
@@ -72,11 +72,11 @@ At three minutes the recognizer emitted only 921 tokens for 5,560 references and
 
 Five of the nine uncommon classes had a match at ten minutes. The model recovered 14 of 20 `s_j`, 16 of 34 `s`, 22 of 42 `p`, 3 of 37 `G` and 2 of 42 `n_j`. It missed all examples of `f`, `e`, `@:` and `e:` despite seeing training examples of all four. Giving each class equal weight yields 20.26% recall. Dividing 57 by 241 instead would weight individual tokens and give 23.65%.
 
-![Losses, PER and selected checkpoints for both seed-402 fits](runs/stage2_qualification/pilot_report/pilot.png)
+![Losses, PER and selected checkpoints for both seed-402 fits](../runs/stage2_qualification/pilot_report/pilot.png)
 
 **What the pilot supports.** A larger balanced sample produced measurable uncommon-phone recognition for this draw. There is only one draw. With batches of eight and the same epoch cap, the 73 and 247 excerpts also give 10 and 31 optimizer updates per epoch respectively. The effect of added audio cannot be separated from the effect of extra updates here. The weak starter makes the first uncertainty ranking a particular concern. Before committing to a replay, inspect the distribution of blank probabilities and the spread of uncertainty scores on public audio. Keep the ranking blind to unrevealed annotations.
 
-[Pilot scores and per-phone errors](runs/stage2_qualification/pilot_report/pilot.json) · [Three-minute clips](runs/stage2_qualification/full_report/clips_3m.txt) · [Ten-minute clips](runs/stage2_qualification/full_report/clips_10m.txt)
+[Pilot scores and per-phone errors](../runs/stage2_qualification/pilot_report/pilot.json) · [Three-minute clips](../runs/stage2_qualification/full_report/clips_3m.txt) · [Ten-minute clips](../runs/stage2_qualification/full_report/clips_10m.txt)
 
 ## What one prediction means
 
@@ -95,9 +95,9 @@ P(y\mid x)=\sum_{\pi:B(\pi)=y}\prod_{t=1}^T p_{t,\pi_t},
 \qquad \ell(x,y)=-\frac{\log P(y\mid x)}{U}.
 $$
 
-The product assumes path positions are conditionally independent given the input. Features at nearby positions can still share acoustic context. The [training loss](evenki/model.py) averages these normalized losses over feasible excerpts. The decoder takes the largest logit at each frame and collapses the path. This greedy choice can miss the most probable sequence because several paths can contribute to the same sequence.
+The product assumes path positions are conditionally independent given the input. Features at nearby positions can still share acoustic context. The [training loss](../evenki/model.py) averages these normalized losses over feasible excerpts. The decoder takes the largest logit at each frame and collapses the path. This greedy choice can miss the most probable sequence because several paths can contribute to the same sequence.
 
-**Hand check.** For two frames with uniform probabilities, a single target `a` has three possible paths. They are `a a`, `a blank` and `blank a`. The probability is $3/42^2$. In contrast, two consecutive target `a` phones need a separating blank, hence at least three frames. This calculation is in [the CTC tests](tests/test_model.py).
+**Hand check.** For two frames with uniform probabilities, a single target `a` has three possible paths. They are `a a`, `a blank` and `blank a`. The probability is $3/42^2$. In contrast, two consecutive target `a` phones need a separating blank, hence at least three frames. This calculation is in [the CTC tests](../tests/test_model.py).
 
 ## What the convolution sees
 
@@ -109,7 +109,7 @@ $$
 
 For log-Mels an interior output can therefore depend on $25+32(10)=345$ ms of waveform. A residual block adds a learned correction to its input before the final ReLU. The skip path keeps information from closer frames available as well. These calculations use Lectures 13 and 14.
 
-The transfer model uses a frozen [XLS-R encoder](https://arxiv.org/abs/2111.09296) and learns a projection with $(1024+1)40=41{,}000$ parameters. The resulting head has 1,284,434 trainable parameters, compared with 1,243,434 in the log-Mel CNN. [Interpolation](evenki/xlsr.py) places the projected vectors on the same 10 ms grid. The CNN still sees 33 feature positions, but each XLS-R vector can already depend on the wider excerpt. The comparison changes pretraining, feature representation, context and projection together. It cannot isolate a causal effect of any one of them.
+The transfer model uses a frozen [XLS-R encoder](https://arxiv.org/abs/2111.09296) and learns a projection with $(1024+1)40=41{,}000$ parameters. The resulting head has 1,284,434 trainable parameters, compared with 1,243,434 in the log-Mel CNN. [Interpolation](../evenki/xlsr.py) places the projected vectors on the same 10 ms grid. The CNN still sees 33 feature positions, but each XLS-R vector can already depend on the wider excerpt. The comparison changes pretraining, feature representation, context and projection together. It cannot isolate a causal effect of any one of them.
 
 ## Training and checkpoint choice
 
@@ -120,13 +120,13 @@ $$
 \eta\frac{\hat m_t}{\sqrt{\hat v_t}+\epsilon}.
 $$
 
-Here $\eta=0.0003$ and $\lambda=0.01$. Weight decay acts separately from the adaptive gradient step. The frozen encoder receives no updates. The [trainer](evenki/train.py) logs the mean training loss as the weights change during an epoch and the development loss at its end. Lectures 11 and 12 explain the gradient and training dynamics.
+Here $\eta=0.0003$ and $\lambda=0.01$. Weight decay acts separately from the adaptive gradient step. The frozen encoder receives no updates. The [trainer](../evenki/train.py) logs the mean training loss as the weights change during an epoch and the development loss at its end. Lectures 11 and 12 explain the gradient and training dynamics.
 
-The exploratory seed 398 illustrates why we record both losses and the error rate. Between epochs 9 and 18, [XLS-R training loss](runs/stage2_full_pool_xlsr_e18/history.json) fell from 0.587 to 0.176 while development loss rose from 1.116 to 1.815. Development PER rose from 29.77% to 31.01%. This pattern is consistent with overfitting. We keep the earliest epoch with the lowest development PER within 18 epochs for every architecture.
+The exploratory seed 398 illustrates why we record both losses and the error rate. Between epochs 9 and 18, [XLS-R training loss](../runs/stage2_full_pool_xlsr_e18/history.json) fell from 0.587 to 0.176 while development loss rose from 1.116 to 1.815. Development PER rose from 29.77% to 31.01%. This pattern is consistent with overfitting. We keep the earliest epoch with the lowest development PER within 18 epochs for every architecture.
 
 ## Why two metrics can disagree
 
-The [scorer](evenki/sequence.py) uses one minimum-edit alignment per excerpt. Its tie order is match, substitution, deletion, insertion. Alignments with identical edit costs can assign different matches to individual phones, so the order matters for recall.
+The [scorer](../evenki/sequence.py) uses one minimum-edit alignment per excerpt. Its tie order is match, substitution, deletion, insertion. Alignments with identical edit costs can assign different matches to individual phones, so the order matters for recall.
 
 $$
 \mathrm{PER}=\frac{\sum_i(S_i+D_i+I_i)}{\sum_i N_i},
@@ -136,7 +136,7 @@ $$
 
 Here $S_i,D_i,I_i$ count substitutions, deletions and insertions. $N_i$ is the number of reference phones in excerpt $i$. Even an empty prediction contributes all its deletions. Excess insertions can push PER above 100%. For each supported uncommon class $c$, $M_c$ counts exact matches and $N_c$ counts reference occurrences. Insertions can create false positives without directly lowering recall.
 
-**Hand check.** One match among three `p` references and one among one `f` reference give a pooled recall of $2/4=50\%$. Giving both classes the same weight gives $(1/3+1)/2=66.67\%$. In the real development data, the nine selected classes account for just 241 of 5,560 tokens (4.33%). A large overall gain can coexist with a missed contrast. For example, [seed 398](runs/stage2_full_pool_e18_comparison/comparison.json) produced 61 long-to-short `a:` to `a` substitutions with XLS-R versus 32 with log-Mels, even as pooled PER decreased. This vowel contrast is a separate diagnostic outside the nine uncommon classes.
+**Hand check.** One match among three `p` references and one among one `f` reference give a pooled recall of $2/4=50\%$. Giving both classes the same weight gives $(1/3+1)/2=66.67\%$. In the real development data, the nine selected classes account for just 241 of 5,560 tokens (4.33%). A large overall gain can coexist with a missed contrast. For example, [seed 398](../runs/stage2_full_pool_e18_comparison/comparison.json) produced 61 long-to-short `a:` to `a` substitutions with XLS-R versus 32 with log-Mels, even as pooled PER decreased. This vowel contrast is a separate diagnostic outside the nine uncommon classes.
 
 ## What the uncertainty measures
 
@@ -148,4 +148,4 @@ The proposed replay uses entropy $H(p)=-\sum_k p_k\log p_k$ as a measure of unce
 
 ## Sources and scope
 
-The data come from Kazakevich and Klyachko's [Evenki DoReCo 2.0 release](https://doreco.huma-num.fr/languages/even1259), CC BY. The annotation budget charges the full duration of every selected clip, including quiet or unlabelled portions. It measures audio minutes. Time saved by a human transcriber would require a separate study. The [course notebooks](archive/lecture%20notes/) supply the mathematics of evaluation, classification, optimization and convolution. The sequence objective follows Graves et al. (2006) and the transfer encoder follows Babu et al. (2021), linked above. Codex assisted with implementation, verification and drafting these notes.
+The data come from Kazakevich and Klyachko's [Evenki DoReCo 2.0 release](https://doreco.huma-num.fr/languages/even1259), CC BY. The annotation budget charges the full duration of every selected clip, including quiet or unlabelled portions. It measures audio minutes. Time saved by a human transcriber would require a separate study. The local course notebooks supply the mathematics of evaluation, classification, optimization and convolution. The sequence objective follows Graves et al. (2006) and the transfer encoder follows Babu et al. (2021), linked above. Codex assisted with implementation, verification and drafting these notes.

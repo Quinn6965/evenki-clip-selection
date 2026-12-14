@@ -4,7 +4,7 @@
 
 **The policy results are exploratory.** Full-pool XLS-R averaged 33.82% phone error rate (PER) on the five held-out speakers, exceeding the frozen 30% limit. The [protocol](PROJECT_PLAN.md#stage-3-replay-design-for-review) required all three recognition criteria to pass. The original comparison, speakers, checkpoints and thresholds stayed fixed.
 
-[All 57 scores and training exposures](runs/stage4/scores.csv) · [Means, sample SDs and counts](runs/stage4/summary.json) · [Experiment record](EXPERIMENT_LOG.md#stage-4-held-out-evaluation-december-13-2026)
+[All 57 scores and training exposures](../runs/stage4/scores.csv) · [Means, sample SDs and counts](../runs/stage4/summary.json) · [Experiment record](EXPERIMENT_LOG.md#stage-4-held-out-evaluation-december-13-2026)
 
 ## What the scores measure
 
@@ -16,7 +16,7 @@ Each model decoded the same **824 excerpts** from eight recordings, including 20
 
 ## Full-pool recognition check
 
-The [development-selected checkpoints](runs/stage4/checkpoints.json) came from training on all 1,327 eligible clips for each model and seed below. Values are percentages. SDs are in percentage points.
+The [development-selected checkpoints](../runs/stage4/checkpoints.json) came from training on all 1,327 eligible clips for each model and seed below. Values are percentages. SDs are in percentage points.
 
 | Metric and recognizer | 399 | 400 | 401 | Mean ± SD |
 | --- | ---: | ---: | ---: | ---: |
@@ -41,7 +41,7 @@ Each seed started both policies with the same 36 clips. Each ten-minute model us
 | **Mean** | **47.40%** | **48.26%** | **19.11%** | **15.28%** | **−3.83** |
 | Sample SD (points) | 1.55 | 3.36 | 5.52 | 3.87 | 8.24 |
 
-Across the three ten-minute selections, 55 of 360 hybrid purchases and 29 of 360 balanced purchases yielded no usable excerpt. At the same 600 seconds of purchased audio per fit, hybrid averaged **209.2 seconds** of supervised excerpts and balanced **228.0 seconds**. The [training records](runs/stage3_full/replay.json) show a difference in available supervision. They cannot establish whether noise or the amount of supervision caused the recall gap.
+Across the three ten-minute selections, 55 of 360 hybrid purchases and 29 of 360 balanced purchases yielded no usable excerpt. At the same 600 seconds of purchased audio per fit, hybrid averaged **209.2 seconds** of supervised excerpts and balanced **228.0 seconds**. The [training records](../runs/stage3_full/replay.json) show a difference in available supervision. They cannot establish whether noise or the amount of supervision caused the recall gap.
 
 ## All five policies
 
@@ -73,7 +73,7 @@ Omitting VIU reverses the sign of the mean difference to **+0.77 points**. This 
 
 ## Which phones contributed?
 
-Reference counts are for one evaluation. Each results column gives **matches / false positives** summed over three seeds on those same references. A false positive is a prediction of that phone without an aligned match. The [summary](runs/stage4/summary.json) includes every phone for every fit.
+Reference counts are for one evaluation. Each results column gives **matches / false positives** summed over three seeds on those same references. A false positive is a prediction of that phone without an aligned match. The [summary](../runs/stage4/summary.json) includes every phone for every fit.
 
 | Phone | References | Full-pool XLS-R | Balanced 10 min | Hybrid 10 min |
 | --- | ---: | ---: | ---: | ---: |
@@ -95,6 +95,6 @@ Of 107 reference `a:` tokens evaluated three times, full-pool XLS-R substituted 
 
 ## Interpretation and reproducibility
 
-The five speakers were held out of training, model selection and acquisition in this restart. The [archived experiment](archive/experiments/DESIGN.md) previously evaluated these speakers with supplied phone boundaries. That prior exposure limits the independence of this test within the wider project. Three seeds on five speakers from one language give limited evidence about other speakers or languages.
+The five speakers were held out of training, model selection and acquisition in this restart. The [archived experiment](../archive/experiments/DESIGN.md) previously evaluated these speakers with supplied phone boundaries. That prior exposure limits the independence of this test within the wider project. Three seeds on five speakers from one language give limited evidence about other speakers or languages.
 
-The [verification command](README.md#check-the-stage-4-evaluation) rebuilds the scores from [saved predictions](runs/stage4/predictions) without another model pass. The data come from Olga Kazakevich and Elena Klyachko's Evenki DoReCo 2.0 release, licensed CC BY. [Test manifest](data/ctc_test_v1/manifest.json) · [Coverage audit](data/ctc_test_v1/audit.json) · [Implementation and AI assistance](EXPERIMENT_LOG.md#stage-4-held-out-evaluation-december-13-2026)
+The [verification command](../README.md#check-the-stage-4-evaluation) rebuilds the scores from [saved predictions](../runs/stage4/predictions) without another model pass. The data come from Olga Kazakevich and Elena Klyachko's Evenki DoReCo 2.0 release, licensed CC BY. [Test manifest](../data/ctc_test_v1/manifest.json) · [Coverage audit](../data/ctc_test_v1/audit.json) · [Implementation and AI assistance](EXPERIMENT_LOG.md#stage-4-held-out-evaluation-december-13-2026)

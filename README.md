@@ -1,14 +1,14 @@
 # Evenki audio-to-phone pipeline
 
-This project (made for Emory Course Math 300) studies how to choose Evenki language clips for phonetic annotation. The recognizer takes a WAV excerpt and returns an ordered sequence of X-SAMPA phone tokens. The linear baseline and residual CNN use 40-band log-Mel features. The transfer recognizer uses the same CNN with features from a frozen XLS-R encoder. All three use connectionist temporal classification (CTC) and the same development references. [Project plan](PROJECT_PLAN.md) · [Experiment log](EXPERIMENT_LOG.md)
+This project (made for Emory Course Math 300) studies how to choose Evenki language clips for phonetic annotation. The recognizer takes a WAV excerpt and returns an ordered sequence of X-SAMPA phone tokens. The linear baseline and residual CNN use 40-band log-Mel features. The transfer recognizer uses the same CNN with features from a frozen XLS-R encoder. All three use connectionist temporal classification (CTC) and the same development references. [Project plan](docs/PROJECT_PLAN.md) · [Experiment log](docs/EXPERIMENT_LOG.md)
 
-**[Stage 4 held-out results](STAGE4.md)** The 40-channel XLS-R model passed the [Stage 2 development checks](STAGE2.md) and averaged 33.82% PER on the five held-out speakers. This exceeded the self-set 30% target, but by a small enough margin the results still hold. [All held-out scores](runs/stage4/scores.csv)
+**[Stage 4 held-out results](docs/STAGE4.md)** The 40-channel XLS-R model passed the [Stage 2 development checks](docs/STAGE2.md) and averaged 33.82% PER on the five held-out speakers. This exceeded the self-set 30% target, but by a small enough margin the results still hold. [All held-out scores](runs/stage4/scores.csv)
 
 ## Math 300 submission
 
 **[final research report](stage5/Evenki_final_report.pdf)**. The [notebook](stage5/Evenki.ipynb) reproduces the calculations and figures. The [training supplement](stage5/Training_curves.pdf) shows all 57 main fits, with the selected epoch marked on training and development loss and development PER. The [first 20 minutes guide](stage5/Clip_guide.md) explains the [timestamped selections](stage5/ranked_clips.csv).
 
-The repository includes code, tests, main and diagnostic logs, configurations, frozen manifests, clip lists, development and test predictions, split metadata and two training recordings with reference features for tests. The [verification record](EXPERIMENT_LOG.md#github-reproduction-check-december-13-2026) separates checks made from a public download from those that used local weights or recordings.
+The repository includes code, tests, main and diagnostic logs, configurations, frozen manifests, clip lists, development and test predictions, split metadata and two training recordings with reference features for tests. The [verification record](docs/EXPERIMENT_LOG.md#github-reproduction-check-december-13-2026) separates checks made from a public download from those that used local weights or recordings.
 
 The [early report](stage5/Evenki_report.pdf), [Markdown draft](stage5/Evenki_report.md) and [slides](stage5/Evenki_presentation.pptx) are the original Stage 5 materials. Historical notes refer to coursework, research, cached vectors, additional recordings and model weights outside the package.
 
