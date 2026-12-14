@@ -8,7 +8,9 @@ This Math 300 project studies how to choose Evenki clips for phonetic annotation
 
 **Start with the [final research report](stage5/Evenki_final_report.pdf)** or its [LaTeX source](stage5/Evenki_final_report.tex). The [notebook](stage5/Evenki.ipynb) reproduces the calculations and figures. The [training supplement](stage5/Training_curves.pdf) shows all 57 main fits, with the selected epoch marked on training and development loss and development PER. The [first 20 minutes guide](stage5/Clip_guide.md) explains the [timestamped selections](stage5/ranked_clips.csv).
 
-The repository includes code, tests, main and diagnostic logs, configurations, frozen manifests, clip lists, development and test predictions, split metadata and two training recordings with reference features for tests. Configuration and acquisition paths omit the original machine's project directory. Measurements and data files are unchanged. Some historical notes link to coursework, research, cached vectors, additional recordings and model weights outside the package. The [early report](stage5/Evenki_report.pdf), [Markdown draft](stage5/Evenki_report.md) and [slides](stage5/Evenki_presentation.pptx) are the original Stage 5 materials.
+The repository includes code, tests, main and diagnostic logs, configurations, frozen manifests, clip lists, development and test predictions, split metadata and two training recordings with reference features for tests. Configuration and acquisition paths omit the original machine's project directory. Measurements and data files are unchanged. The [verification record](EXPERIMENT_LOG.md#github-reproduction-check-december-13-2026) separates checks made from a public download from those that used local weights or recordings.
+
+The [early report](stage5/Evenki_report.pdf), [Markdown draft](stage5/Evenki_report.md) and [slides](stage5/Evenki_presentation.pptx) are the original Stage 5 materials. Historical notes refer to coursework, research, cached vectors, additional recordings and model weights outside the package.
 
 ### Reproduce the analysis without fitting models
 
@@ -176,7 +178,7 @@ The command below uses the local weights at `data/pretrained/wav2vec2_xlsr_300m.
 
 `public.npy` follows `public_ids.json` in the same directory. It holds only whole-clip float32 XLS-R vectors. The trainer extracts its own supervised features separately. The full public array requires about 1.26 GiB. Each invocation builds its own cache and refuses to overwrite a previous run.
 
-**Comparative replay.** The student ran the full five-policy curves with paired seeds 403–405 in [runs/stage3_full](runs/stage3_full/replay.json). This produced 48 unique checkpoints, including one shared starter per seed. The following optional reproduction uses a fresh destination and leaves the registered checkpoints intact.
+**Comparative replay.** The student ran the full five-policy curves with paired seeds 403–405 in [runs/stage3_full](runs/stage3_full/replay.json). This produced 48 unique checkpoints, including one shared starter per seed. The full replay trains its own starters and runs independently of the pilot checkpoint. It requires the corpus and pretrained XLS-R weights. The following optional reproduction uses a fresh destination and leaves the registered checkpoints intact.
 
 ```powershell
 & $coursePython -B -u -m evenki.stage3 full runs/stage3_reproduction
@@ -190,7 +192,11 @@ Use `report` to recompute all scores and compare them with the saved summary. It
 
 ```powershell
 & $coursePython -B -m evenki.stage4 report
-# Only with the original checkpoints and full inputs available locally
+```
+
+Only run the following command with the original checkpoints and full inputs available locally.
+
+```powershell
 & $coursePython -B -m evenki.stage4 check
 ```
 

@@ -10,6 +10,7 @@ __pycache__/
 /data/pretrained/
 /runs/*/public.npy
 /archive/data/source/
+/archive/data/audio/*.wav
 
 # LaTeX build logs
 *.aux
