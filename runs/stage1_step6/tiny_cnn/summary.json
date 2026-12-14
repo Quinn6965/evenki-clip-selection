@@ -1,0 +1,451 @@
+{
+  "purpose": "training-only tiny learning check",
+  "manifest_version": "ctc_v1",
+  "clip_id": "doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LO2@0",
+  "model": "cnn",
+  "seed": 398,
+  "torch_threads": 2,
+  "torch_version": "2.11.0+cpu",
+  "optimizer": "AdamW",
+  "learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "update_cap": 120,
+  "updates": 58,
+  "initial_loss": 24.237916946411133,
+  "final_loss": 1.4258955717086792,
+  "passed": true,
+  "history": [
+    {
+      "update": 0,
+      "loss": 24.237916946411133,
+      "exact_matches": 0
+    },
+    {
+      "update": 1,
+      "loss": 21.605867385864258,
+      "exact_matches": 0
+    },
+    {
+      "update": 2,
+      "loss": 18.269859313964844,
+      "exact_matches": 0
+    },
+    {
+      "update": 3,
+      "loss": 14.165592193603516,
+      "exact_matches": 0
+    },
+    {
+      "update": 4,
+      "loss": 9.42054557800293,
+      "exact_matches": 0
+    },
+    {
+      "update": 5,
+      "loss": 5.184252738952637,
+      "exact_matches": 0
+    },
+    {
+      "update": 6,
+      "loss": 3.712712049484253,
+      "exact_matches": 0
+    },
+    {
+      "update": 7,
+      "loss": 4.750050067901611,
+      "exact_matches": 0
+    },
+    {
+      "update": 8,
+      "loss": 5.91724157333374,
+      "exact_matches": 0
+    },
+    {
+      "update": 9,
+      "loss": 6.379753112792969,
+      "exact_matches": 0
+    },
+    {
+      "update": 10,
+      "loss": 6.175695419311523,
+      "exact_matches": 0
+    },
+    {
+      "update": 11,
+      "loss": 5.548053741455078,
+      "exact_matches": 0
+    },
+    {
+      "update": 12,
+      "loss": 4.747072219848633,
+      "exact_matches": 0
+    },
+    {
+      "update": 13,
+      "loss": 3.979583263397217,
+      "exact_matches": 0
+    },
+    {
+      "update": 14,
+      "loss": 3.400705337524414,
+      "exact_matches": 0
+    },
+    {
+      "update": 15,
+      "loss": 3.1066203117370605,
+      "exact_matches": 0
+    },
+    {
+      "update": 16,
+      "loss": 3.0972752571105957,
+      "exact_matches": 0
+    },
+    {
+      "update": 17,
+      "loss": 3.266918659210205,
+      "exact_matches": 0
+    },
+    {
+      "update": 18,
+      "loss": 3.4617929458618164,
+      "exact_matches": 0
+    },
+    {
+      "update": 19,
+      "loss": 3.562291145324707,
+      "exact_matches": 0
+    },
+    {
+      "update": 20,
+      "loss": 3.521583080291748,
+      "exact_matches": 0
+    },
+    {
+      "update": 21,
+      "loss": 3.359234571456909,
+      "exact_matches": 0
+    },
+    {
+      "update": 22,
+      "loss": 3.13234806060791,
+      "exact_matches": 0
+    },
+    {
+      "update": 23,
+      "loss": 2.9071412086486816,
+      "exact_matches": 0
+    },
+    {
+      "update": 24,
+      "loss": 2.7357888221740723,
+      "exact_matches": 0
+    },
+    {
+      "update": 25,
+      "loss": 2.6422526836395264,
+      "exact_matches": 0
+    },
+    {
+      "update": 26,
+      "loss": 2.6193339824676514,
+      "exact_matches": 0
+    },
+    {
+      "update": 27,
+      "loss": 2.6358284950256348,
+      "exact_matches": 0
+    },
+    {
+      "update": 28,
+      "loss": 2.6543469429016113,
+      "exact_matches": 0
+    },
+    {
+      "update": 29,
+      "loss": 2.648453712463379,
+      "exact_matches": 0
+    },
+    {
+      "update": 30,
+      "loss": 2.607928514480591,
+      "exact_matches": 0
+    },
+    {
+      "update": 31,
+      "loss": 2.5367462635040283,
+      "exact_matches": 0
+    },
+    {
+      "update": 32,
+      "loss": 2.4468555450439453,
+      "exact_matches": 0
+    },
+    {
+      "update": 33,
+      "loss": 2.3548057079315186,
+      "exact_matches": 0
+    },
+    {
+      "update": 34,
+      "loss": 2.27626895904541,
+      "exact_matches": 0
+    },
+    {
+      "update": 35,
+      "loss": 2.2221086025238037,
+      "exact_matches": 0
+    },
+    {
+      "update": 36,
+      "loss": 2.1931276321411133,
+      "exact_matches": 0
+    },
+    {
+      "update": 37,
+      "loss": 2.1791582107543945,
+      "exact_matches": 0
+    },
+    {
+      "update": 38,
+      "loss": 2.164421558380127,
+      "exact_matches": 0
+    },
+    {
+      "update": 39,
+      "loss": 2.136162757873535,
+      "exact_matches": 0
+    },
+    {
+      "update": 40,
+      "loss": 2.0913169384002686,
+      "exact_matches": 0
+    },
+    {
+      "update": 41,
+      "loss": 2.0363388061523438,
+      "exact_matches": 0
+    },
+    {
+      "update": 42,
+      "loss": 1.9812155961990356,
+      "exact_matches": 0
+    },
+    {
+      "update": 43,
+      "loss": 1.9337317943572998,
+      "exact_matches": 0
+    },
+    {
+      "update": 44,
+      "loss": 1.8962651491165161,
+      "exact_matches": 0
+    },
+    {
+      "update": 45,
+      "loss": 1.8666119575500488,
+      "exact_matches": 0
+    },
+    {
+      "update": 46,
+      "loss": 1.8396360874176025,
+      "exact_matches": 0
+    },
+    {
+      "update": 47,
+      "loss": 1.8107565641403198,
+      "exact_matches": 0
+    },
+    {
+      "update": 48,
+      "loss": 1.776995301246643,
+      "exact_matches": 0
+    },
+    {
+      "update": 49,
+      "loss": 1.738210916519165,
+      "exact_matches": 0
+    },
+    {
+      "update": 50,
+      "loss": 1.6966516971588135,
+      "exact_matches": 0
+    },
+    {
+      "update": 51,
+      "loss": 1.655611515045166,
+      "exact_matches": 0
+    },
+    {
+      "update": 52,
+      "loss": 1.6187511682510376,
+      "exact_matches": 0
+    },
+    {
+      "update": 53,
+      "loss": 1.5874106884002686,
+      "exact_matches": 0
+    },
+    {
+      "update": 54,
+      "loss": 1.559385061264038,
+      "exact_matches": 0
+    },
+    {
+      "update": 55,
+      "loss": 1.5306223630905151,
+      "exact_matches": 0
+    },
+    {
+      "update": 56,
+      "loss": 1.498201608657837,
+      "exact_matches": 0
+    },
+    {
+      "update": 57,
+      "loss": 1.462454080581665,
+      "exact_matches": 0
+    },
+    {
+      "update": 58,
+      "loss": 1.4258955717086792,
+      "exact_matches": 1
+    }
+  ],
+  "excerpts": [
+    {
+      "span_id": "doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LO2@0/even1259_w000002",
+      "start_sample": 39200,
+      "end_sample": 43360,
+      "frames": 24,
+      "reference": [
+        "a",
+        "m",
+        "i:"
+      ],
+      "initial_prediction": [
+        "o:",
+        "S_j",
+        "t_j",
+        "S_j",
+        "l_j",
+        "n",
+        "l_j",
+        "i",
+        "@:",
+        "N",
+        "i",
+        "l_j"
+      ],
+      "final_prediction": [
+        "a",
+        "m",
+        "i:"
+      ],
+      "new_exact_match": true
+    },
+    {
+      "span_id": "doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LO2@0/even1259_w000005",
+      "start_sample": 48800,
+      "end_sample": 73152,
+      "frames": 150,
+      "reference": [
+        "m",
+        "i",
+        "n",
+        "@",
+        "t",
+        "@",
+        "r",
+        "u:",
+        "t",
+        "t",
+        "a",
+        "n",
+        "g",
+        "u",
+        "l",
+        "@",
+        "l",
+        "d",
+        "u",
+        "l",
+        "o:"
+      ],
+      "initial_prediction": [
+        "i",
+        "l_j",
+        "S_j",
+        "j",
+        "t_j",
+        "S_j",
+        "l_j",
+        "n",
+        "S_j",
+        "g",
+        "e",
+        "l_j",
+        "i",
+        "l_j",
+        "o:",
+        "S_j",
+        "o:",
+        "t_j",
+        "l_j",
+        "n",
+        "Z",
+        "l_j",
+        "i",
+        "l_j",
+        "o:",
+        "t_j",
+        "n",
+        "S_j",
+        "l_j",
+        "S_j",
+        "l_j",
+        "i",
+        "l_j",
+        "i",
+        "S_j",
+        "i",
+        "S_j",
+        "g",
+        "l_j",
+        "S_j",
+        "i",
+        "S_j",
+        "tS",
+        "l_j",
+        "S_j",
+        "g",
+        "S_j",
+        "g",
+        "S_j",
+        "@:",
+        "l_j",
+        "i",
+        "l_j",
+        "@:",
+        "S_j",
+        "i",
+        "s_j",
+        "l_j",
+        "S_j",
+        "l_j",
+        "Z",
+        "S_j",
+        "n",
+        "S_j",
+        "s_j",
+        "Z",
+        "s_j",
+        "Z",
+        "w",
+        "e"
+      ],
+      "final_prediction": [],
+      "new_exact_match": false
+    }
+  ],
+  "runtime_seconds": 8.576316499998939
+}

@@ -1,0 +1,31 @@
+{
+  "train": [
+    "even1259_GNK",
+    "even1259_AIP",
+    "even1259_MDT",
+    "even1259_AVN",
+    "even1259_RIB",
+    "even1259_LAY",
+    "even1259_PIM",
+    "even1259_SMA",
+    "even1259_VNS",
+    "even1259_SDB",
+    "even1259_ADC",
+    "even1259_VNU",
+    "even1259_MDL",
+    "even1259_VKY"
+  ],
+  "dev": [
+    "even1259_MDK",
+    "even1259_DMK",
+    "even1259_IIT",
+    "even1259_GKL"
+  ],
+  "test": [
+    "even1259_VIU",
+    "even1259_DAK",
+    "even1259_TAB",
+    "even1259_VPU",
+    "even1259_GPB"
+  ]
+}

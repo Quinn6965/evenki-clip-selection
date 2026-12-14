@@ -1,0 +1,3348 @@
+{
+  "cnn": [
+    {
+      "best_dev_per": 0.5597122302158274,
+      "best_epoch": 16,
+      "data_setup_seconds": 42.2431945999997,
+      "empty_excerpts": 2,
+      "exact_excerpts": 10,
+      "long_a": {
+        "matches": 2,
+        "references": 95,
+        "substituted_with_short_a": 57
+      },
+      "per_phone": {
+        "@": {
+          "matches": 264,
+          "predictions": 590,
+          "references": 572
+        },
+        "@:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 22
+        },
+        "G": {
+          "matches": 6,
+          "predictions": 21,
+          "references": 37
+        },
+        "N": {
+          "matches": 31,
+          "predictions": 57,
+          "references": 161
+        },
+        "S": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 3
+        },
+        "Z": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "a": {
+          "matches": 271,
+          "predictions": 490,
+          "references": 502
+        },
+        "a:": {
+          "matches": 2,
+          "predictions": 15,
+          "references": 95
+        },
+        "b": {
+          "matches": 68,
+          "predictions": 110,
+          "references": 123
+        },
+        "d": {
+          "matches": 127,
+          "predictions": 176,
+          "references": 223
+        },
+        "d_j": {
+          "matches": 92,
+          "predictions": 162,
+          "references": 128
+        },
+        "e": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 9
+        },
+        "e:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 28
+        },
+        "f": {
+          "matches": 2,
+          "predictions": 14,
+          "references": 7
+        },
+        "g": {
+          "matches": 34,
+          "predictions": 118,
+          "references": 97
+        },
+        "h": {
+          "matches": 43,
+          "predictions": 103,
+          "references": 98
+        },
+        "i": {
+          "matches": 245,
+          "predictions": 451,
+          "references": 407
+        },
+        "i:": {
+          "matches": 10,
+          "predictions": 20,
+          "references": 127
+        },
+        "j": {
+          "matches": 14,
+          "predictions": 45,
+          "references": 50
+        },
+        "k": {
+          "matches": 203,
+          "predictions": 323,
+          "references": 274
+        },
+        "l": {
+          "matches": 97,
+          "predictions": 158,
+          "references": 288
+        },
+        "l_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "m": {
+          "matches": 69,
+          "predictions": 125,
+          "references": 174
+        },
+        "n": {
+          "matches": 208,
+          "predictions": 358,
+          "references": 445
+        },
+        "n_j": {
+          "matches": 14,
+          "predictions": 29,
+          "references": 42
+        },
+        "o": {
+          "matches": 44,
+          "predictions": 105,
+          "references": 176
+        },
+        "o:": {
+          "matches": 19,
+          "predictions": 58,
+          "references": 98
+        },
+        "p": {
+          "matches": 4,
+          "predictions": 12,
+          "references": 42
+        },
+        "r": {
+          "matches": 172,
+          "predictions": 210,
+          "references": 269
+        },
+        "s": {
+          "matches": 14,
+          "predictions": 40,
+          "references": 34
+        },
+        "s_j": {
+          "matches": 5,
+          "predictions": 17,
+          "references": 20
+        },
+        "t": {
+          "matches": 183,
+          "predictions": 293,
+          "references": 260
+        },
+        "tS": {
+          "matches": 69,
+          "predictions": 91,
+          "references": 129
+        },
+        "t_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 2
+        },
+        "u": {
+          "matches": 179,
+          "predictions": 305,
+          "references": 334
+        },
+        "u:": {
+          "matches": 26,
+          "predictions": 59,
+          "references": 61
+        },
+        "v": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "w": {
+          "matches": 33,
+          "predictions": 71,
+          "references": 154
+        },
+        "z": {
+          "matches": 0,
+          "predictions": 1,
+          "references": 1
+        },
+        "}": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 65
+        }
+      },
+      "per_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 5,
+          "deletions": 116,
+          "insertions": 18,
+          "macro_recall": 0.27999999999999997,
+          "per": 0.5360934182590233,
+          "reference_phones": 942,
+          "substitutions": 371,
+          "uncommon_matches": 12
+        },
+        "even1259_GKL": {
+          "classes_scored": 7,
+          "deletions": 135,
+          "insertions": 34,
+          "macro_recall": 0.16666666666666669,
+          "per": 0.5441020191285866,
+          "reference_phones": 941,
+          "substitutions": 343,
+          "uncommon_matches": 4
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "deletions": 703,
+          "insertions": 34,
+          "macro_recall": 0.16328885821639444,
+          "per": 0.5646658415841584,
+          "reference_phones": 3232,
+          "substitutions": 1088,
+          "uncommon_matches": 23
+        },
+        "even1259_MDK": {
+          "classes_scored": 7,
+          "deletions": 79,
+          "insertions": 14,
+          "macro_recall": 0.3,
+          "per": 0.6067415730337079,
+          "reference_phones": 445,
+          "substitutions": 177,
+          "uncommon_matches": 6
+        }
+      },
+      "pooled": {
+        "deletions": 1033,
+        "insertions": 100,
+        "per": 0.5597122302158274,
+        "reference_phones": 5560,
+        "substitutions": 1979
+      },
+      "reference_classes_with_no_predictions": [
+        "@:",
+        "S",
+        "Z",
+        "e",
+        "e:",
+        "l_j",
+        "t_j",
+        "v",
+        "}"
+      ],
+      "runtime_seconds": 681.5056120000081,
+      "uncommon": {
+        "classes_scored": 9,
+        "macro_recall": 0.17091250914780326,
+        "matches": 45,
+        "per_phone": {
+          "@:": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 22
+          },
+          "G": {
+            "false_positives": 15,
+            "matches": 6,
+            "recall": 0.16216216216216217,
+            "references": 37
+          },
+          "e": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 9
+          },
+          "e:": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 28
+          },
+          "f": {
+            "false_positives": 12,
+            "matches": 2,
+            "recall": 0.2857142857142857,
+            "references": 7
+          },
+          "n_j": {
+            "false_positives": 15,
+            "matches": 14,
+            "recall": 0.3333333333333333,
+            "references": 42
+          },
+          "p": {
+            "false_positives": 8,
+            "matches": 4,
+            "recall": 0.09523809523809523,
+            "references": 42
+          },
+          "s": {
+            "false_positives": 26,
+            "matches": 14,
+            "recall": 0.4117647058823529,
+            "references": 34
+          },
+          "s_j": {
+            "false_positives": 12,
+            "matches": 5,
+            "recall": 0.25,
+            "references": 20
+          }
+        }
+      },
+      "without_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 9,
+          "macro_recall": 0.1799709848096945,
+          "per": 0.5645300996102208,
+          "reference_phones": 4618,
+          "uncommon_matches": 33
+        },
+        "even1259_GKL": {
+          "classes_scored": 9,
+          "macro_recall": 0.173760997828044,
+          "per": 0.5628924009525872,
+          "reference_phones": 4619,
+          "uncommon_matches": 41
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "macro_recall": 0.20008818342151677,
+          "per": 0.5528350515463918,
+          "reference_phones": 2328,
+          "uncommon_matches": 22
+        },
+        "even1259_MDK": {
+          "classes_scored": 9,
+          "macro_recall": 0.16308153391486724,
+          "per": 0.5556207233626589,
+          "reference_phones": 5115,
+          "uncommon_matches": 39
+        }
+      }
+    },
+    {
+      "best_dev_per": 0.55,
+      "best_epoch": 16,
+      "data_setup_seconds": 9.184641400002874,
+      "empty_excerpts": 1,
+      "exact_excerpts": 7,
+      "long_a": {
+        "matches": 4,
+        "references": 95,
+        "substituted_with_short_a": 54
+      },
+      "per_phone": {
+        "@": {
+          "matches": 311,
+          "predictions": 670,
+          "references": 572
+        },
+        "@:": {
+          "matches": 1,
+          "predictions": 3,
+          "references": 22
+        },
+        "G": {
+          "matches": 2,
+          "predictions": 13,
+          "references": 37
+        },
+        "N": {
+          "matches": 25,
+          "predictions": 57,
+          "references": 161
+        },
+        "S": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 3
+        },
+        "Z": {
+          "matches": 0,
+          "predictions": 1,
+          "references": 1
+        },
+        "a": {
+          "matches": 273,
+          "predictions": 478,
+          "references": 502
+        },
+        "a:": {
+          "matches": 4,
+          "predictions": 15,
+          "references": 95
+        },
+        "b": {
+          "matches": 62,
+          "predictions": 93,
+          "references": 123
+        },
+        "d": {
+          "matches": 158,
+          "predictions": 265,
+          "references": 223
+        },
+        "d_j": {
+          "matches": 64,
+          "predictions": 102,
+          "references": 128
+        },
+        "e": {
+          "matches": 0,
+          "predictions": 1,
+          "references": 9
+        },
+        "e:": {
+          "matches": 1,
+          "predictions": 1,
+          "references": 28
+        },
+        "f": {
+          "matches": 3,
+          "predictions": 19,
+          "references": 7
+        },
+        "g": {
+          "matches": 40,
+          "predictions": 106,
+          "references": 97
+        },
+        "h": {
+          "matches": 45,
+          "predictions": 92,
+          "references": 98
+        },
+        "i": {
+          "matches": 206,
+          "predictions": 349,
+          "references": 407
+        },
+        "i:": {
+          "matches": 42,
+          "predictions": 98,
+          "references": 127
+        },
+        "j": {
+          "matches": 13,
+          "predictions": 38,
+          "references": 50
+        },
+        "k": {
+          "matches": 179,
+          "predictions": 254,
+          "references": 274
+        },
+        "l": {
+          "matches": 76,
+          "predictions": 150,
+          "references": 288
+        },
+        "l_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "m": {
+          "matches": 77,
+          "predictions": 154,
+          "references": 174
+        },
+        "n": {
+          "matches": 248,
+          "predictions": 400,
+          "references": 445
+        },
+        "n_j": {
+          "matches": 19,
+          "predictions": 42,
+          "references": 42
+        },
+        "o": {
+          "matches": 53,
+          "predictions": 162,
+          "references": 176
+        },
+        "o:": {
+          "matches": 4,
+          "predictions": 19,
+          "references": 98
+        },
+        "p": {
+          "matches": 6,
+          "predictions": 18,
+          "references": 42
+        },
+        "r": {
+          "matches": 173,
+          "predictions": 240,
+          "references": 269
+        },
+        "s": {
+          "matches": 16,
+          "predictions": 33,
+          "references": 34
+        },
+        "s_j": {
+          "matches": 8,
+          "predictions": 24,
+          "references": 20
+        },
+        "t": {
+          "matches": 183,
+          "predictions": 277,
+          "references": 260
+        },
+        "tS": {
+          "matches": 85,
+          "predictions": 116,
+          "references": 129
+        },
+        "t_j": {
+          "matches": 1,
+          "predictions": 3,
+          "references": 2
+        },
+        "u": {
+          "matches": 187,
+          "predictions": 336,
+          "references": 334
+        },
+        "u:": {
+          "matches": 33,
+          "predictions": 93,
+          "references": 61
+        },
+        "v": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "w": {
+          "matches": 42,
+          "predictions": 108,
+          "references": 154
+        },
+        "z": {
+          "matches": 0,
+          "predictions": 2,
+          "references": 1
+        },
+        "}": {
+          "matches": 1,
+          "predictions": 1,
+          "references": 65
+        }
+      },
+      "per_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 5,
+          "deletions": 115,
+          "insertions": 19,
+          "macro_recall": 0.34500000000000003,
+          "per": 0.5042462845010616,
+          "reference_phones": 942,
+          "substitutions": 341,
+          "uncommon_matches": 15
+        },
+        "even1259_GKL": {
+          "classes_scored": 7,
+          "deletions": 132,
+          "insertions": 48,
+          "macro_recall": 0.16666666666666666,
+          "per": 0.5993623804463337,
+          "reference_phones": 941,
+          "substitutions": 384,
+          "uncommon_matches": 5
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "deletions": 558,
+          "insertions": 58,
+          "macro_recall": 0.2261962272831838,
+          "per": 0.5464108910891089,
+          "reference_phones": 3232,
+          "substitutions": 1150,
+          "uncommon_matches": 31
+        },
+        "even1259_MDK": {
+          "classes_scored": 7,
+          "deletions": 61,
+          "insertions": 14,
+          "macro_recall": 0.2285714285714286,
+          "per": 0.5685393258426966,
+          "reference_phones": 445,
+          "substitutions": 178,
+          "uncommon_matches": 5
+        }
+      },
+      "pooled": {
+        "deletions": 866,
+        "insertions": 139,
+        "per": 0.55,
+        "reference_phones": 5560,
+        "substitutions": 2053
+      },
+      "reference_classes_with_no_predictions": [
+        "S",
+        "l_j",
+        "v"
+      ],
+      "runtime_seconds": 535.2479644999985,
+      "uncommon": {
+        "classes_scored": 9,
+        "macro_recall": 0.22551340492516964,
+        "matches": 56,
+        "per_phone": {
+          "@:": {
+            "false_positives": 2,
+            "matches": 1,
+            "recall": 0.045454545454545456,
+            "references": 22
+          },
+          "G": {
+            "false_positives": 11,
+            "matches": 2,
+            "recall": 0.05405405405405406,
+            "references": 37
+          },
+          "e": {
+            "false_positives": 1,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 9
+          },
+          "e:": {
+            "false_positives": 0,
+            "matches": 1,
+            "recall": 0.03571428571428571,
+            "references": 28
+          },
+          "f": {
+            "false_positives": 16,
+            "matches": 3,
+            "recall": 0.42857142857142855,
+            "references": 7
+          },
+          "n_j": {
+            "false_positives": 23,
+            "matches": 19,
+            "recall": 0.4523809523809524,
+            "references": 42
+          },
+          "p": {
+            "false_positives": 12,
+            "matches": 6,
+            "recall": 0.14285714285714285,
+            "references": 42
+          },
+          "s": {
+            "false_positives": 17,
+            "matches": 16,
+            "recall": 0.47058823529411764,
+            "references": 34
+          },
+          "s_j": {
+            "false_positives": 16,
+            "matches": 8,
+            "recall": 0.4,
+            "references": 20
+          }
+        }
+      },
+      "without_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 9,
+          "macro_recall": 0.22845573631863955,
+          "per": 0.5593330446080554,
+          "reference_phones": 4618,
+          "uncommon_matches": 41
+        },
+        "even1259_GKL": {
+          "classes_scored": 9,
+          "macro_recall": 0.22854055600734918,
+          "per": 0.5399437107599048,
+          "reference_phones": 4619,
+          "uncommon_matches": 51
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "macro_recall": 0.23326719576719576,
+          "per": 0.5549828178694158,
+          "reference_phones": 2328,
+          "uncommon_matches": 25
+        },
+        "even1259_MDK": {
+          "classes_scored": 9,
+          "macro_recall": 0.22643776532665422,
+          "per": 0.5483870967741935,
+          "reference_phones": 5115,
+          "uncommon_matches": 51
+        }
+      }
+    },
+    {
+      "best_dev_per": 0.560431654676259,
+      "best_epoch": 13,
+      "data_setup_seconds": 8.67209069999808,
+      "empty_excerpts": 1,
+      "exact_excerpts": 7,
+      "long_a": {
+        "matches": 10,
+        "references": 95,
+        "substituted_with_short_a": 37
+      },
+      "per_phone": {
+        "@": {
+          "matches": 294,
+          "predictions": 617,
+          "references": 572
+        },
+        "@:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 22
+        },
+        "G": {
+          "matches": 5,
+          "predictions": 16,
+          "references": 37
+        },
+        "N": {
+          "matches": 33,
+          "predictions": 66,
+          "references": 161
+        },
+        "S": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 3
+        },
+        "Z": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "a": {
+          "matches": 222,
+          "predictions": 353,
+          "references": 502
+        },
+        "a:": {
+          "matches": 10,
+          "predictions": 37,
+          "references": 95
+        },
+        "b": {
+          "matches": 68,
+          "predictions": 124,
+          "references": 123
+        },
+        "d": {
+          "matches": 133,
+          "predictions": 199,
+          "references": 223
+        },
+        "d_j": {
+          "matches": 76,
+          "predictions": 135,
+          "references": 128
+        },
+        "e": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 9
+        },
+        "e:": {
+          "matches": 6,
+          "predictions": 17,
+          "references": 28
+        },
+        "f": {
+          "matches": 2,
+          "predictions": 16,
+          "references": 7
+        },
+        "g": {
+          "matches": 38,
+          "predictions": 131,
+          "references": 97
+        },
+        "h": {
+          "matches": 45,
+          "predictions": 88,
+          "references": 98
+        },
+        "i": {
+          "matches": 195,
+          "predictions": 318,
+          "references": 407
+        },
+        "i:": {
+          "matches": 38,
+          "predictions": 76,
+          "references": 127
+        },
+        "j": {
+          "matches": 15,
+          "predictions": 33,
+          "references": 50
+        },
+        "k": {
+          "matches": 192,
+          "predictions": 296,
+          "references": 274
+        },
+        "l": {
+          "matches": 85,
+          "predictions": 144,
+          "references": 288
+        },
+        "l_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "m": {
+          "matches": 71,
+          "predictions": 137,
+          "references": 174
+        },
+        "n": {
+          "matches": 168,
+          "predictions": 243,
+          "references": 445
+        },
+        "n_j": {
+          "matches": 8,
+          "predictions": 14,
+          "references": 42
+        },
+        "o": {
+          "matches": 64,
+          "predictions": 179,
+          "references": 176
+        },
+        "o:": {
+          "matches": 13,
+          "predictions": 36,
+          "references": 98
+        },
+        "p": {
+          "matches": 7,
+          "predictions": 18,
+          "references": 42
+        },
+        "r": {
+          "matches": 175,
+          "predictions": 215,
+          "references": 269
+        },
+        "s": {
+          "matches": 29,
+          "predictions": 53,
+          "references": 34
+        },
+        "s_j": {
+          "matches": 4,
+          "predictions": 13,
+          "references": 20
+        },
+        "t": {
+          "matches": 191,
+          "predictions": 290,
+          "references": 260
+        },
+        "tS": {
+          "matches": 70,
+          "predictions": 87,
+          "references": 129
+        },
+        "t_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 2
+        },
+        "u": {
+          "matches": 183,
+          "predictions": 325,
+          "references": 334
+        },
+        "u:": {
+          "matches": 28,
+          "predictions": 56,
+          "references": 61
+        },
+        "v": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "w": {
+          "matches": 55,
+          "predictions": 146,
+          "references": 154
+        },
+        "z": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "}": {
+          "matches": 1,
+          "predictions": 1,
+          "references": 65
+        }
+      },
+      "per_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 5,
+          "deletions": 146,
+          "insertions": 12,
+          "macro_recall": 0.40499999999999997,
+          "per": 0.5339702760084926,
+          "reference_phones": 942,
+          "substitutions": 345,
+          "uncommon_matches": 24
+        },
+        "even1259_GKL": {
+          "classes_scored": 7,
+          "deletions": 193,
+          "insertions": 23,
+          "macro_recall": 0.09523809523809523,
+          "per": 0.5600425079702445,
+          "reference_phones": 941,
+          "substitutions": 311,
+          "uncommon_matches": 2
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "deletions": 707,
+          "insertions": 39,
+          "macro_recall": 0.2501686987194234,
+          "per": 0.5655940594059405,
+          "reference_phones": 3232,
+          "substitutions": 1082,
+          "uncommon_matches": 33
+        },
+        "even1259_MDK": {
+          "classes_scored": 7,
+          "deletions": 115,
+          "insertions": 6,
+          "macro_recall": 0.14285714285714285,
+          "per": 0.5797752808988764,
+          "reference_phones": 445,
+          "substitutions": 137,
+          "uncommon_matches": 2
+        }
+      },
+      "pooled": {
+        "deletions": 1161,
+        "insertions": 80,
+        "per": 0.560431654676259,
+        "reference_phones": 5560,
+        "substitutions": 1875
+      },
+      "reference_classes_with_no_predictions": [
+        "@:",
+        "S",
+        "Z",
+        "e",
+        "l_j",
+        "t_j",
+        "v",
+        "z"
+      ],
+      "runtime_seconds": 621.1432292999962,
+      "uncommon": {
+        "classes_scored": 9,
+        "macro_recall": 0.22724657430539782,
+        "matches": 61,
+        "per_phone": {
+          "@:": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 22
+          },
+          "G": {
+            "false_positives": 11,
+            "matches": 5,
+            "recall": 0.13513513513513514,
+            "references": 37
+          },
+          "e": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 9
+          },
+          "e:": {
+            "false_positives": 11,
+            "matches": 6,
+            "recall": 0.21428571428571427,
+            "references": 28
+          },
+          "f": {
+            "false_positives": 14,
+            "matches": 2,
+            "recall": 0.2857142857142857,
+            "references": 7
+          },
+          "n_j": {
+            "false_positives": 6,
+            "matches": 8,
+            "recall": 0.19047619047619047,
+            "references": 42
+          },
+          "p": {
+            "false_positives": 11,
+            "matches": 7,
+            "recall": 0.16666666666666666,
+            "references": 42
+          },
+          "s": {
+            "false_positives": 24,
+            "matches": 29,
+            "recall": 0.8529411764705882,
+            "references": 34
+          },
+          "s_j": {
+            "false_positives": 9,
+            "matches": 4,
+            "recall": 0.2,
+            "references": 20
+          }
+        }
+      },
+      "without_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 9,
+          "macro_recall": 0.2035031575354156,
+          "per": 0.5658293633607623,
+          "reference_phones": 4618,
+          "uncommon_matches": 37
+        },
+        "even1259_GKL": {
+          "classes_scored": 9,
+          "macro_recall": 0.2521793185613552,
+          "per": 0.5605109331024031,
+          "reference_phones": 4619,
+          "uncommon_matches": 59
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "macro_recall": 0.18824074074074074,
+          "per": 0.5532646048109966,
+          "reference_phones": 2328,
+          "uncommon_matches": 28
+        },
+        "even1259_MDK": {
+          "classes_scored": 9,
+          "macro_recall": 0.23570832737499403,
+          "per": 0.5587487781036168,
+          "reference_phones": 5115,
+          "uncommon_matches": 59
+        }
+      }
+    }
+  ],
+  "linear": [
+    {
+      "best_dev_per": 0.9584532374100719,
+      "best_epoch": 17,
+      "data_setup_seconds": 98.34946939999645,
+      "empty_excerpts": 52,
+      "exact_excerpts": 0,
+      "long_a": {
+        "matches": 0,
+        "references": 95,
+        "substituted_with_short_a": 8
+      },
+      "per_phone": {
+        "@": {
+          "matches": 9,
+          "predictions": 28,
+          "references": 572
+        },
+        "@:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 22
+        },
+        "G": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 37
+        },
+        "N": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 161
+        },
+        "S": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 3
+        },
+        "Z": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "a": {
+          "matches": 134,
+          "predictions": 370,
+          "references": 502
+        },
+        "a:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 95
+        },
+        "b": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 123
+        },
+        "d": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 223
+        },
+        "d_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 128
+        },
+        "e": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 9
+        },
+        "e:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 28
+        },
+        "f": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 7
+        },
+        "g": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 97
+        },
+        "h": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 98
+        },
+        "i": {
+          "matches": 242,
+          "predictions": 1030,
+          "references": 407
+        },
+        "i:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 127
+        },
+        "j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 50
+        },
+        "k": {
+          "matches": 199,
+          "predictions": 1266,
+          "references": 274
+        },
+        "l": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 288
+        },
+        "l_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "m": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 174
+        },
+        "n": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 445
+        },
+        "n_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 42
+        },
+        "o": {
+          "matches": 1,
+          "predictions": 2,
+          "references": 176
+        },
+        "o:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 98
+        },
+        "p": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 42
+        },
+        "r": {
+          "matches": 0,
+          "predictions": 4,
+          "references": 269
+        },
+        "s": {
+          "matches": 16,
+          "predictions": 160,
+          "references": 34
+        },
+        "s_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 20
+        },
+        "t": {
+          "matches": 156,
+          "predictions": 1136,
+          "references": 260
+        },
+        "tS": {
+          "matches": 5,
+          "predictions": 24,
+          "references": 129
+        },
+        "t_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 2
+        },
+        "u": {
+          "matches": 5,
+          "predictions": 12,
+          "references": 334
+        },
+        "u:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 61
+        },
+        "v": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "w": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 154
+        },
+        "z": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "}": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 65
+        }
+      },
+      "per_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 5,
+          "deletions": 176,
+          "insertions": 223,
+          "macro_recall": 0.1,
+          "per": 1.0180467091295118,
+          "reference_phones": 942,
+          "substitutions": 560,
+          "uncommon_matches": 10
+        },
+        "even1259_GKL": {
+          "classes_scored": 7,
+          "deletions": 741,
+          "insertions": 1,
+          "macro_recall": 0.047619047619047616,
+          "per": 0.9075451647183846,
+          "reference_phones": 941,
+          "substitutions": 112,
+          "uncommon_matches": 1
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "deletions": 944,
+          "insertions": 299,
+          "macro_recall": 0.04938271604938271,
+          "per": 0.9662747524752475,
+          "reference_phones": 3232,
+          "substitutions": 1880,
+          "uncommon_matches": 4
+        },
+        "even1259_MDK": {
+          "classes_scored": 7,
+          "deletions": 203,
+          "insertions": 13,
+          "macro_recall": 0.07142857142857142,
+          "per": 0.8831460674157303,
+          "reference_phones": 445,
+          "substitutions": 177,
+          "uncommon_matches": 1
+        }
+      },
+      "pooled": {
+        "deletions": 2064,
+        "insertions": 536,
+        "per": 0.9584532374100719,
+        "reference_phones": 5560,
+        "substitutions": 2729
+      },
+      "reference_classes_with_no_predictions": [
+        "@:",
+        "G",
+        "N",
+        "S",
+        "Z",
+        "a:",
+        "b",
+        "d",
+        "d_j",
+        "e",
+        "e:",
+        "f",
+        "g",
+        "h",
+        "i:",
+        "j",
+        "l",
+        "l_j",
+        "m",
+        "n",
+        "n_j",
+        "o:",
+        "p",
+        "s_j",
+        "t_j",
+        "u:",
+        "v",
+        "w",
+        "z",
+        "}"
+      ],
+      "runtime_seconds": 183.61668890000146,
+      "uncommon": {
+        "classes_scored": 9,
+        "macro_recall": 0.05228758169934641,
+        "matches": 16,
+        "per_phone": {
+          "@:": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 22
+          },
+          "G": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 37
+          },
+          "e": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 9
+          },
+          "e:": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 28
+          },
+          "f": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 7
+          },
+          "n_j": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 42
+          },
+          "p": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 42
+          },
+          "s": {
+            "false_positives": 144,
+            "matches": 16,
+            "recall": 0.47058823529411764,
+            "references": 34
+          },
+          "s_j": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 20
+          }
+        }
+      },
+      "without_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 9,
+          "macro_recall": 0.047619047619047616,
+          "per": 0.9462970983109571,
+          "reference_phones": 4618,
+          "uncommon_matches": 6
+        },
+        "even1259_GKL": {
+          "classes_scored": 9,
+          "macro_recall": 0.053763440860215055,
+          "per": 0.9688244208703183,
+          "reference_phones": 4619,
+          "uncommon_matches": 15
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "macro_recall": 0.05333333333333333,
+          "per": 0.947594501718213,
+          "reference_phones": 2328,
+          "uncommon_matches": 12
+        },
+        "even1259_MDK": {
+          "classes_scored": 9,
+          "macro_recall": 0.052083333333333336,
+          "per": 0.9650048875855327,
+          "reference_phones": 5115,
+          "uncommon_matches": 15
+        }
+      }
+    },
+    {
+      "best_dev_per": 0.9564748201438849,
+      "best_epoch": 17,
+      "data_setup_seconds": 9.76507280000078,
+      "empty_excerpts": 55,
+      "exact_excerpts": 0,
+      "long_a": {
+        "matches": 0,
+        "references": 95,
+        "substituted_with_short_a": 1
+      },
+      "per_phone": {
+        "@": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 572
+        },
+        "@:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 22
+        },
+        "G": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 37
+        },
+        "N": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 161
+        },
+        "S": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 3
+        },
+        "Z": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "a": {
+          "matches": 77,
+          "predictions": 194,
+          "references": 502
+        },
+        "a:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 95
+        },
+        "b": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 123
+        },
+        "d": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 223
+        },
+        "d_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 128
+        },
+        "e": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 9
+        },
+        "e:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 28
+        },
+        "f": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 7
+        },
+        "g": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 97
+        },
+        "h": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 98
+        },
+        "i": {
+          "matches": 272,
+          "predictions": 1237,
+          "references": 407
+        },
+        "i:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 127
+        },
+        "j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 50
+        },
+        "k": {
+          "matches": 218,
+          "predictions": 1389,
+          "references": 274
+        },
+        "l": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 288
+        },
+        "l_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "m": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 174
+        },
+        "n": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 445
+        },
+        "n_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 42
+        },
+        "o": {
+          "matches": 0,
+          "predictions": 2,
+          "references": 176
+        },
+        "o:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 98
+        },
+        "p": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 42
+        },
+        "r": {
+          "matches": 0,
+          "predictions": 1,
+          "references": 269
+        },
+        "s": {
+          "matches": 19,
+          "predictions": 205,
+          "references": 34
+        },
+        "s_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 20
+        },
+        "t": {
+          "matches": 128,
+          "predictions": 820,
+          "references": 260
+        },
+        "tS": {
+          "matches": 1,
+          "predictions": 27,
+          "references": 129
+        },
+        "t_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 2
+        },
+        "u": {
+          "matches": 1,
+          "predictions": 6,
+          "references": 334
+        },
+        "u:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 61
+        },
+        "v": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "w": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 154
+        },
+        "z": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "}": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 65
+        }
+      },
+      "per_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 5,
+          "deletions": 203,
+          "insertions": 149,
+          "macro_recall": 0.11000000000000001,
+          "per": 0.9660297239915074,
+          "reference_phones": 942,
+          "substitutions": 558,
+          "uncommon_matches": 11
+        },
+        "even1259_GKL": {
+          "classes_scored": 7,
+          "deletions": 723,
+          "insertions": 2,
+          "macro_recall": 0.047619047619047616,
+          "per": 0.9160467587672688,
+          "reference_phones": 941,
+          "substitutions": 137,
+          "uncommon_matches": 1
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "deletions": 1002,
+          "insertions": 313,
+          "macro_recall": 0.07407407407407407,
+          "per": 0.9752475247524752,
+          "reference_phones": 3232,
+          "substitutions": 1837,
+          "uncommon_matches": 6
+        },
+        "even1259_MDK": {
+          "classes_scored": 7,
+          "deletions": 225,
+          "insertions": 10,
+          "macro_recall": 0.07142857142857142,
+          "per": 0.8853932584269663,
+          "reference_phones": 445,
+          "substitutions": 159,
+          "uncommon_matches": 1
+        }
+      },
+      "pooled": {
+        "deletions": 2153,
+        "insertions": 474,
+        "per": 0.9564748201438849,
+        "reference_phones": 5560,
+        "substitutions": 2691
+      },
+      "reference_classes_with_no_predictions": [
+        "@",
+        "@:",
+        "G",
+        "N",
+        "S",
+        "Z",
+        "a:",
+        "b",
+        "d",
+        "d_j",
+        "e",
+        "e:",
+        "f",
+        "g",
+        "h",
+        "i:",
+        "j",
+        "l",
+        "l_j",
+        "m",
+        "n",
+        "n_j",
+        "o:",
+        "p",
+        "s_j",
+        "t_j",
+        "u:",
+        "v",
+        "w",
+        "z",
+        "}"
+      ],
+      "runtime_seconds": 26.151242500010994,
+      "uncommon": {
+        "classes_scored": 9,
+        "macro_recall": 0.06209150326797386,
+        "matches": 19,
+        "per_phone": {
+          "@:": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 22
+          },
+          "G": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 37
+          },
+          "e": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 9
+          },
+          "e:": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 28
+          },
+          "f": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 7
+          },
+          "n_j": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 42
+          },
+          "p": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 42
+          },
+          "s": {
+            "false_positives": 186,
+            "matches": 19,
+            "recall": 0.5588235294117647,
+            "references": 34
+          },
+          "s_j": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 20
+          }
+        }
+      },
+      "without_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 9,
+          "macro_recall": 0.06349206349206349,
+          "per": 0.9545257687310524,
+          "reference_phones": 4618,
+          "uncommon_matches": 8
+        },
+        "even1259_GKL": {
+          "classes_scored": 9,
+          "macro_recall": 0.06451612903225806,
+          "per": 0.9647109764018186,
+          "reference_phones": 4619,
+          "uncommon_matches": 18
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "macro_recall": 0.05777777777777778,
+          "per": 0.9304123711340206,
+          "reference_phones": 2328,
+          "uncommon_matches": 13
+        },
+        "even1259_MDK": {
+          "classes_scored": 9,
+          "macro_recall": 0.0625,
+          "per": 0.9626588465298143,
+          "reference_phones": 5115,
+          "uncommon_matches": 18
+        }
+      }
+    },
+    {
+      "best_dev_per": 0.9246402877697841,
+      "best_epoch": 18,
+      "data_setup_seconds": 8.817659399996046,
+      "empty_excerpts": 56,
+      "exact_excerpts": 0,
+      "long_a": {
+        "matches": 0,
+        "references": 95,
+        "substituted_with_short_a": 8
+      },
+      "per_phone": {
+        "@": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 572
+        },
+        "@:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 22
+        },
+        "G": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 37
+        },
+        "N": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 161
+        },
+        "S": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 3
+        },
+        "Z": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "a": {
+          "matches": 113,
+          "predictions": 280,
+          "references": 502
+        },
+        "a:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 95
+        },
+        "b": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 123
+        },
+        "d": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 223
+        },
+        "d_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 128
+        },
+        "e": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 9
+        },
+        "e:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 28
+        },
+        "f": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 7
+        },
+        "g": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 97
+        },
+        "h": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 98
+        },
+        "i": {
+          "matches": 258,
+          "predictions": 1143,
+          "references": 407
+        },
+        "i:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 127
+        },
+        "j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 50
+        },
+        "k": {
+          "matches": 223,
+          "predictions": 1253,
+          "references": 274
+        },
+        "l": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 288
+        },
+        "l_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "m": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 174
+        },
+        "n": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 445
+        },
+        "n_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 42
+        },
+        "o": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 176
+        },
+        "o:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 98
+        },
+        "p": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 42
+        },
+        "r": {
+          "matches": 2,
+          "predictions": 4,
+          "references": 269
+        },
+        "s": {
+          "matches": 13,
+          "predictions": 149,
+          "references": 34
+        },
+        "s_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 20
+        },
+        "t": {
+          "matches": 107,
+          "predictions": 587,
+          "references": 260
+        },
+        "tS": {
+          "matches": 0,
+          "predictions": 14,
+          "references": 129
+        },
+        "t_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 2
+        },
+        "u": {
+          "matches": 2,
+          "predictions": 6,
+          "references": 334
+        },
+        "u:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 61
+        },
+        "v": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "w": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 154
+        },
+        "z": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "}": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 65
+        }
+      },
+      "per_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 5,
+          "deletions": 211,
+          "insertions": 137,
+          "macro_recall": 0.06,
+          "per": 0.9490445859872612,
+          "reference_phones": 942,
+          "substitutions": 546,
+          "uncommon_matches": 6
+        },
+        "even1259_GKL": {
+          "classes_scored": 7,
+          "deletions": 739,
+          "insertions": 2,
+          "macro_recall": 0.047619047619047616,
+          "per": 0.9117959617428267,
+          "reference_phones": 941,
+          "substitutions": 117,
+          "uncommon_matches": 1
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "deletions": 1247,
+          "insertions": 142,
+          "macro_recall": 0.07407407407407407,
+          "per": 0.9248143564356436,
+          "reference_phones": 3232,
+          "substitutions": 1600,
+          "uncommon_matches": 6
+        },
+        "even1259_MDK": {
+          "classes_scored": 7,
+          "deletions": 226,
+          "insertions": 18,
+          "macro_recall": 0.0,
+          "per": 0.898876404494382,
+          "reference_phones": 445,
+          "substitutions": 156,
+          "uncommon_matches": 0
+        }
+      },
+      "pooled": {
+        "deletions": 2423,
+        "insertions": 299,
+        "per": 0.9246402877697841,
+        "reference_phones": 5560,
+        "substitutions": 2419
+      },
+      "reference_classes_with_no_predictions": [
+        "@",
+        "@:",
+        "G",
+        "N",
+        "S",
+        "Z",
+        "a:",
+        "b",
+        "d",
+        "d_j",
+        "e",
+        "e:",
+        "f",
+        "g",
+        "h",
+        "i:",
+        "j",
+        "l",
+        "l_j",
+        "m",
+        "n",
+        "n_j",
+        "o",
+        "o:",
+        "p",
+        "s_j",
+        "t_j",
+        "u:",
+        "v",
+        "w",
+        "z",
+        "}"
+      ],
+      "runtime_seconds": 25.62259830000403,
+      "uncommon": {
+        "classes_scored": 9,
+        "macro_recall": 0.04248366013071895,
+        "matches": 13,
+        "per_phone": {
+          "@:": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 22
+          },
+          "G": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 37
+          },
+          "e": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 9
+          },
+          "e:": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 28
+          },
+          "f": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 7
+          },
+          "n_j": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 42
+          },
+          "p": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 42
+          },
+          "s": {
+            "false_positives": 136,
+            "matches": 13,
+            "recall": 0.38235294117647056,
+            "references": 34
+          },
+          "s_j": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 20
+          }
+        }
+      },
+      "without_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 9,
+          "macro_recall": 0.05555555555555555,
+          "per": 0.9196621914248593,
+          "reference_phones": 4618,
+          "uncommon_matches": 7
+        },
+        "even1259_GKL": {
+          "classes_scored": 9,
+          "macro_recall": 0.04301075268817204,
+          "per": 0.9272569820307426,
+          "reference_phones": 4619,
+          "uncommon_matches": 12
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "macro_recall": 0.031111111111111114,
+          "per": 0.9243986254295533,
+          "reference_phones": 2328,
+          "uncommon_matches": 7
+        },
+        "even1259_MDK": {
+          "classes_scored": 9,
+          "macro_recall": 0.04513888888888889,
+          "per": 0.9268817204301075,
+          "reference_phones": 5115,
+          "uncommon_matches": 13
+        }
+      }
+    }
+  ],
+  "xlsr": [
+    {
+      "best_dev_per": 0.2973021582733813,
+      "best_epoch": 7,
+      "data_setup_seconds": 5243.559068300005,
+      "empty_excerpts": 0,
+      "exact_excerpts": 49,
+      "long_a": {
+        "matches": 25,
+        "references": 95,
+        "substituted_with_short_a": 50
+      },
+      "per_phone": {
+        "@": {
+          "matches": 374,
+          "predictions": 614,
+          "references": 572
+        },
+        "@:": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 22
+        },
+        "G": {
+          "matches": 7,
+          "predictions": 16,
+          "references": 37
+        },
+        "N": {
+          "matches": 120,
+          "predictions": 148,
+          "references": 161
+        },
+        "S": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 3
+        },
+        "Z": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "a": {
+          "matches": 311,
+          "predictions": 455,
+          "references": 502
+        },
+        "a:": {
+          "matches": 25,
+          "predictions": 50,
+          "references": 95
+        },
+        "b": {
+          "matches": 114,
+          "predictions": 121,
+          "references": 123
+        },
+        "d": {
+          "matches": 176,
+          "predictions": 201,
+          "references": 223
+        },
+        "d_j": {
+          "matches": 106,
+          "predictions": 143,
+          "references": 128
+        },
+        "e": {
+          "matches": 0,
+          "predictions": 1,
+          "references": 9
+        },
+        "e:": {
+          "matches": 6,
+          "predictions": 10,
+          "references": 28
+        },
+        "f": {
+          "matches": 3,
+          "predictions": 13,
+          "references": 7
+        },
+        "g": {
+          "matches": 71,
+          "predictions": 84,
+          "references": 97
+        },
+        "h": {
+          "matches": 76,
+          "predictions": 82,
+          "references": 98
+        },
+        "i": {
+          "matches": 282,
+          "predictions": 413,
+          "references": 407
+        },
+        "i:": {
+          "matches": 82,
+          "predictions": 144,
+          "references": 127
+        },
+        "j": {
+          "matches": 30,
+          "predictions": 41,
+          "references": 50
+        },
+        "k": {
+          "matches": 253,
+          "predictions": 267,
+          "references": 274
+        },
+        "l": {
+          "matches": 211,
+          "predictions": 224,
+          "references": 288
+        },
+        "l_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "m": {
+          "matches": 144,
+          "predictions": 156,
+          "references": 174
+        },
+        "n": {
+          "matches": 388,
+          "predictions": 473,
+          "references": 445
+        },
+        "n_j": {
+          "matches": 30,
+          "predictions": 46,
+          "references": 42
+        },
+        "o": {
+          "matches": 67,
+          "predictions": 107,
+          "references": 176
+        },
+        "o:": {
+          "matches": 43,
+          "predictions": 87,
+          "references": 98
+        },
+        "p": {
+          "matches": 26,
+          "predictions": 29,
+          "references": 42
+        },
+        "r": {
+          "matches": 241,
+          "predictions": 256,
+          "references": 269
+        },
+        "s": {
+          "matches": 20,
+          "predictions": 27,
+          "references": 34
+        },
+        "s_j": {
+          "matches": 11,
+          "predictions": 22,
+          "references": 20
+        },
+        "t": {
+          "matches": 243,
+          "predictions": 261,
+          "references": 260
+        },
+        "tS": {
+          "matches": 113,
+          "predictions": 125,
+          "references": 129
+        },
+        "t_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 2
+        },
+        "u": {
+          "matches": 283,
+          "predictions": 384,
+          "references": 334
+        },
+        "u:": {
+          "matches": 43,
+          "predictions": 62,
+          "references": 61
+        },
+        "v": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "w": {
+          "matches": 90,
+          "predictions": 124,
+          "references": 154
+        },
+        "z": {
+          "matches": 1,
+          "predictions": 1,
+          "references": 1
+        },
+        "}": {
+          "matches": 3,
+          "predictions": 3,
+          "references": 65
+        }
+      },
+      "per_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 5,
+          "deletions": 53,
+          "insertions": 13,
+          "macro_recall": 0.5383333333333333,
+          "per": 0.3174097664543524,
+          "reference_phones": 942,
+          "substitutions": 233,
+          "uncommon_matches": 26
+        },
+        "even1259_GKL": {
+          "classes_scored": 7,
+          "deletions": 65,
+          "insertions": 32,
+          "macro_recall": 0.41156462585034015,
+          "per": 0.3241232731137088,
+          "reference_phones": 941,
+          "substitutions": 208,
+          "uncommon_matches": 14
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "deletions": 309,
+          "insertions": 38,
+          "macro_recall": 0.35999539912583395,
+          "per": 0.29610148514851486,
+          "reference_phones": 3232,
+          "substitutions": 610,
+          "uncommon_matches": 53
+        },
+        "even1259_MDK": {
+          "classes_scored": 7,
+          "deletions": 29,
+          "insertions": 3,
+          "macro_recall": 0.4571428571428572,
+          "per": 0.20674157303370785,
+          "reference_phones": 445,
+          "substitutions": 60,
+          "uncommon_matches": 10
+        }
+      },
+      "pooled": {
+        "deletions": 456,
+        "insertions": 86,
+        "per": 0.2973021582733813,
+        "reference_phones": 5560,
+        "substitutions": 1111
+      },
+      "reference_classes_with_no_predictions": [
+        "@:",
+        "S",
+        "Z",
+        "l_j",
+        "t_j",
+        "v"
+      ],
+      "runtime_seconds": 5799.853055,
+      "uncommon": {
+        "classes_scored": 9,
+        "macro_recall": 0.3670683288330347,
+        "matches": 103,
+        "per_phone": {
+          "@:": {
+            "false_positives": 0,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 22
+          },
+          "G": {
+            "false_positives": 9,
+            "matches": 7,
+            "recall": 0.1891891891891892,
+            "references": 37
+          },
+          "e": {
+            "false_positives": 1,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 9
+          },
+          "e:": {
+            "false_positives": 4,
+            "matches": 6,
+            "recall": 0.21428571428571427,
+            "references": 28
+          },
+          "f": {
+            "false_positives": 10,
+            "matches": 3,
+            "recall": 0.42857142857142855,
+            "references": 7
+          },
+          "n_j": {
+            "false_positives": 16,
+            "matches": 30,
+            "recall": 0.7142857142857143,
+            "references": 42
+          },
+          "p": {
+            "false_positives": 3,
+            "matches": 26,
+            "recall": 0.6190476190476191,
+            "references": 42
+          },
+          "s": {
+            "false_positives": 7,
+            "matches": 20,
+            "recall": 0.5882352941176471,
+            "references": 34
+          },
+          "s_j": {
+            "false_positives": 11,
+            "matches": 11,
+            "recall": 0.55,
+            "references": 20
+          }
+        }
+      },
+      "without_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 9,
+          "macro_recall": 0.3630728366615463,
+          "per": 0.2932005197055002,
+          "reference_phones": 4618,
+          "uncommon_matches": 77
+        },
+        "even1259_GKL": {
+          "classes_scored": 9,
+          "macro_recall": 0.3553372723043817,
+          "per": 0.29183806018618746,
+          "reference_phones": 4619,
+          "uncommon_matches": 89
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "macro_recall": 0.4244356261022928,
+          "per": 0.29896907216494845,
+          "reference_phones": 2328,
+          "uncommon_matches": 50
+        },
+        "even1259_MDK": {
+          "classes_scored": 9,
+          "macro_recall": 0.36434827684827686,
+          "per": 0.30518084066471163,
+          "reference_phones": 5115,
+          "uncommon_matches": 93
+        }
+      }
+    },
+    {
+      "best_dev_per": 0.29136690647482016,
+      "best_epoch": 14,
+      "data_setup_seconds": 692.2735781000083,
+      "empty_excerpts": 0,
+      "exact_excerpts": 49,
+      "long_a": {
+        "matches": 36,
+        "references": 95,
+        "substituted_with_short_a": 37
+      },
+      "per_phone": {
+        "@": {
+          "matches": 402,
+          "predictions": 662,
+          "references": 572
+        },
+        "@:": {
+          "matches": 2,
+          "predictions": 8,
+          "references": 22
+        },
+        "G": {
+          "matches": 7,
+          "predictions": 10,
+          "references": 37
+        },
+        "N": {
+          "matches": 135,
+          "predictions": 162,
+          "references": 161
+        },
+        "S": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 3
+        },
+        "Z": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "a": {
+          "matches": 295,
+          "predictions": 448,
+          "references": 502
+        },
+        "a:": {
+          "matches": 36,
+          "predictions": 86,
+          "references": 95
+        },
+        "b": {
+          "matches": 109,
+          "predictions": 112,
+          "references": 123
+        },
+        "d": {
+          "matches": 177,
+          "predictions": 197,
+          "references": 223
+        },
+        "d_j": {
+          "matches": 112,
+          "predictions": 156,
+          "references": 128
+        },
+        "e": {
+          "matches": 0,
+          "predictions": 1,
+          "references": 9
+        },
+        "e:": {
+          "matches": 13,
+          "predictions": 19,
+          "references": 28
+        },
+        "f": {
+          "matches": 3,
+          "predictions": 10,
+          "references": 7
+        },
+        "g": {
+          "matches": 75,
+          "predictions": 89,
+          "references": 97
+        },
+        "h": {
+          "matches": 82,
+          "predictions": 102,
+          "references": 98
+        },
+        "i": {
+          "matches": 316,
+          "predictions": 451,
+          "references": 407
+        },
+        "i:": {
+          "matches": 73,
+          "predictions": 114,
+          "references": 127
+        },
+        "j": {
+          "matches": 36,
+          "predictions": 50,
+          "references": 50
+        },
+        "k": {
+          "matches": 256,
+          "predictions": 264,
+          "references": 274
+        },
+        "l": {
+          "matches": 230,
+          "predictions": 260,
+          "references": 288
+        },
+        "l_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "m": {
+          "matches": 142,
+          "predictions": 156,
+          "references": 174
+        },
+        "n": {
+          "matches": 389,
+          "predictions": 457,
+          "references": 445
+        },
+        "n_j": {
+          "matches": 33,
+          "predictions": 52,
+          "references": 42
+        },
+        "o": {
+          "matches": 38,
+          "predictions": 46,
+          "references": 176
+        },
+        "o:": {
+          "matches": 41,
+          "predictions": 99,
+          "references": 98
+        },
+        "p": {
+          "matches": 29,
+          "predictions": 36,
+          "references": 42
+        },
+        "r": {
+          "matches": 249,
+          "predictions": 267,
+          "references": 269
+        },
+        "s": {
+          "matches": 32,
+          "predictions": 52,
+          "references": 34
+        },
+        "s_j": {
+          "matches": 8,
+          "predictions": 13,
+          "references": 20
+        },
+        "t": {
+          "matches": 242,
+          "predictions": 278,
+          "references": 260
+        },
+        "tS": {
+          "matches": 98,
+          "predictions": 101,
+          "references": 129
+        },
+        "t_j": {
+          "matches": 0,
+          "predictions": 1,
+          "references": 2
+        },
+        "u": {
+          "matches": 266,
+          "predictions": 331,
+          "references": 334
+        },
+        "u:": {
+          "matches": 41,
+          "predictions": 60,
+          "references": 61
+        },
+        "v": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "w": {
+          "matches": 91,
+          "predictions": 125,
+          "references": 154
+        },
+        "z": {
+          "matches": 0,
+          "predictions": 1,
+          "references": 1
+        },
+        "}": {
+          "matches": 7,
+          "predictions": 8,
+          "references": 65
+        }
+      },
+      "per_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 5,
+          "deletions": 41,
+          "insertions": 20,
+          "macro_recall": 0.5966666666666667,
+          "per": 0.30254777070063693,
+          "reference_phones": 942,
+          "substitutions": 224,
+          "uncommon_matches": 34
+        },
+        "even1259_GKL": {
+          "classes_scored": 7,
+          "deletions": 55,
+          "insertions": 43,
+          "macro_recall": 0.5272108843537414,
+          "per": 0.3273113708820404,
+          "reference_phones": 941,
+          "substitutions": 210,
+          "uncommon_matches": 19
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "deletions": 278,
+          "insertions": 50,
+          "macro_recall": 0.3930229660302124,
+          "per": 0.2834158415841584,
+          "reference_phones": 3232,
+          "substitutions": 588,
+          "uncommon_matches": 66
+        },
+        "even1259_MDK": {
+          "classes_scored": 7,
+          "deletions": 27,
+          "insertions": 12,
+          "macro_recall": 0.39999999999999997,
+          "per": 0.24943820224719102,
+          "reference_phones": 445,
+          "substitutions": 72,
+          "uncommon_matches": 8
+        }
+      },
+      "pooled": {
+        "deletions": 401,
+        "insertions": 125,
+        "per": 0.29136690647482016,
+        "reference_phones": 5560,
+        "substitutions": 1094
+      },
+      "reference_classes_with_no_predictions": [
+        "S",
+        "Z",
+        "l_j",
+        "v"
+      ],
+      "runtime_seconds": 1239.332132399999,
+      "uncommon": {
+        "classes_scored": 9,
+        "macro_recall": 0.4433691521926816,
+        "matches": 127,
+        "per_phone": {
+          "@:": {
+            "false_positives": 6,
+            "matches": 2,
+            "recall": 0.09090909090909091,
+            "references": 22
+          },
+          "G": {
+            "false_positives": 3,
+            "matches": 7,
+            "recall": 0.1891891891891892,
+            "references": 37
+          },
+          "e": {
+            "false_positives": 1,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 9
+          },
+          "e:": {
+            "false_positives": 6,
+            "matches": 13,
+            "recall": 0.4642857142857143,
+            "references": 28
+          },
+          "f": {
+            "false_positives": 7,
+            "matches": 3,
+            "recall": 0.42857142857142855,
+            "references": 7
+          },
+          "n_j": {
+            "false_positives": 19,
+            "matches": 33,
+            "recall": 0.7857142857142857,
+            "references": 42
+          },
+          "p": {
+            "false_positives": 7,
+            "matches": 29,
+            "recall": 0.6904761904761905,
+            "references": 42
+          },
+          "s": {
+            "false_positives": 20,
+            "matches": 32,
+            "recall": 0.9411764705882353,
+            "references": 34
+          },
+          "s_j": {
+            "false_positives": 5,
+            "matches": 8,
+            "recall": 0.4,
+            "references": 20
+          }
+        }
+      },
+      "without_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 9,
+          "macro_recall": 0.43159358562584366,
+          "per": 0.2890861844954526,
+          "reference_phones": 4618,
+          "uncommon_matches": 93
+        },
+        "even1259_GKL": {
+          "classes_scored": 9,
+          "macro_recall": 0.4118621343399964,
+          "per": 0.28404416540376703,
+          "reference_phones": 4619,
+          "uncommon_matches": 108
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "macro_recall": 0.49257936507936506,
+          "per": 0.3024054982817869,
+          "reference_phones": 2328,
+          "uncommon_matches": 61
+        },
+        "even1259_MDK": {
+          "classes_scored": 9,
+          "macro_recall": 0.4506908062463618,
+          "per": 0.29501466275659827,
+          "reference_phones": 5115,
+          "uncommon_matches": 119
+        }
+      }
+    },
+    {
+      "best_dev_per": 0.29388489208633095,
+      "best_epoch": 12,
+      "data_setup_seconds": 795.5032041999948,
+      "empty_excerpts": 0,
+      "exact_excerpts": 49,
+      "long_a": {
+        "matches": 27,
+        "references": 95,
+        "substituted_with_short_a": 52
+      },
+      "per_phone": {
+        "@": {
+          "matches": 395,
+          "predictions": 651,
+          "references": 572
+        },
+        "@:": {
+          "matches": 0,
+          "predictions": 8,
+          "references": 22
+        },
+        "G": {
+          "matches": 8,
+          "predictions": 17,
+          "references": 37
+        },
+        "N": {
+          "matches": 120,
+          "predictions": 130,
+          "references": 161
+        },
+        "S": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 3
+        },
+        "Z": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "a": {
+          "matches": 334,
+          "predictions": 494,
+          "references": 502
+        },
+        "a:": {
+          "matches": 27,
+          "predictions": 60,
+          "references": 95
+        },
+        "b": {
+          "matches": 110,
+          "predictions": 115,
+          "references": 123
+        },
+        "d": {
+          "matches": 170,
+          "predictions": 195,
+          "references": 223
+        },
+        "d_j": {
+          "matches": 105,
+          "predictions": 150,
+          "references": 128
+        },
+        "e": {
+          "matches": 0,
+          "predictions": 8,
+          "references": 9
+        },
+        "e:": {
+          "matches": 9,
+          "predictions": 18,
+          "references": 28
+        },
+        "f": {
+          "matches": 1,
+          "predictions": 15,
+          "references": 7
+        },
+        "g": {
+          "matches": 62,
+          "predictions": 66,
+          "references": 97
+        },
+        "h": {
+          "matches": 82,
+          "predictions": 91,
+          "references": 98
+        },
+        "i": {
+          "matches": 282,
+          "predictions": 400,
+          "references": 407
+        },
+        "i:": {
+          "matches": 78,
+          "predictions": 138,
+          "references": 127
+        },
+        "j": {
+          "matches": 37,
+          "predictions": 47,
+          "references": 50
+        },
+        "k": {
+          "matches": 259,
+          "predictions": 273,
+          "references": 274
+        },
+        "l": {
+          "matches": 212,
+          "predictions": 237,
+          "references": 288
+        },
+        "l_j": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "m": {
+          "matches": 156,
+          "predictions": 175,
+          "references": 174
+        },
+        "n": {
+          "matches": 363,
+          "predictions": 411,
+          "references": 445
+        },
+        "n_j": {
+          "matches": 36,
+          "predictions": 57,
+          "references": 42
+        },
+        "o": {
+          "matches": 78,
+          "predictions": 146,
+          "references": 176
+        },
+        "o:": {
+          "matches": 19,
+          "predictions": 41,
+          "references": 98
+        },
+        "p": {
+          "matches": 28,
+          "predictions": 35,
+          "references": 42
+        },
+        "r": {
+          "matches": 244,
+          "predictions": 260,
+          "references": 269
+        },
+        "s": {
+          "matches": 26,
+          "predictions": 38,
+          "references": 34
+        },
+        "s_j": {
+          "matches": 13,
+          "predictions": 21,
+          "references": 20
+        },
+        "t": {
+          "matches": 246,
+          "predictions": 272,
+          "references": 260
+        },
+        "tS": {
+          "matches": 107,
+          "predictions": 113,
+          "references": 129
+        },
+        "t_j": {
+          "matches": 1,
+          "predictions": 2,
+          "references": 2
+        },
+        "u": {
+          "matches": 273,
+          "predictions": 335,
+          "references": 334
+        },
+        "u:": {
+          "matches": 36,
+          "predictions": 54,
+          "references": 61
+        },
+        "v": {
+          "matches": 0,
+          "predictions": 0,
+          "references": 1
+        },
+        "w": {
+          "matches": 100,
+          "predictions": 150,
+          "references": 154
+        },
+        "z": {
+          "matches": 0,
+          "predictions": 1,
+          "references": 1
+        },
+        "}": {
+          "matches": 7,
+          "predictions": 9,
+          "references": 65
+        }
+      },
+      "per_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 5,
+          "deletions": 48,
+          "insertions": 15,
+          "macro_recall": 0.5883333333333334,
+          "per": 0.2961783439490446,
+          "reference_phones": 942,
+          "substitutions": 216,
+          "uncommon_matches": 31
+        },
+        "even1259_GKL": {
+          "classes_scored": 7,
+          "deletions": 72,
+          "insertions": 33,
+          "macro_recall": 0.6224489795918366,
+          "per": 0.3241232731137088,
+          "reference_phones": 941,
+          "substitutions": 200,
+          "uncommon_matches": 20
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "deletions": 282,
+          "insertions": 42,
+          "macro_recall": 0.32884748102139405,
+          "per": 0.2911509900990099,
+          "reference_phones": 3232,
+          "substitutions": 617,
+          "uncommon_matches": 60
+        },
+        "even1259_MDK": {
+          "classes_scored": 7,
+          "deletions": 23,
+          "insertions": 8,
+          "macro_recall": 0.4571428571428572,
+          "per": 0.2449438202247191,
+          "reference_phones": 445,
+          "substitutions": 78,
+          "uncommon_matches": 10
+        }
+      },
+      "pooled": {
+        "deletions": 425,
+        "insertions": 98,
+        "per": 0.29388489208633095,
+        "reference_phones": 5560,
+        "substitutions": 1111
+      },
+      "reference_classes_with_no_predictions": [
+        "S",
+        "Z",
+        "l_j",
+        "v"
+      ],
+      "runtime_seconds": 1414.2770533000003,
+      "uncommon": {
+        "classes_scored": 9,
+        "macro_recall": 0.40211303740715504,
+        "matches": 121,
+        "per_phone": {
+          "@:": {
+            "false_positives": 8,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 22
+          },
+          "G": {
+            "false_positives": 9,
+            "matches": 8,
+            "recall": 0.21621621621621623,
+            "references": 37
+          },
+          "e": {
+            "false_positives": 8,
+            "matches": 0,
+            "recall": 0.0,
+            "references": 9
+          },
+          "e:": {
+            "false_positives": 9,
+            "matches": 9,
+            "recall": 0.32142857142857145,
+            "references": 28
+          },
+          "f": {
+            "false_positives": 14,
+            "matches": 1,
+            "recall": 0.14285714285714285,
+            "references": 7
+          },
+          "n_j": {
+            "false_positives": 21,
+            "matches": 36,
+            "recall": 0.8571428571428571,
+            "references": 42
+          },
+          "p": {
+            "false_positives": 7,
+            "matches": 28,
+            "recall": 0.6666666666666666,
+            "references": 42
+          },
+          "s": {
+            "false_positives": 12,
+            "matches": 26,
+            "recall": 0.7647058823529411,
+            "references": 34
+          },
+          "s_j": {
+            "false_positives": 8,
+            "matches": 13,
+            "recall": 0.65,
+            "references": 20
+          }
+        }
+      },
+      "without_speaker": {
+        "even1259_DMK": {
+          "classes_scored": 9,
+          "macro_recall": 0.3833898702850316,
+          "per": 0.2934170636639238,
+          "reference_phones": 4618,
+          "uncommon_matches": 90
+        },
+        "even1259_GKL": {
+          "classes_scored": 9,
+          "macro_recall": 0.3674875924085285,
+          "per": 0.2877246157176878,
+          "reference_phones": 4619,
+          "uncommon_matches": 101
+        },
+        "even1259_IIT": {
+          "classes_scored": 9,
+          "macro_recall": 0.5016975308641975,
+          "per": 0.297680412371134,
+          "reference_phones": 2328,
+          "uncommon_matches": 61
+        },
+        "even1259_MDK": {
+          "classes_scored": 9,
+          "macro_recall": 0.4051727322560656,
+          "per": 0.2981427174975562,
+          "reference_phones": 5115,
+          "uncommon_matches": 111
+        }
+      }
+    }
+  ]
+}

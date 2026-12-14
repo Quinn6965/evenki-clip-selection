@@ -1,0 +1,78 @@
+GLOBAL
+cluster sizes [12753  9017  5690  8956 13246  7138 10936 15143  8760  8263 14508  2912
+  5174 12225  5128  8749 14433 14381  9092  8343  4550  9889  4716 10877
+ 10210 10237  7679  8050 10187 14265  7925 10850]
+active frames shares speaker [(np.str_('even1259_ADC'), 10626), (np.str_('even1259_AIP'), 19919), (np.str_('even1259_AVN'), 7364), (np.str_('even1259_GNK'), 25149), (np.str_('even1259_LAY'), 43220), (np.str_('even1259_MDL'), 4131), (np.str_('even1259_MDT'), 20350), (np.str_('even1259_PIM'), 7465), (np.str_('even1259_RIB'), 10967), (np.str_('even1259_SDB'), 10368), (np.str_('even1259_SMA'), 35842), (np.str_('even1259_VKY'), 58728), (np.str_('even1259_VNS'), 24751), (np.str_('even1259_VNU'), 25402)]
+Review counts number 1291 spearman 0.9528755019761387 Pearson 0.9554584797148096
+Median activity all and top decile 0.46987951807228917 0.7018072289156626
+Highest decile counts {'even1259_VNS': 18, 'even1259_RIB': 7, 'even1259_VKY': 19, 'even1259_GNK': 39, 'even1259_SMA': 17, 'even1259_SDB': 8, 'even1259_MDT': 1, 'even1259_LAY': 21}
+Within speakers rho min,median,max [0.94640176 0.9831229  0.99244825]
+Review fractions number 1291 spearman 0.35160375734017224 Pearson 0.37472889919062485
+Median activity all and top decile 0.46987951807228917 0.5893574297188755
+Highest decile counts {'even1259_VNS': 19, 'even1259_RIB': 1, 'even1259_VKY': 29, 'even1259_GNK': 75, 'even1259_SMA': 3, 'even1259_MDT': 3}
+Within speakers rho min,median,max [-0.15792282  0.07900544  0.40995808]
+ID classes 14 marginal 0.19301 purity 0.43327 5fold map and prior 0.43219 0.19301 MI bits, fraction 1.1178 0.32083
+dominated clusters 10 mass 0.22666 median and max dominant share 0.39338 0.91827
+highest dominance: cluster,identity,count,share,pool share
+11 even1259_PIM 2912 0.9183 0.0245
+15 even1259_VNS 8749 0.9088 0.0813
+5 even1259_GNK 7138 0.8331 0.0827
+19 even1259_GNK 8343 0.7491 0.0827
+12 even1259_GNK 5174 0.6154 0.0827
+8 even1259_VKY 8760 0.5854 0.193
+18 even1259_VKY 9092 0.5671 0.193
+majority clusters by group Counter({np.str_('even1259_GNK'): 4, np.str_('even1259_LAY'): 2, np.str_('even1259_VKY'): 2, np.str_('even1259_PIM'): 1, np.str_('even1259_VNS'): 1})
+per-identity H(cluster|identity), effective cluster count distribution
+[ 6.82029871  9.02162168 10.25400184 16.16506186 24.38230716]
+ID classes 21 marginal 0.14204 purity 0.3358 5fold map and prior 0.33411 0.14204 MI bits, fraction 1.2275 0.29849
+dominated clusters 8 mass 0.16799 median and max dominant share 0.31361 0.91827
+highest dominance: cluster,identity,count,share,pool share
+11 doreco_even1259_2016_Yerbogachyon_MongoPI_LR7 2912 0.9183 0.0245
+15 doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LR 8749 0.8911 0.0428
+5 doreco_even1259_2007_Ekonda_Khutokogir_Grigoriy_LAv 7138 0.8331 0.0827
+19 doreco_even1259_2007_Ekonda_Khutokogir_Grigoriy_LAv 8343 0.7491 0.0827
+12 doreco_even1259_2007_Ekonda_Khutokogir_Grigoriy_LAv 5174 0.6154 0.0827
+22 doreco_even1259_2007_Ekonda_Khutokogir_Grigoriy_LAv 4716 0.5488 0.0827
+3 doreco_even1259_2011_Hantayskoye_Ozero_Yeryomina_Lyubov_LR 8956 0.5373 0.142
+majority clusters by group Counter({np.str_('doreco_even1259_2007_Ekonda_Khutokogir_Grigoriy_LAv'): 4, np.str_('doreco_even1259_2011_Hantayskoye_Ozero_Yeryomina_Lyubov_LR'): 2, np.str_('doreco_even1259_2016_Yerbogachyon_MongoPI_LR7'): 1, np.str_('doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LR'): 1})
+per-identity H(cluster|identity), effective cluster count distribution
+[ 4.00983419  8.71722918 13.30295261 16.78167721 20.22431327]
+LOCAL PER RECORDING, same all eligible frames for scaling
+cluster sizes [ 6103 12281 10829 13690  3582 11573 16576 12040 10954  8553  7668 13100
+ 10884 14342  4713  1992 14141 10452  8829  3320  6630  9458  7804 10025
+ 10308  7878 11175 10151 10504   470 13466 10791]
+active frames shares speaker [(np.str_('even1259_ADC'), 10626), (np.str_('even1259_AIP'), 19919), (np.str_('even1259_AVN'), 7364), (np.str_('even1259_GNK'), 25149), (np.str_('even1259_LAY'), 43220), (np.str_('even1259_MDL'), 4131), (np.str_('even1259_MDT'), 20350), (np.str_('even1259_PIM'), 7465), (np.str_('even1259_RIB'), 10967), (np.str_('even1259_SDB'), 10368), (np.str_('even1259_SMA'), 35842), (np.str_('even1259_VKY'), 58728), (np.str_('even1259_VNS'), 24751), (np.str_('even1259_VNU'), 25402)]
+Review counts number 1291 spearman 0.9843653316748296 Pearson 0.9833755734103601
+Median activity all and top decile 0.46987951807228917 0.7238955823293173
+Highest decile counts {'even1259_VNS': 19, 'even1259_RIB': 9, 'even1259_VKY': 16, 'even1259_GNK': 18, 'even1259_VNU': 6, 'even1259_AVN': 2, 'even1259_SMA': 10, 'even1259_SDB': 7, 'even1259_MDT': 3, 'even1259_LAY': 40}
+Within speakers rho min,median,max [0.95454545 0.97701769 0.99078503]
+Review fractions number 1291 spearman 0.2939623157638116 Pearson 0.2946903779195877
+Median activity all and top decile 0.46987951807228917 0.5321285140562249
+Highest decile counts {'even1259_VNS': 13, 'even1259_RIB': 7, 'even1259_VKY': 34, 'even1259_GNK': 26, 'even1259_AIP': 2, 'even1259_VNU': 5, 'even1259_AVN': 1, 'even1259_SMA': 6, 'even1259_SDB': 2, 'even1259_MDL': 1, 'even1259_MDT': 7, 'even1259_LAY': 24, 'even1259_PIM': 2}
+Within speakers rho min,median,max [-0.17662338  0.13403701  0.25497445]
+ID classes 14 marginal 0.19301 purity 0.24035 5fold map and prior 0.23574 0.19301 MI bits, fraction 0.2623 0.07529
+dominated clusters 1 mass 0.00154 median and max dominant share 0.23601 0.53404
+highest dominance: cluster,identity,count,share,pool share
+29 even1259_VNS 470 0.534 0.0813
+9 even1259_VNS 8553 0.4594 0.0813
+23 even1259_VKY 10025 0.3878 0.193
+17 even1259_GNK 10452 0.3874 0.0827
+8 even1259_VKY 10954 0.3303 0.193
+24 even1259_VKY 10308 0.3208 0.193
+14 even1259_LAY 4713 0.3208 0.142
+majority clusters by group Counter({np.str_('even1259_VNS'): 1})
+per-identity H(cluster|identity), effective cluster count distribution
+[17.89340873 21.50213648 24.89667538 25.71921293 28.1569007 ]
+ID classes 21 marginal 0.14204 purity 0.1781 5fold map and prior 0.17673 0.14204 MI bits, fraction 0.2833 0.06889
+dominated clusters 0 mass 0.0 median and max dominant share 0.15773 0.41073
+highest dominance: cluster,identity,count,share,pool share
+9 doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LR 8553 0.4107 0.0428
+17 doreco_even1259_2007_Ekonda_Khutokogir_Grigoriy_LAv 10452 0.3874 0.0827
+14 doreco_even1259_2011_Hantayskoye_Ozero_Yeryomina_Lyubov_LR 4713 0.3208 0.142
+12 doreco_even1259_2007_Ekonda_Khutokogir_Grigoriy_LAv 10884 0.2633 0.0827
+28 doreco_even1259_2007_Ekonda_Khutokogir_Grigoriy_LAv 10504 0.2473 0.0827
+29 doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LO3 470 0.2426 0.0185
+15 doreco_even1259_2007_Ekonda_Udygir_Viktor_FSk3 1992 0.2274 0.0835
+majority clusters by group Counter()
+per-identity H(cluster|identity), effective cluster count distribution
+[17.69092571 21.08881418 24.77068159 25.8038478  28.61057276]

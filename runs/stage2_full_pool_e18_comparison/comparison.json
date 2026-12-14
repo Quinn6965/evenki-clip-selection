@@ -1,0 +1,523 @@
+{
+  "log_mel": {
+    "best_dev_per": 0.5651079136690648,
+    "best_epoch": 17,
+    "data_setup_seconds": 10.991687099987757,
+    "empty_excerpts": 1,
+    "exact_excerpts": 8,
+    "long_a": {
+      "matches": 23,
+      "references": 95,
+      "substituted_with_short_a": 32
+    },
+    "per_phone": {
+      "@": {
+        "matches": 301,
+        "predictions": 683,
+        "references": 572
+      },
+      "@:": {
+        "matches": 0,
+        "predictions": 0,
+        "references": 22
+      },
+      "G": {
+        "matches": 4,
+        "predictions": 21,
+        "references": 37
+      },
+      "N": {
+        "matches": 30,
+        "predictions": 59,
+        "references": 161
+      },
+      "S": {
+        "matches": 0,
+        "predictions": 0,
+        "references": 3
+      },
+      "Z": {
+        "matches": 0,
+        "predictions": 0,
+        "references": 1
+      },
+      "a": {
+        "matches": 229,
+        "predictions": 388,
+        "references": 502
+      },
+      "a:": {
+        "matches": 23,
+        "predictions": 90,
+        "references": 95
+      },
+      "b": {
+        "matches": 70,
+        "predictions": 122,
+        "references": 123
+      },
+      "d": {
+        "matches": 125,
+        "predictions": 176,
+        "references": 223
+      },
+      "d_j": {
+        "matches": 66,
+        "predictions": 99,
+        "references": 128
+      },
+      "e": {
+        "matches": 0,
+        "predictions": 0,
+        "references": 9
+      },
+      "e:": {
+        "matches": 1,
+        "predictions": 2,
+        "references": 28
+      },
+      "f": {
+        "matches": 2,
+        "predictions": 8,
+        "references": 7
+      },
+      "g": {
+        "matches": 33,
+        "predictions": 108,
+        "references": 97
+      },
+      "h": {
+        "matches": 40,
+        "predictions": 68,
+        "references": 98
+      },
+      "i": {
+        "matches": 218,
+        "predictions": 394,
+        "references": 407
+      },
+      "i:": {
+        "matches": 13,
+        "predictions": 25,
+        "references": 127
+      },
+      "j": {
+        "matches": 19,
+        "predictions": 41,
+        "references": 50
+      },
+      "k": {
+        "matches": 179,
+        "predictions": 269,
+        "references": 274
+      },
+      "l": {
+        "matches": 112,
+        "predictions": 213,
+        "references": 288
+      },
+      "l_j": {
+        "matches": 0,
+        "predictions": 1,
+        "references": 1
+      },
+      "m": {
+        "matches": 80,
+        "predictions": 144,
+        "references": 174
+      },
+      "n": {
+        "matches": 236,
+        "predictions": 402,
+        "references": 445
+      },
+      "n_j": {
+        "matches": 10,
+        "predictions": 17,
+        "references": 42
+      },
+      "o": {
+        "matches": 48,
+        "predictions": 157,
+        "references": 176
+      },
+      "o:": {
+        "matches": 13,
+        "predictions": 46,
+        "references": 98
+      },
+      "p": {
+        "matches": 7,
+        "predictions": 23,
+        "references": 42
+      },
+      "r": {
+        "matches": 205,
+        "predictions": 305,
+        "references": 269
+      },
+      "s": {
+        "matches": 10,
+        "predictions": 25,
+        "references": 34
+      },
+      "s_j": {
+        "matches": 5,
+        "predictions": 18,
+        "references": 20
+      },
+      "t": {
+        "matches": 157,
+        "predictions": 234,
+        "references": 260
+      },
+      "tS": {
+        "matches": 73,
+        "predictions": 112,
+        "references": 129
+      },
+      "t_j": {
+        "matches": 0,
+        "predictions": 0,
+        "references": 2
+      },
+      "u": {
+        "matches": 173,
+        "predictions": 303,
+        "references": 334
+      },
+      "u:": {
+        "matches": 21,
+        "predictions": 45,
+        "references": 61
+      },
+      "v": {
+        "matches": 0,
+        "predictions": 0,
+        "references": 1
+      },
+      "w": {
+        "matches": 43,
+        "predictions": 90,
+        "references": 154
+      },
+      "z": {
+        "matches": 0,
+        "predictions": 3,
+        "references": 1
+      },
+      "}": {
+        "matches": 0,
+        "predictions": 0,
+        "references": 65
+      }
+    },
+    "per_speaker": {
+      "even1259_DMK": {
+        "deletions": 147,
+        "insertions": 21,
+        "per": 0.559447983014862,
+        "reference_phones": 942,
+        "substitutions": 359
+      },
+      "even1259_GKL": {
+        "deletions": 150,
+        "insertions": 58,
+        "per": 0.61211477151966,
+        "reference_phones": 941,
+        "substitutions": 368
+      },
+      "even1259_IIT": {
+        "deletions": 640,
+        "insertions": 35,
+        "per": 0.5522896039603961,
+        "reference_phones": 3232,
+        "substitutions": 1110
+      },
+      "even1259_MDK": {
+        "deletions": 60,
+        "insertions": 14,
+        "per": 0.5707865168539326,
+        "reference_phones": 445,
+        "substitutions": 180
+      }
+    },
+    "pooled": {
+      "deletions": 997,
+      "insertions": 128,
+      "per": 0.5651079136690648,
+      "reference_phones": 5560,
+      "substitutions": 2017
+    },
+    "reference_classes_with_no_predictions": [
+      "@:",
+      "S",
+      "Z",
+      "e",
+      "t_j",
+      "v",
+      "}"
+    ],
+    "runtime_seconds": 1745.3451549999882
+  },
+  "xlsr": {
+    "best_dev_per": 0.2976618705035971,
+    "best_epoch": 9,
+    "data_setup_seconds": 1974.6409765999997,
+    "empty_excerpts": 0,
+    "exact_excerpts": 45,
+    "long_a": {
+      "matches": 18,
+      "references": 95,
+      "substituted_with_short_a": 61
+    },
+    "per_phone": {
+      "@": {
+        "matches": 349,
+        "predictions": 540,
+        "references": 572
+      },
+      "@:": {
+        "matches": 1,
+        "predictions": 9,
+        "references": 22
+      },
+      "G": {
+        "matches": 2,
+        "predictions": 5,
+        "references": 37
+      },
+      "N": {
+        "matches": 120,
+        "predictions": 151,
+        "references": 161
+      },
+      "S": {
+        "matches": 0,
+        "predictions": 0,
+        "references": 3
+      },
+      "Z": {
+        "matches": 0,
+        "predictions": 0,
+        "references": 1
+      },
+      "a": {
+        "matches": 335,
+        "predictions": 553,
+        "references": 502
+      },
+      "a:": {
+        "matches": 18,
+        "predictions": 43,
+        "references": 95
+      },
+      "b": {
+        "matches": 111,
+        "predictions": 116,
+        "references": 123
+      },
+      "d": {
+        "matches": 173,
+        "predictions": 194,
+        "references": 223
+      },
+      "d_j": {
+        "matches": 106,
+        "predictions": 150,
+        "references": 128
+      },
+      "e": {
+        "matches": 0,
+        "predictions": 3,
+        "references": 9
+      },
+      "e:": {
+        "matches": 6,
+        "predictions": 9,
+        "references": 28
+      },
+      "f": {
+        "matches": 2,
+        "predictions": 12,
+        "references": 7
+      },
+      "g": {
+        "matches": 66,
+        "predictions": 77,
+        "references": 97
+      },
+      "h": {
+        "matches": 77,
+        "predictions": 84,
+        "references": 98
+      },
+      "i": {
+        "matches": 325,
+        "predictions": 483,
+        "references": 407
+      },
+      "i:": {
+        "matches": 66,
+        "predictions": 99,
+        "references": 127
+      },
+      "j": {
+        "matches": 35,
+        "predictions": 46,
+        "references": 50
+      },
+      "k": {
+        "matches": 252,
+        "predictions": 270,
+        "references": 274
+      },
+      "l": {
+        "matches": 232,
+        "predictions": 263,
+        "references": 288
+      },
+      "l_j": {
+        "matches": 0,
+        "predictions": 0,
+        "references": 1
+      },
+      "m": {
+        "matches": 147,
+        "predictions": 173,
+        "references": 174
+      },
+      "n": {
+        "matches": 382,
+        "predictions": 440,
+        "references": 445
+      },
+      "n_j": {
+        "matches": 31,
+        "predictions": 47,
+        "references": 42
+      },
+      "o": {
+        "matches": 74,
+        "predictions": 127,
+        "references": 176
+      },
+      "o:": {
+        "matches": 40,
+        "predictions": 103,
+        "references": 98
+      },
+      "p": {
+        "matches": 28,
+        "predictions": 35,
+        "references": 42
+      },
+      "r": {
+        "matches": 253,
+        "predictions": 271,
+        "references": 269
+      },
+      "s": {
+        "matches": 26,
+        "predictions": 35,
+        "references": 34
+      },
+      "s_j": {
+        "matches": 9,
+        "predictions": 19,
+        "references": 20
+      },
+      "t": {
+        "matches": 236,
+        "predictions": 252,
+        "references": 260
+      },
+      "tS": {
+        "matches": 105,
+        "predictions": 116,
+        "references": 129
+      },
+      "t_j": {
+        "matches": 0,
+        "predictions": 0,
+        "references": 2
+      },
+      "u": {
+        "matches": 269,
+        "predictions": 363,
+        "references": 334
+      },
+      "u:": {
+        "matches": 30,
+        "predictions": 52,
+        "references": 61
+      },
+      "v": {
+        "matches": 0,
+        "predictions": 0,
+        "references": 1
+      },
+      "w": {
+        "matches": 95,
+        "predictions": 135,
+        "references": 154
+      },
+      "z": {
+        "matches": 0,
+        "predictions": 0,
+        "references": 1
+      },
+      "}": {
+        "matches": 5,
+        "predictions": 6,
+        "references": 65
+      }
+    },
+    "per_speaker": {
+      "even1259_DMK": {
+        "deletions": 39,
+        "insertions": 11,
+        "per": 0.3057324840764331,
+        "reference_phones": 942,
+        "substitutions": 238
+      },
+      "even1259_GKL": {
+        "deletions": 43,
+        "insertions": 35,
+        "per": 0.3198724760892667,
+        "reference_phones": 941,
+        "substitutions": 223
+      },
+      "even1259_IIT": {
+        "deletions": 269,
+        "insertions": 40,
+        "per": 0.29548267326732675,
+        "reference_phones": 3232,
+        "substitutions": 646
+      },
+      "even1259_MDK": {
+        "deletions": 29,
+        "insertions": 15,
+        "per": 0.24943820224719102,
+        "reference_phones": 445,
+        "substitutions": 67
+      }
+    },
+    "pooled": {
+      "deletions": 380,
+      "insertions": 101,
+      "per": 0.2976618705035971,
+      "reference_phones": 5560,
+      "substitutions": 1174
+    },
+    "reference_classes_with_no_predictions": [
+      "S",
+      "Z",
+      "l_j",
+      "t_j",
+      "v",
+      "z"
+    ],
+    "runtime_seconds": 3431.8696306000056
+  }
+}

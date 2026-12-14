@@ -1,0 +1,458 @@
+{
+  "403_balanced_10m": {
+    "epoch": 17,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_balanced_10m/best.pt",
+    "policy": "balanced",
+    "seed": 403
+  },
+  "403_balanced_20m": {
+    "epoch": 11,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_balanced_20m/best.pt",
+    "policy": "balanced",
+    "seed": 403
+  },
+  "403_balanced_5m": {
+    "epoch": 18,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_balanced_5m/best.pt",
+    "policy": "balanced",
+    "seed": 403
+  },
+  "403_diversity_10m": {
+    "epoch": 18,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_diversity_10m/best.pt",
+    "policy": "diversity",
+    "seed": 403
+  },
+  "403_diversity_20m": {
+    "epoch": 17,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_diversity_20m/best.pt",
+    "policy": "diversity",
+    "seed": 403
+  },
+  "403_diversity_5m": {
+    "epoch": 18,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_diversity_5m/best.pt",
+    "policy": "diversity",
+    "seed": 403
+  },
+  "403_hybrid_10m": {
+    "epoch": 17,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_hybrid_10m/best.pt",
+    "policy": "hybrid",
+    "seed": 403
+  },
+  "403_hybrid_20m": {
+    "epoch": 14,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_hybrid_20m/best.pt",
+    "policy": "hybrid",
+    "seed": 403
+  },
+  "403_hybrid_5m": {
+    "epoch": 18,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_hybrid_5m/best.pt",
+    "policy": "hybrid",
+    "seed": 403
+  },
+  "403_random_10m": {
+    "epoch": 17,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_random_10m/best.pt",
+    "policy": "random",
+    "seed": 403
+  },
+  "403_random_20m": {
+    "epoch": 11,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_random_20m/best.pt",
+    "policy": "random",
+    "seed": 403
+  },
+  "403_random_5m": {
+    "epoch": 17,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_random_5m/best.pt",
+    "policy": "random",
+    "seed": 403
+  },
+  "403_shared_3m": {
+    "epoch": 18,
+    "minutes": 3,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_shared_3m/best.pt",
+    "policy": "shared",
+    "seed": 403
+  },
+  "403_uncertainty_10m": {
+    "epoch": 18,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_uncertainty_10m/best.pt",
+    "policy": "uncertainty",
+    "seed": 403
+  },
+  "403_uncertainty_20m": {
+    "epoch": 16,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_uncertainty_20m/best.pt",
+    "policy": "uncertainty",
+    "seed": 403
+  },
+  "403_uncertainty_5m": {
+    "epoch": 18,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/403_uncertainty_5m/best.pt",
+    "policy": "uncertainty",
+    "seed": 403
+  },
+  "404_balanced_10m": {
+    "epoch": 18,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_balanced_10m/best.pt",
+    "policy": "balanced",
+    "seed": 404
+  },
+  "404_balanced_20m": {
+    "epoch": 15,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_balanced_20m/best.pt",
+    "policy": "balanced",
+    "seed": 404
+  },
+  "404_balanced_5m": {
+    "epoch": 18,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_balanced_5m/best.pt",
+    "policy": "balanced",
+    "seed": 404
+  },
+  "404_diversity_10m": {
+    "epoch": 18,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_diversity_10m/best.pt",
+    "policy": "diversity",
+    "seed": 404
+  },
+  "404_diversity_20m": {
+    "epoch": 18,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_diversity_20m/best.pt",
+    "policy": "diversity",
+    "seed": 404
+  },
+  "404_diversity_5m": {
+    "epoch": 18,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_diversity_5m/best.pt",
+    "policy": "diversity",
+    "seed": 404
+  },
+  "404_hybrid_10m": {
+    "epoch": 18,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_hybrid_10m/best.pt",
+    "policy": "hybrid",
+    "seed": 404
+  },
+  "404_hybrid_20m": {
+    "epoch": 14,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_hybrid_20m/best.pt",
+    "policy": "hybrid",
+    "seed": 404
+  },
+  "404_hybrid_5m": {
+    "epoch": 18,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_hybrid_5m/best.pt",
+    "policy": "hybrid",
+    "seed": 404
+  },
+  "404_random_10m": {
+    "epoch": 18,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_random_10m/best.pt",
+    "policy": "random",
+    "seed": 404
+  },
+  "404_random_20m": {
+    "epoch": 15,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_random_20m/best.pt",
+    "policy": "random",
+    "seed": 404
+  },
+  "404_random_5m": {
+    "epoch": 18,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_random_5m/best.pt",
+    "policy": "random",
+    "seed": 404
+  },
+  "404_shared_3m": {
+    "epoch": 18,
+    "minutes": 3,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_shared_3m/best.pt",
+    "policy": "shared",
+    "seed": 404
+  },
+  "404_uncertainty_10m": {
+    "epoch": 17,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_uncertainty_10m/best.pt",
+    "policy": "uncertainty",
+    "seed": 404
+  },
+  "404_uncertainty_20m": {
+    "epoch": 15,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_uncertainty_20m/best.pt",
+    "policy": "uncertainty",
+    "seed": 404
+  },
+  "404_uncertainty_5m": {
+    "epoch": 18,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/404_uncertainty_5m/best.pt",
+    "policy": "uncertainty",
+    "seed": 404
+  },
+  "405_balanced_10m": {
+    "epoch": 17,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_balanced_10m/best.pt",
+    "policy": "balanced",
+    "seed": 405
+  },
+  "405_balanced_20m": {
+    "epoch": 16,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_balanced_20m/best.pt",
+    "policy": "balanced",
+    "seed": 405
+  },
+  "405_balanced_5m": {
+    "epoch": 18,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_balanced_5m/best.pt",
+    "policy": "balanced",
+    "seed": 405
+  },
+  "405_diversity_10m": {
+    "epoch": 17,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_diversity_10m/best.pt",
+    "policy": "diversity",
+    "seed": 405
+  },
+  "405_diversity_20m": {
+    "epoch": 14,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_diversity_20m/best.pt",
+    "policy": "diversity",
+    "seed": 405
+  },
+  "405_diversity_5m": {
+    "epoch": 18,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_diversity_5m/best.pt",
+    "policy": "diversity",
+    "seed": 405
+  },
+  "405_hybrid_10m": {
+    "epoch": 16,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_hybrid_10m/best.pt",
+    "policy": "hybrid",
+    "seed": 405
+  },
+  "405_hybrid_20m": {
+    "epoch": 18,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_hybrid_20m/best.pt",
+    "policy": "hybrid",
+    "seed": 405
+  },
+  "405_hybrid_5m": {
+    "epoch": 18,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_hybrid_5m/best.pt",
+    "policy": "hybrid",
+    "seed": 405
+  },
+  "405_random_10m": {
+    "epoch": 18,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_random_10m/best.pt",
+    "policy": "random",
+    "seed": 405
+  },
+  "405_random_20m": {
+    "epoch": 14,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_random_20m/best.pt",
+    "policy": "random",
+    "seed": 405
+  },
+  "405_random_5m": {
+    "epoch": 17,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_random_5m/best.pt",
+    "policy": "random",
+    "seed": 405
+  },
+  "405_shared_3m": {
+    "epoch": 18,
+    "minutes": 3,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_shared_3m/best.pt",
+    "policy": "shared",
+    "seed": 405
+  },
+  "405_uncertainty_10m": {
+    "epoch": 17,
+    "minutes": 10,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_uncertainty_10m/best.pt",
+    "policy": "uncertainty",
+    "seed": 405
+  },
+  "405_uncertainty_20m": {
+    "epoch": 16,
+    "minutes": 20,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_uncertainty_20m/best.pt",
+    "policy": "uncertainty",
+    "seed": 405
+  },
+  "405_uncertainty_5m": {
+    "epoch": 18,
+    "minutes": 5,
+    "model": "xlsr",
+    "path": "runs/stage3_full/405_uncertainty_5m/best.pt",
+    "policy": "uncertainty",
+    "seed": 405
+  },
+  "cnn_399": {
+    "epoch": 16,
+    "minutes": null,
+    "model": "cnn",
+    "path": "runs/stage2_qualification/cnn_399/best.pt",
+    "policy": null,
+    "seed": 399
+  },
+  "cnn_400": {
+    "epoch": 16,
+    "minutes": null,
+    "model": "cnn",
+    "path": "runs/stage2_qualification/cnn_400/best.pt",
+    "policy": null,
+    "seed": 400
+  },
+  "cnn_401": {
+    "epoch": 13,
+    "minutes": null,
+    "model": "cnn",
+    "path": "runs/stage2_qualification/cnn_401/best.pt",
+    "policy": null,
+    "seed": 401
+  },
+  "linear_399": {
+    "epoch": 17,
+    "minutes": null,
+    "model": "linear",
+    "path": "runs/stage2_qualification/linear_399/best.pt",
+    "policy": null,
+    "seed": 399
+  },
+  "linear_400": {
+    "epoch": 17,
+    "minutes": null,
+    "model": "linear",
+    "path": "runs/stage2_qualification/linear_400/best.pt",
+    "policy": null,
+    "seed": 400
+  },
+  "linear_401": {
+    "epoch": 18,
+    "minutes": null,
+    "model": "linear",
+    "path": "runs/stage2_qualification/linear_401/best.pt",
+    "policy": null,
+    "seed": 401
+  },
+  "xlsr_399": {
+    "epoch": 7,
+    "minutes": null,
+    "model": "xlsr",
+    "path": "runs/stage2_qualification/xlsr_399/best.pt",
+    "policy": null,
+    "seed": 399
+  },
+  "xlsr_400": {
+    "epoch": 14,
+    "minutes": null,
+    "model": "xlsr",
+    "path": "runs/stage2_qualification/xlsr_400/best.pt",
+    "policy": null,
+    "seed": 400
+  },
+  "xlsr_401": {
+    "epoch": 12,
+    "minutes": null,
+    "model": "xlsr",
+    "path": "runs/stage2_qualification/xlsr_401/best.pt",
+    "policy": null,
+    "seed": 401
+  }
+}

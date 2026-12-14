@@ -1,0 +1,18 @@
+# Local Python and Jupyter files
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+/Evenki_reproduced.ipynb
+
+# Training files and downloaded inputs
+*.pt
+*.pth
+/data/pretrained/
+/runs/*/public.npy
+/archive/data/source/
+
+# LaTeX build logs
+*.aux
+*.log
+*.out
+*.synctex.gz

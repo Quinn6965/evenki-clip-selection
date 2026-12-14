@@ -1,0 +1,24 @@
+[
+  {
+    "dev_feasible": 497,
+    "dev_infeasible": 0,
+    "dev_loss": 25.251858594192107,
+    "dev_per": 2.7005395683453237,
+    "epoch": 1,
+    "seconds": 0.17101760000150534,
+    "train_feasible": 75,
+    "train_infeasible": 0,
+    "train_loss": 28.309463475545247
+  },
+  {
+    "dev_feasible": 497,
+    "dev_infeasible": 0,
+    "dev_loss": 25.10906035655461,
+    "dev_per": 2.667985611510791,
+    "epoch": 2,
+    "seconds": 0.1752215000014985,
+    "train_feasible": 75,
+    "train_infeasible": 0,
+    "train_loss": 27.768441975911458
+  }
+]

@@ -1,0 +1,696 @@
+{
+  "clustering_seconds": 3.7237142999947537,
+  "elapsed_seconds": 216.85688640002627,
+  "encoded_clips": 56,
+  "mode": "pilot",
+  "public_cache_seconds": 47.82159100001445,
+  "reload_matches": [
+    "doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@0/even1259_w002990",
+    "doreco_even1259_2008_Tura_Lapuko_FB@5/even1259_w007842",
+    "doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@0/even1259_w008800",
+    "doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@0/even1259_w013516"
+  ],
+  "reload_seconds": 2.7980549999920186,
+  "rounds": {
+    "402_hybrid_5m": {
+      "development": {
+        "best_dev_per": 0.5910071942446044,
+        "best_epoch": 18,
+        "command_seconds": 157.98321910001687,
+        "data_setup_seconds": 117.21341189998202,
+        "empty_excerpts": 1,
+        "exact_excerpts": 2,
+        "feature_seconds": 114.8274738000182,
+        "long_a": {
+          "matches": 6,
+          "references": 95,
+          "substituted_with_short_a": 12
+        },
+        "optimizer_updates": 270,
+        "per_phone": {
+          "@": {
+            "matches": 281,
+            "predictions": 606,
+            "references": 572
+          },
+          "@:": {
+            "matches": 0,
+            "predictions": 0,
+            "references": 22
+          },
+          "G": {
+            "matches": 0,
+            "predictions": 1,
+            "references": 37
+          },
+          "N": {
+            "matches": 44,
+            "predictions": 56,
+            "references": 161
+          },
+          "S": {
+            "matches": 0,
+            "predictions": 0,
+            "references": 3
+          },
+          "Z": {
+            "matches": 0,
+            "predictions": 0,
+            "references": 1
+          },
+          "a": {
+            "matches": 116,
+            "predictions": 177,
+            "references": 502
+          },
+          "a:": {
+            "matches": 6,
+            "predictions": 13,
+            "references": 95
+          },
+          "b": {
+            "matches": 65,
+            "predictions": 99,
+            "references": 123
+          },
+          "d": {
+            "matches": 135,
+            "predictions": 172,
+            "references": 223
+          },
+          "d_j": {
+            "matches": 63,
+            "predictions": 102,
+            "references": 128
+          },
+          "e": {
+            "matches": 0,
+            "predictions": 0,
+            "references": 9
+          },
+          "e:": {
+            "matches": 0,
+            "predictions": 0,
+            "references": 28
+          },
+          "f": {
+            "matches": 0,
+            "predictions": 0,
+            "references": 7
+          },
+          "g": {
+            "matches": 45,
+            "predictions": 60,
+            "references": 97
+          },
+          "h": {
+            "matches": 31,
+            "predictions": 60,
+            "references": 98
+          },
+          "i": {
+            "matches": 173,
+            "predictions": 316,
+            "references": 407
+          },
+          "i:": {
+            "matches": 8,
+            "predictions": 15,
+            "references": 127
+          },
+          "j": {
+            "matches": 7,
+            "predictions": 23,
+            "references": 50
+          },
+          "k": {
+            "matches": 185,
+            "predictions": 201,
+            "references": 274
+          },
+          "l": {
+            "matches": 51,
+            "predictions": 64,
+            "references": 288
+          },
+          "l_j": {
+            "matches": 0,
+            "predictions": 0,
+            "references": 1
+          },
+          "m": {
+            "matches": 77,
+            "predictions": 96,
+            "references": 174
+          },
+          "n": {
+            "matches": 373,
+            "predictions": 593,
+            "references": 445
+          },
+          "n_j": {
+            "matches": 0,
+            "predictions": 0,
+            "references": 42
+          },
+          "o": {
+            "matches": 45,
+            "predictions": 120,
+            "references": 176
+          },
+          "o:": {
+            "matches": 4,
+            "predictions": 6,
+            "references": 98
+          },
+          "p": {
+            "matches": 1,
+            "predictions": 1,
+            "references": 42
+          },
+          "r": {
+            "matches": 166,
+            "predictions": 219,
+            "references": 269
+          },
+          "s": {
+            "matches": 2,
+            "predictions": 3,
+            "references": 34
+          },
+          "s_j": {
+            "matches": 3,
+            "predictions": 5,
+            "references": 20
+          },
+          "t": {
+            "matches": 192,
+            "predictions": 235,
+            "references": 260
+          },
+          "tS": {
+            "matches": 31,
+            "predictions": 34,
+            "references": 129
+          },
+          "t_j": {
+            "matches": 0,
+            "predictions": 0,
+            "references": 2
+          },
+          "u": {
+            "matches": 215,
+            "predictions": 329,
+            "references": 334
+          },
+          "u:": {
+            "matches": 10,
+            "predictions": 24,
+            "references": 61
+          },
+          "v": {
+            "matches": 0,
+            "predictions": 0,
+            "references": 1
+          },
+          "w": {
+            "matches": 29,
+            "predictions": 39,
+            "references": 154
+          },
+          "z": {
+            "matches": 0,
+            "predictions": 0,
+            "references": 1
+          },
+          "}": {
+            "matches": 0,
+            "predictions": 0,
+            "references": 65
+          }
+        },
+        "per_speaker": {
+          "even1259_DMK": {
+            "classes_scored": 5,
+            "deletions": 337,
+            "insertions": 8,
+            "macro_recall": 0.065,
+            "per": 0.5934182590233545,
+            "reference_phones": 942,
+            "substitutions": 214,
+            "uncommon_matches": 4
+          },
+          "even1259_GKL": {
+            "classes_scored": 7,
+            "deletions": 270,
+            "insertions": 34,
+            "macro_recall": 0.023809523809523808,
+            "per": 0.5972369819341127,
+            "reference_phones": 941,
+            "substitutions": 258,
+            "uncommon_matches": 1
+          },
+          "even1259_IIT": {
+            "classes_scored": 9,
+            "deletions": 1180,
+            "insertions": 35,
+            "macro_recall": 0.027777777777777776,
+            "per": 0.5869430693069307,
+            "reference_phones": 3232,
+            "substitutions": 682,
+            "uncommon_matches": 1
+          },
+          "even1259_MDK": {
+            "classes_scored": 7,
+            "deletions": 188,
+            "insertions": 7,
+            "macro_recall": 0.0,
+            "per": 0.6022471910112359,
+            "reference_phones": 445,
+            "substitutions": 73,
+            "uncommon_matches": 0
+          }
+        },
+        "pooled": {
+          "deletions": 1975,
+          "insertions": 84,
+          "per": 0.5910071942446044,
+          "reference_phones": 5560,
+          "substitutions": 1227
+        },
+        "reference_classes_with_no_predictions": [
+          "@:",
+          "S",
+          "Z",
+          "e",
+          "e:",
+          "f",
+          "l_j",
+          "n_j",
+          "t_j",
+          "v",
+          "z",
+          "}"
+        ],
+        "runtime_seconds": 155.55082589999074,
+        "training_excerpts": 118,
+        "training_seconds": 16.931753399956506,
+        "uncommon": {
+          "classes_scored": 9,
+          "macro_recall": 0.025848117024587614,
+          "matches": 6,
+          "per_phone": {
+            "@:": {
+              "false_positives": 0,
+              "matches": 0,
+              "recall": 0.0,
+              "references": 22
+            },
+            "G": {
+              "false_positives": 1,
+              "matches": 0,
+              "recall": 0.0,
+              "references": 37
+            },
+            "e": {
+              "false_positives": 0,
+              "matches": 0,
+              "recall": 0.0,
+              "references": 9
+            },
+            "e:": {
+              "false_positives": 0,
+              "matches": 0,
+              "recall": 0.0,
+              "references": 28
+            },
+            "f": {
+              "false_positives": 0,
+              "matches": 0,
+              "recall": 0.0,
+              "references": 7
+            },
+            "n_j": {
+              "false_positives": 0,
+              "matches": 0,
+              "recall": 0.0,
+              "references": 42
+            },
+            "p": {
+              "false_positives": 0,
+              "matches": 1,
+              "recall": 0.023809523809523808,
+              "references": 42
+            },
+            "s": {
+              "false_positives": 1,
+              "matches": 2,
+              "recall": 0.058823529411764705,
+              "references": 34
+            },
+            "s_j": {
+              "false_positives": 2,
+              "matches": 3,
+              "recall": 0.15,
+              "references": 20
+            }
+          }
+        },
+        "validation_seconds": 21.322714499983704,
+        "without_speaker": {
+          "even1259_DMK": {
+            "classes_scored": 9,
+            "macro_recall": 0.018518518518518517,
+            "per": 0.5905153746210481,
+            "reference_phones": 4618,
+            "uncommon_matches": 2
+          },
+          "even1259_GKL": {
+            "classes_scored": 9,
+            "macro_recall": 0.0261278944074643,
+            "per": 0.5897380385364798,
+            "reference_phones": 4619,
+            "uncommon_matches": 5
+          },
+          "even1259_IIT": {
+            "classes_scored": 9,
+            "macro_recall": 0.028950617283950614,
+            "per": 0.5966494845360825,
+            "reference_phones": 2328,
+            "uncommon_matches": 5
+          },
+          "even1259_MDK": {
+            "classes_scored": 9,
+            "macro_recall": 0.02824074074074074,
+            "per": 0.5900293255131965,
+            "reference_phones": 5115,
+            "uncommon_matches": 6
+          }
+        }
+      },
+      "exposure": {
+        "annotation_seconds": 300,
+        "clips_by_recording": {
+          "doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LO2": 2,
+          "doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LO3": 1,
+          "doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LR": 1,
+          "doreco_even1259_2006_Ozero_Podvalnoe_Buneeva_LR": 5,
+          "doreco_even1259_2007_Chirinda_Eldogir_Valentina_FM1": 1,
+          "doreco_even1259_2007_Chirinda_Eldogir_Valentina_FSk10": 3,
+          "doreco_even1259_2007_Chirinda_Eldogir_Valentina_FSk9": 1,
+          "doreco_even1259_2007_Ekonda_Khutokogir_Grigoriy_LAv": 5,
+          "doreco_even1259_2007_Ekonda_Pankagir_LAv": 2,
+          "doreco_even1259_2007_Ekonda_Udygir_Viktor_FSk3": 5,
+          "doreco_even1259_2007_Mutoray_Dmitriev_LO1": 3,
+          "doreco_even1259_2007_Strelka_Andreeva_LR1": 2,
+          "doreco_even1259_2007_Strelka_Andreeva_LR6_1_F": 3,
+          "doreco_even1259_2008_Tutonchany_Bondareva_LR1": 5,
+          "doreco_even1259_2008_Tutonchany_Lapushkina_LAv2": 4,
+          "doreco_even1259_2011_Hantayskoye_Ozero_Chemprogir_Antonina_Dmitriyevna_LB1": 3,
+          "doreco_even1259_2011_Hantayskoye_Ozero_Turskaya_Minna_Dmitriyevna_FB2": 1,
+          "doreco_even1259_2011_Hantayskoye_Ozero_Turskaya_Minna_Dmitriyevna_L": 1,
+          "doreco_even1259_2011_Hantayskoye_Ozero_Turskaya_Minna_Dmitriyevna_LR1": 1,
+          "doreco_even1259_2011_Hantayskoye_Ozero_Yeryomina_Lyubov_LR": 6,
+          "doreco_even1259_2016_Yerbogachyon_MongoPI_LR7": 5
+        },
+        "clips_by_speaker": {
+          "even1259_ADC": 3,
+          "even1259_AIP": 2,
+          "even1259_AVN": 3,
+          "even1259_GNK": 5,
+          "even1259_LAY": 6,
+          "even1259_MDL": 4,
+          "even1259_MDT": 3,
+          "even1259_PIM": 5,
+          "even1259_RIB": 5,
+          "even1259_SDB": 5,
+          "even1259_SMA": 5,
+          "even1259_VKY": 5,
+          "even1259_VNS": 4,
+          "even1259_VNU": 5
+        },
+        "empty_clip_ids": [
+          "doreco_even1259_2008_Tutonchany_Lapushkina_LAv2@65",
+          "doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LO3@155",
+          "doreco_even1259_2007_Ekonda_Udygir_Viktor_FSk3@525",
+          "doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LR@230",
+          "doreco_even1259_2006_Ozero_Podvalnoe_Buneeva_LR@120"
+        ],
+        "excerpts": 118,
+        "phone_counts": {
+          "@": 149,
+          "@:": 9,
+          "G": 9,
+          "N": 28,
+          "S": 0,
+          "S_j": 2,
+          "Z": 2,
+          "a": 111,
+          "a:": 25,
+          "b": 32,
+          "d": 36,
+          "d_j": 32,
+          "e": 1,
+          "e:": 1,
+          "f": 2,
+          "g": 37,
+          "h": 31,
+          "i": 108,
+          "i:": 27,
+          "j": 16,
+          "k": 51,
+          "l": 64,
+          "l_j": 0,
+          "m": 52,
+          "n": 102,
+          "n_j": 5,
+          "o": 50,
+          "o:": 28,
+          "p": 9,
+          "r": 70,
+          "s": 14,
+          "s_j": 14,
+          "t": 80,
+          "tS": 30,
+          "t_j": 0,
+          "u": 84,
+          "u:": 15,
+          "v": 1,
+          "w": 45,
+          "z": 1,
+          "}": 1
+        },
+        "phone_tokens": 1374,
+        "speakers_per_phone": {
+          "@": 14,
+          "@:": 4,
+          "G": 5,
+          "N": 11,
+          "S": 0,
+          "S_j": 1,
+          "Z": 2,
+          "a": 14,
+          "a:": 11,
+          "b": 11,
+          "d": 13,
+          "d_j": 11,
+          "e": 1,
+          "e:": 1,
+          "f": 2,
+          "g": 14,
+          "h": 11,
+          "i": 14,
+          "i:": 11,
+          "j": 9,
+          "k": 14,
+          "l": 14,
+          "l_j": 0,
+          "m": 13,
+          "n": 14,
+          "n_j": 4,
+          "o": 13,
+          "o:": 11,
+          "p": 5,
+          "r": 13,
+          "s": 7,
+          "s_j": 6,
+          "t": 14,
+          "tS": 8,
+          "t_j": 0,
+          "u": 14,
+          "u:": 9,
+          "v": 1,
+          "w": 13,
+          "z": 1,
+          "}": 1
+        },
+        "usable_seconds": 114.092
+      },
+      "ranking": {
+        "candidates": 56,
+        "constant_uncertainty_picks": 0,
+        "initial_diversity": {
+          "max": 0.35160032684194653,
+          "median": 0.33307673638797486,
+          "min": 0.3010213994021991
+        },
+        "mass": {
+          "max": 0.24295467138290405,
+          "median": 0.17885295301675797,
+          "min": 0.12860599160194397
+        },
+        "nonblank_fraction": {
+          "max": 0.04545454680919647,
+          "median": 0.009821256622672081,
+          "min": 0.0
+        },
+        "ranking_seconds": 2.2034661999787204,
+        "uncertainty": {
+          "max": 0.6243752241134644,
+          "median": 0.3671122193336487,
+          "min": 0.22199857234954834
+        }
+      }
+    },
+    "402_shared_3m": {
+      "exposure": {
+        "annotation_seconds": 180,
+        "clips_by_recording": {
+          "doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LO2": 2,
+          "doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LO3": 1,
+          "doreco_even1259_2006_Ozero_Podvalnoe_Buneeva_LR": 2,
+          "doreco_even1259_2007_Chirinda_Eldogir_Valentina_FSk10": 2,
+          "doreco_even1259_2007_Ekonda_Khutokogir_Grigoriy_LAv": 2,
+          "doreco_even1259_2007_Ekonda_Pankagir_LAv": 2,
+          "doreco_even1259_2007_Ekonda_Udygir_Viktor_FSk3": 3,
+          "doreco_even1259_2007_Mutoray_Dmitriev_LO1": 3,
+          "doreco_even1259_2007_Strelka_Andreeva_LR1": 2,
+          "doreco_even1259_2007_Strelka_Andreeva_LR6_1_F": 1,
+          "doreco_even1259_2008_Tutonchany_Bondareva_LR1": 3,
+          "doreco_even1259_2008_Tutonchany_Lapushkina_LAv2": 3,
+          "doreco_even1259_2011_Hantayskoye_Ozero_Chemprogir_Antonina_Dmitriyevna_LB1": 2,
+          "doreco_even1259_2011_Hantayskoye_Ozero_Turskaya_Minna_Dmitriyevna_FB2": 1,
+          "doreco_even1259_2011_Hantayskoye_Ozero_Turskaya_Minna_Dmitriyevna_LR1": 1,
+          "doreco_even1259_2011_Hantayskoye_Ozero_Yeryomina_Lyubov_LR": 3,
+          "doreco_even1259_2016_Yerbogachyon_MongoPI_LR7": 3
+        },
+        "clips_by_speaker": {
+          "even1259_ADC": 2,
+          "even1259_AIP": 2,
+          "even1259_AVN": 3,
+          "even1259_GNK": 2,
+          "even1259_LAY": 3,
+          "even1259_MDL": 3,
+          "even1259_MDT": 2,
+          "even1259_PIM": 3,
+          "even1259_RIB": 2,
+          "even1259_SDB": 3,
+          "even1259_SMA": 3,
+          "even1259_VKY": 2,
+          "even1259_VNS": 3,
+          "even1259_VNU": 3
+        },
+        "empty_clip_ids": [
+          "doreco_even1259_2008_Tutonchany_Lapushkina_LAv2@65",
+          "doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LO3@155",
+          "doreco_even1259_2007_Ekonda_Udygir_Viktor_FSk3@525"
+        ],
+        "excerpts": 73,
+        "phone_counts": {
+          "@": 88,
+          "@:": 7,
+          "G": 9,
+          "N": 15,
+          "S": 0,
+          "S_j": 2,
+          "Z": 2,
+          "a": 75,
+          "a:": 18,
+          "b": 19,
+          "d": 22,
+          "d_j": 16,
+          "e": 1,
+          "e:": 0,
+          "f": 0,
+          "g": 20,
+          "h": 15,
+          "i": 59,
+          "i:": 10,
+          "j": 10,
+          "k": 29,
+          "l": 41,
+          "l_j": 0,
+          "m": 39,
+          "n": 54,
+          "n_j": 3,
+          "o": 24,
+          "o:": 16,
+          "p": 6,
+          "r": 37,
+          "s": 8,
+          "s_j": 9,
+          "t": 53,
+          "tS": 20,
+          "t_j": 0,
+          "u": 51,
+          "u:": 10,
+          "v": 1,
+          "w": 26,
+          "z": 1,
+          "}": 1
+        },
+        "phone_tokens": 817,
+        "speakers_per_phone": {
+          "@": 14,
+          "@:": 3,
+          "G": 5,
+          "N": 9,
+          "S": 0,
+          "S_j": 1,
+          "Z": 2,
+          "a": 14,
+          "a:": 10,
+          "b": 9,
+          "d": 13,
+          "d_j": 10,
+          "e": 1,
+          "e:": 0,
+          "f": 0,
+          "g": 12,
+          "h": 9,
+          "i": 14,
+          "i:": 8,
+          "j": 6,
+          "k": 12,
+          "l": 14,
+          "l_j": 0,
+          "m": 12,
+          "n": 13,
+          "n_j": 3,
+          "o": 10,
+          "o:": 9,
+          "p": 5,
+          "r": 13,
+          "s": 6,
+          "s_j": 6,
+          "t": 13,
+          "tS": 8,
+          "t_j": 0,
+          "u": 14,
+          "u:": 6,
+          "v": 1,
+          "w": 10,
+          "z": 1,
+          "}": 1
+        },
+        "usable_seconds": 68.071
+      },
+      "ranking": {}
+    }
+  },
+  "scipy": "1.18.1",
+  "seeds": [
+    402
+  ],
+  "weights_sha256": "2ad6f8ff9711c7acc72fbc6ffcdba6bc2582fba92c6b056d71de8a4ed77b6b22"
+}

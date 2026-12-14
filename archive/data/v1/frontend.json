@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "sample_rate": 16000,
+  "n_fft": 400,
+  "window_samples": 400,
+  "hop_samples": 160,
+  "center": false,
+  "window": "periodic Hann",
+  "mel_bands": 40,
+  "mel_scale": "HTK",
+  "power": 2,
+  "log": "natural",
+  "power_floor": 1e-10,
+  "resampling": "torchaudio sinc_interp_hann, width 6, rolloff 0.99, recording-level",
+  "mixdown": "arithmetic channel mean on normalized float32 PCM",
+  "clip_seconds": 5,
+  "include_tail": false,
+  "active_dbfs": -45.0,
+  "minimum_active_fraction": 0.1,
+  "activity_measure": "fraction of 25 ms feature windows with unweighted RMS >= threshold"
+}

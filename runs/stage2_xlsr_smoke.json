@@ -1,0 +1,129 @@
+{
+  "purpose": "XLS-R variable-length, gradient and reload smoke test",
+  "weights_sha256": "2ad6f8ff9711c7acc72fbc6ffcdba6bc2582fba92c6b056d71de8a4ed77b6b22",
+  "threads": 2,
+  "timed_train_and_dev_excerpts": [
+    {
+      "split": "train",
+      "span_id": "doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LR@25/even1259_w000472",
+      "samples": 1280,
+      "native_frames": 3,
+      "ctc_frames": 6,
+      "seconds": 0.45221139999921434
+    },
+    {
+      "split": "train",
+      "span_id": "doreco_even1259_2006_Ozero_Bolshoe_Sovetskoe_Saygotin_LR@50/even1259_w000511",
+      "samples": 7824,
+      "native_frames": 24,
+      "ctc_frames": 47,
+      "seconds": 0.45866649999516085
+    },
+    {
+      "split": "train",
+      "span_id": "doreco_even1259_2007_Chirinda_Eldogir_Valentina_FSk9@30/even1259_w002185",
+      "samples": 10720,
+      "native_frames": 33,
+      "ctc_frames": 65,
+      "seconds": 0.6480088999960572
+    },
+    {
+      "split": "train",
+      "span_id": "doreco_even1259_2008_Tutonchany_Bondareva_LR1@15/even1259_w008216",
+      "samples": 13952,
+      "native_frames": 43,
+      "ctc_frames": 85,
+      "seconds": 0.7306549000059022
+    },
+    {
+      "split": "train",
+      "span_id": "doreco_even1259_2011_Hantayskoye_Ozero_Chemprogir_Antonina_Dmitriyevna_LB1@100/even1259_w009534",
+      "samples": 18432,
+      "native_frames": 57,
+      "ctc_frames": 113,
+      "seconds": 0.9951351000054274
+    },
+    {
+      "split": "train",
+      "span_id": "doreco_even1259_2011_Hantayskoye_Ozero_Yeryomina_Lyubov_LR@70/even1259_w010779",
+      "samples": 24928,
+      "native_frames": 77,
+      "ctc_frames": 154,
+      "seconds": 1.057187200000044
+    },
+    {
+      "split": "train",
+      "span_id": "doreco_even1259_2007_Ekonda_Udygir_Viktor_FSk3@125/even1259_w004976",
+      "samples": 59920,
+      "native_frames": 187,
+      "ctc_frames": 373,
+      "seconds": 2.3579701999988174
+    },
+    {
+      "split": "dev",
+      "span_id": "doreco_even1259_2008_Tura_Lapuko_FB@40/even1259_w007881",
+      "samples": 2400,
+      "native_frames": 7,
+      "ctc_frames": 13,
+      "seconds": 0.2778109999926528
+    },
+    {
+      "split": "dev",
+      "span_id": "doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@125/even1259_w013787",
+      "samples": 7376,
+      "native_frames": 22,
+      "ctc_frames": 44,
+      "seconds": 0.41622139999526553
+    },
+    {
+      "split": "dev",
+      "span_id": "doreco_even1259_2008_Tura_Lapuko_FB@50/even1259_w007894",
+      "samples": 9904,
+      "native_frames": 30,
+      "ctc_frames": 60,
+      "seconds": 0.5126724000001559
+    },
+    {
+      "split": "dev",
+      "span_id": "doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@205/even1259_w008900",
+      "samples": 12608,
+      "native_frames": 39,
+      "ctc_frames": 77,
+      "seconds": 0.6700046999903861
+    },
+    {
+      "split": "dev",
+      "span_id": "doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@160/even1259_w013856",
+      "samples": 16048,
+      "native_frames": 49,
+      "ctc_frames": 98,
+      "seconds": 1.131913799996255
+    },
+    {
+      "split": "dev",
+      "span_id": "doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@135/even1259_w014264",
+      "samples": 20944,
+      "native_frames": 65,
+      "ctc_frames": 129,
+      "seconds": 1.4230491999915102
+    },
+    {
+      "split": "dev",
+      "span_id": "doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@20/even1259_w014396",
+      "samples": 66384,
+      "native_frames": 207,
+      "ctc_frames": 413,
+      "seconds": 3.259906299994327
+    }
+  ],
+  "median_encode_seconds": 0.7003297999981442,
+  "max_encode_seconds": 3.259906299994327,
+  "boundary_waveform_samples": [
+    400,
+    560,
+    80000
+  ],
+  "ctc_feasible": 4,
+  "ctc_loss_before_update": 19.925708770751953,
+  "checkpoint_reload_bitwise_identical": true
+}

@@ -1,0 +1,3 @@
+# The manifests use byte offsets and checksums. Keep original line endings.
+archive/data/** -text
+data/** -text

@@ -1,0 +1,498 @@
+﻿excerpt_id,speaker_id,reference,log_mel_prediction,xlsr_prediction,log_mel_per_percent,xlsr_per_percent,reference_phones,log_mel_substitutions,xlsr_substitutions,log_mel_deletions,xlsr_deletions,log_mel_insertions,xlsr_insertions,span_id
+even1259_w002990,even1259_DMK,k i s l o k a n d u: i n d @ n a,tS i t a: k a: n b u: G i w d_j a n a,k i l a k a: n d u: i n d_j a n @,62.50,37.50,16,8,5,1,1,1,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@0/even1259_w002990
+even1259_w002995,even1259_DMK,a h i s_j i b i s_j o: f t a: d u:,a j i s_j i b i o: t i d u:,a j i s_j i b i s o: w t a d u:,28.57,28.57,14,2,4,2,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@5/even1259_w002995
+even1259_w003002,even1259_DMK,h u t o w b i d @ r @ n t a: d u:,t u t @ l b i g @ r a n d a d a,t u t @ l b i d_j @ r a n t a d o:,50.00,43.75,16,8,7,0,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@10/even1259_w003002
+even1259_w003006,even1259_DMK,h a w a l_j d a N k i: w,a w a n d_j a N tS @ w,n a w a l d_j a N k i: w,45.45,27.27,11,4,3,1,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@15/even1259_w003006
+even1259_w003008,even1259_DMK,t u r u d u:,t d u @ n d u:,t u r u d u:,50.00,0.00,6,2,0,0,0,1,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@15/even1259_w003008
+even1259_w003010,even1259_DMK,r a d i o k o m i t @ t t u:,r a a k @ @ tS @ t @,r a d_j a k a m i d_j a t u:,64.29,50.00,14,5,5,4,2,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@20/even1259_w003010
+even1259_w003012,even1259_DMK,@ N k i: w g o r o j o,a n N tS @ k o r @ l,@ N k i: l g o r @ a,81.82,36.36,11,8,3,1,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@20/even1259_w003012
+even1259_w003016,even1259_DMK,k a b i n @ t @ l d u: t @ G @ t t_j a n @ @ d i N o b i N k i: w g o r o j o,s a r @ l @ t a d u t @ tS a r @ d_j a o r r tS i w @ r @ r,k a b i n_j i t a l d u: t @ N @ t tS a n a d_j @ a N o: b i N k i: l w u r @ l i,70.27,43.24,37,17,16,9,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@25/even1259_w003016
+even1259_w003022,even1259_DMK,h u r u N k i: w,@ r u n tS @ w,h u r u N k i: w,62.50,0.00,8,4,0,1,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@30/even1259_w003022
+even1259_w003024,even1259_DMK,h u r u m u: l i N k i: w,u r m @ r i n tS @,h u r u m u l i N k i: w,66.67,8.33,12,5,1,3,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@30/even1259_w003024
+even1259_w003026,even1259_DMK,d i: s k i:,g k i:,d i s k i:,60.00,20.00,5,1,1,2,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@35/even1259_w003026
+even1259_w003028,even1259_DMK,a g i: l a,a G i l a,a g i l a:,40.00,40.00,5,2,2,0,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@35/even1259_w003028
+even1259_w003030,even1259_DMK,s_j i p k a m i n a: d @,tS i: k a: m i: n a,i tS i p k a: m i n a d_j i,72.73,54.55,11,5,5,3,0,0,1,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@40/even1259_w003030
+even1259_w003032,even1259_DMK,k i s l o k a n d u: g u n i w k i: l,a k a: d u G u n @ t i,k i l a k a: n d u: w u n i k i l,77.78,33.33,18,7,4,7,2,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@40/even1259_w003032
+even1259_w003036,even1259_DMK,k i s l o k a n t i k i @ m @ N k i: w,a k a: n t @ k i m @ n tS @ l,k i l a k a: n t i k i: @ m a N k i: w,63.16,26.32,19,7,4,5,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@50/even1259_w003036
+even1259_w003039,even1259_DMK,o r o r d i,o r o r d_j @ m,o r o r d_j i,50.00,16.67,6,2,1,0,0,1,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@50/even1259_w003039
+even1259_w003042,even1259_DMK,d a l n u n m i,z a b u n n m b i,d_j a l n u n m i,62.50,12.50,8,4,1,0,0,1,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@55/even1259_w003042
+even1259_w003046,even1259_DMK,d i: s k i:,b i k i:,d i s k i:,60.00,20.00,5,2,1,1,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@60/even1259_w003046
+even1259_w003048,even1259_DMK,o r o r t i k i,o r o r k i k i,o r o r t i k i:,12.50,12.50,8,1,1,0,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@60/even1259_w003048
+even1259_w003050,even1259_DMK,t a r t i k i @ m @ N k i: w u n b u r a n d i,a t i d_j i m @ tS k u n m r a: n @,t a t i k i: m a N k i: w u n b u r a n d_j i,52.17,21.74,23,5,3,7,2,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@65/even1259_w003050
+even1259_w003054,even1259_DMK,p a l a t k a l a:,o l l p k a l o,o l a: t k @ l a:,55.56,44.44,9,4,3,1,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@65/even1259_w003054
+even1259_w003057,even1259_DMK,t a: d u k o r o r d i b u l t a l i N k i: w,t a: r d u k o r o r d_j @ w u l t a r d u:,t a: d u k r o r d_j i w u l t a: l i N k i:,45.45,22.73,22,6,3,3,2,1,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@70/even1259_w003057
+even1259_w003061,even1259_DMK,t u l o s_j i N k i: w k p k a r a,h u l @ s_j i n d u: k a: t k a: a r @,t u l @ s_j i n g i: f k a p k a: r @,62.50,43.75,16,9,6,0,0,1,1,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@75/even1259_w003061
+even1259_w003064,even1259_DMK,n o n o n @ d @ l i n h @ g d i,m o n @ n @ d_j i l i d a r d @,m o: n o n a d_j @ l i n h @ g t i,56.25,31.25,16,8,5,1,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@75/even1259_w003064
+even1259_w003069,even1259_DMK,b i r a,b @ r @,b i k @,50.00,50.00,4,2,2,0,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@80/even1259_w003069
+even1259_w003071,even1259_DMK,b u l t a d i N k i: w,u t a d_j @ n tS,b u l t a d_j i N k i: w,72.73,9.09,11,4,1,4,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@80/even1259_w003071
+even1259_w003075,even1259_DMK,N i n a k i n d i,i n a i n i,n i n a k i n i,33.33,22.22,9,0,1,3,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@85/even1259_w003075
+even1259_w003077,even1259_DMK,t a r h o:,t a a: r o,t a g o:,60.00,40.00,5,3,1,0,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@85/even1259_w003077
+even1259_w003081,even1259_DMK,t a r,t a r,t a: r,0.00,33.33,3,0,1,0,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@85/even1259_w003081
+even1259_w003083,even1259_DMK,h o b d o l o n b i f k i:,d_j a l o n b i k,h o w d_j a l n b i f k i:,53.85,30.77,13,2,3,5,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@90/even1259_w003083
+even1259_w003086,even1259_DMK,N i n a k i n g o g o l d @ n d o,b @ n a t i h @ w o r d @ m d a,N i n a k i n N o w o l d a n b a,58.82,29.41,17,9,5,1,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@90/even1259_w003086
+even1259_w003090,even1259_DMK,t a r d a t i l d a N o s,k a: r d a t i G d_j a n o:,t a r d a t l d_j a n o: s,53.85,30.77,13,6,3,1,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@95/even1259_w003090
+even1259_w003093,even1259_DMK,s_j i p k a n m @,i p k a: n m @,tS i p k a: n m @ n,25.00,37.50,8,1,2,1,0,0,1,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@95/even1259_w003093
+even1259_w003096,even1259_DMK,g o g o d a r a n,h o w o d o r @,g o g u o d_j a r @,55.56,44.44,9,4,2,1,1,0,1,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@100/even1259_w003096
+even1259_w003098,even1259_DMK,t a r t i k i u G u s a k i t h u r u N n @ n d @,t a t i k i g u s @ G i r @ r @ n a d a @,t a t i k i: g u s a k i t u r u N n a n d @,52.00,24.00,25,9,3,4,3,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@100/even1259_w003098
+even1259_w003102,even1259_DMK,t a: d u: d a,t a: d u: r a,t a d u d a,16.67,33.33,6,1,2,0,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@105/even1259_w003102
+even1259_w003104,even1259_DMK,b u l t a N n @ n d @ p @ k t @ r o n i N n @ n d @,b @ r t a: n a n d u k @ r t a r a r i N a @ r b @ n,b u l t a: N @ n d @ p @ k t a r a n i N @ n d @,57.69,19.23,26,13,3,1,2,1,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@105/even1259_w003104
+even1259_w003109,even1259_DMK,u m u k o n t @ r g a n i: d u:,h @ k o g a r g a d_j d @,u k o n t @ r d a n_j i: d u: n,60.00,33.33,15,6,2,3,2,0,1,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@110/even1259_w003109
+even1259_w003112,even1259_DMK,i l a n m a,i l a m a:,l a n m a,33.33,16.67,6,1,0,1,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@115/even1259_w003112
+even1259_w003114,even1259_DMK,t u g N i n a k i n d i b a k a d a N a s,p @ l m i n a t i n_j d_j @ b @ k a d_j a n a r,t u N i n a k i n d_j @ b a k a d_j a n a s,57.14,23.81,21,12,4,0,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@115/even1259_w003114
+even1259_w003118,even1259_DMK,t a: d u k h i N i l g @ n b u r u r a k i n,t a r u k @ i l g a n b u r @ r @,t a d u k i N i l d @ n b u r u r @ k i: n,50.00,22.73,22,6,4,5,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@120/even1259_w003118
+even1259_w003122,even1259_DMK,h u N t a,t o n k @,h u m t o:,100.00,40.00,5,5,2,0,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@120/even1259_w003122
+even1259_w003125,even1259_DMK,@ l u n,o l u n,o l u: n,25.00,50.00,4,1,2,0,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@125/even1259_w003125
+even1259_w003129,even1259_DMK,t u l @ s_j i l i N @ r @ w,h u l @ s_j i r n a r @,t u l @: s i l i N n a l @ w,46.15,38.46,13,4,4,2,0,0,1,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@130/even1259_w003129
+even1259_w003132,even1259_DMK,b i r a j a l d u l i:,b i r a j o n b @ l i:,b i r a j a l d u l i,36.36,9.09,11,4,1,0,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@135/even1259_w003132
+even1259_w003136,even1259_DMK,u r @ k o: r d u l i:,r @ k o r d @ l @,u r o k o: r d u: l i,40.00,30.00,10,3,3,1,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@140/even1259_w003136
+even1259_w003138,even1259_DMK,i: d u: w @ l o l o k i t,i d o: o l l o k i: t,d u w @ l o l o k i: t,50.00,25.00,12,4,2,2,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@145/even1259_w003138
+even1259_w003141,even1259_DMK,i: d u: t a: d u k,d @ t o: d u k,i d u: t a d u k,37.50,25.00,8,2,2,1,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@145/even1259_w003141
+even1259_w003144,even1259_DMK,u G u s a k i t p @ l,o o tS a i t k a n,u s a k i t p a l,72.73,27.27,11,6,1,2,2,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@145/even1259_w003144
+even1259_w003146,even1259_DMK,@ r u k t a l i N k i: w u n,g @ a r k a r i n tS w,@ r u k t a l i N k i: n,71.43,14.29,14,5,0,4,2,1,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@150/even1259_w003146
+even1259_w003148,even1259_DMK,g i r k u m a t p @ l,d_j @ k o: m a k o: n,g i r k u m a t p a l,72.73,9.09,11,6,1,2,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@150/even1259_w003148
+even1259_w003150,even1259_DMK,t u g d o t @ h o:,p u g d o: d a h o,t u k d o: t @ h o:,55.56,22.22,9,5,2,0,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@160/even1259_w003150
+even1259_w003153,even1259_DMK,h @ b d a l o: n b i N k i: n,h o r d_j a l o n b @ tS i,h o p d_j a l o: n b i n k i: l,64.29,35.71,14,7,5,2,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@160/even1259_w003153
+even1259_w003158,even1259_DMK,d @ N k @ j a w @ l,d @ n k tS @ j o l,d i N k i: j @ w a,50.00,50.00,10,2,4,2,1,1,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@165/even1259_w003158
+even1259_w003160,even1259_DMK,k a p k a n d u: t a G a d a n,k @ k a: d u t a r a d a r,k a p k a: n d u t a g a d_j a n,46.67,26.67,15,5,4,2,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@165/even1259_w003160
+even1259_w003163,even1259_DMK,d @ l a k i: w @ l t a G a d a N a n,d_j a l @ k w @ r t a: r a d_j a n a a n,d_j @ l @ k i: w @ l t a r a d_j a n a l,55.56,33.33,18,8,6,1,0,1,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@170/even1259_w003163
+even1259_w003166,even1259_DMK,u m n o u l u k i: t a G a p s a: b i s a: n,@ a n b o: N u l u k t a r @ a: b i s_j o:,u m n o: u l u k i: t a r o p s a: b i s o: n,61.90,19.05,21,7,4,4,0,2,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@175/even1259_w003166
+even1259_w003171,even1259_DMK,a d i: a d i: d a,a t z a n d i d a: n,i j a l d i d a:,75.00,75.00,8,4,6,0,0,2,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@180/even1259_w003171
+even1259_w003178,even1259_DMK,b @ j n o: u d a l w a n i s @ d a N o s,b @ j i h a w u d_j a w o n d_j a @ h o,b @ j i N o: w u d_j a l w a n i s_j i d_j @ w o: s,65.00,50.00,20,7,8,4,0,2,2,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@185/even1259_w003178
+even1259_w003183,even1259_DMK,u d a l w a t i n d a n t a k i l u d a l w a t i n i s_j @ d @ N o: s,@ d_j a l w @ t i d a n t a k r @ tS a w @ t i i @ s_j i a o:,u d_j a l w @ t i n d_j a n t a k i: r u d_j a l w @ t } m i s_j i d_j a n o: s,47.06,38.24,34,10,13,6,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@190/even1259_w003183
+even1259_w003188,even1259_DMK,h o r o k i: l a p @ k t i r o n d @ N o: s,o r o k i: G i l o: p @ f t a r a g d_j a m o,h o r o k i: l a: p p @ k t a r a n d_j @ N o: s,61.90,23.81,21,9,4,2,0,2,1,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@195/even1259_w003188
+even1259_w003191,even1259_DMK,h @ l a k i: l a,d l a k i l a,h i l a k i: l a,37.50,12.50,8,2,1,1,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@195/even1259_w003191
+even1259_w003193,even1259_DMK,@ m i g u n @ h @ l a k i: l a,@ m i g u r @ i r a t i @,@ m i g u n a h i l a k i: l @,53.33,20.00,15,6,3,2,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@200/even1259_w003193
+even1259_w003197,even1259_DMK,b u l t a d @ N o: s,g u r t a: d i l a:,b u l t a: d_j i N a: s,70.00,40.00,10,6,4,1,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@205/even1259_w003197
+even1259_w003199,even1259_DMK,d @ w d o: j i,d_j d o: i j i,d_j a d o: j i,57.14,42.86,7,1,2,2,1,1,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@210/even1259_w003199
+even1259_w003201,even1259_DMK,b @ j N o: j @,b @ a @,b @ j N j a,57.14,28.57,7,1,1,3,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@210/even1259_w003201
+even1259_w003203,even1259_DMK,b @ j u n @,b @ @ @,b u j u: n @,50.00,33.33,6,1,2,2,0,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@210/even1259_w003203
+even1259_w003205,even1259_DMK,o r o r d i b i d a n @ o r o r w o t a h i: k t a d a d a N a: s,o r o r d @ b i d_j a d o h @ r w k a t a r @ r @ o,o r o r g i b i d_j a n o: o r o r w @ t a j i t a d_j @ d_j @ N o: s,56.25,37.50,32,11,11,7,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@220/even1259_w003205
+even1259_w003210,even1259_DMK,o n @ d i d a N a: s t a r i N i l w i,o n n_j i d_j i d_j a d k a: r i i r w i,o n n_j i: d_j @ d_j @ N o: s t a r i N i l w i,57.89,36.84,19,7,6,3,0,1,1,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@220/even1259_w003210
+even1259_w003213,even1259_DMK,n i k a a l i: t i n,d @ k o: l i: t i,n_j i k o: l i t i n,50.00,40.00,10,3,3,2,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@225/even1259_w003213
+even1259_w003216,even1259_DMK,o N k o l i: t i n,o a n k o n i: t @ r,u l k o l i t i,55.56,44.44,9,4,3,0,1,1,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@225/even1259_w003216
+even1259_w003218,even1259_DMK,t u r u k o k i t t u l a:,t u k @ k i: k @ l o,t u r u k a k i: p t u l o: r,61.54,38.46,13,5,4,3,0,0,1,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@230/even1259_w003218
+even1259_w003222,even1259_DMK,t a s s_j a N a: s,t a s a: d a,t a s s a N a:,62.50,25.00,8,3,1,2,1,0,0,doreco_even1259_2007_Chirinda_Khutokogir_Dmitriy_LF_L@235/even1259_w003222
+even1259_w007842,even1259_GKL,b i,b i,b i,0.00,0.00,2,0,0,0,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@5/even1259_w007842
+even1259_w007846,even1259_GKL,a N i d_j a N n a m,n u d_j a n @,h a N i d_j a N n a m,66.67,11.11,9,3,0,3,0,0,1,doreco_even1259_2008_Tura_Lapuko_FB@10/even1259_w007846
+even1259_w007848,even1259_GKL,d_j u l a: j i N @ n @ d_j @ N n @ m,d_j u l a: r N a n @ d_j u N @,d_j u l a: j i N a n a d_j a N m @ n,37.50,31.25,16,3,5,3,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@15/even1259_w007848
+even1259_w007851,even1259_GKL,t o l g o k i: l d u:,t a: k o k l m,t o l k o k i: l n,60.00,30.00,10,3,2,3,1,0,0,doreco_even1259_2008_Tura_Lapuko_FB@15/even1259_w007851
+even1259_w007855,even1259_GKL,a N i l a: b i,a n l a u n j m,a n_j i: l o: b i,100.00,42.86,7,6,3,0,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB@20/even1259_w007855
+even1259_w007859,even1259_GKL,d a G a m a: m,d a r o r o n,d a g a w a n,71.43,57.14,7,5,4,0,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@25/even1259_w007859
+even1259_w007861,even1259_GKL,m o h a l a:,m o: r l a:,m o: h a l a,50.00,33.33,6,2,2,1,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@25/even1259_w007861
+even1259_w007863,even1259_GKL,t a r m o h a l d u l a:,t a m a: N a n n u w o o,t a r m o: h a n d a w o,66.67,41.67,12,6,5,1,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB@30/even1259_w007863
+even1259_w007866,even1259_GKL,i r @: k t @ l,@ r k u n,i r o: k t a l,71.43,28.57,7,3,2,2,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@30/even1259_w007866
+even1259_w007868,even1259_GKL,b i r @,b i h @,b i r o,25.00,25.00,4,1,1,0,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@30/even1259_w007868
+even1259_w007870,even1259_GKL,h a k t } r i w tS u o: d a n,a k @ i k l d o,a t a r i tS o: w o d a n,71.43,50.00,14,4,5,6,2,0,0,doreco_even1259_2008_Tura_Lapuko_FB@35/even1259_w007870
+even1259_w007873,even1259_GKL,t a d u k,t r d u,t a d u k,40.00,0.00,5,1,0,1,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@35/even1259_w007873
+even1259_w007875,even1259_GKL,a N i l b i,a m @,a N i l w i,83.33,16.67,6,2,1,3,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@40/even1259_w007875
+even1259_w007877,even1259_GKL,o r o r b i,o r o r w u,o r o r u w i,33.33,33.33,6,2,1,0,0,0,1,doreco_even1259_2008_Tura_Lapuko_FB@40/even1259_w007877
+even1259_w007879,even1259_GKL,i l d a,i l @ k a @,i l d o:,75.00,25.00,4,1,1,0,0,2,0,doreco_even1259_2008_Tura_Lapuko_FB@40/even1259_w007879
+even1259_w007881,even1259_GKL,b i,b u,d,50.00,100.00,2,1,1,0,1,0,0,doreco_even1259_2008_Tura_Lapuko_FB@40/even1259_w007881
+even1259_w007885,even1259_GKL,e: k u n o: d a n,i u n u w a d @,e: k u n o: d a,75.00,12.50,8,4,0,1,1,1,0,doreco_even1259_2008_Tura_Lapuko_FB@45/even1259_w007885
+even1259_w007888,even1259_GKL,t a d u k b i d o: l d } m,t d u w d o: d u n,t a d u b i d o: l d i n,53.85,23.08,13,3,2,4,1,0,0,doreco_even1259_2008_Tura_Lapuko_FB@45/even1259_w007888
+even1259_w007892,even1259_GKL,@ m @ d_j @ r @,m @ d i r @,u m a d_j @ r o r,42.86,57.14,7,2,3,1,0,0,1,doreco_even1259_2008_Tura_Lapuko_FB@50/even1259_w007892
+even1259_w007894,even1259_GKL,e: k u n m a l,j e: h u l m a: n,e: k u n m a n,71.43,14.29,7,4,1,0,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB@50/even1259_w007894
+even1259_w007897,even1259_GKL,a N i l,a r @,a N l o,75.00,50.00,4,2,2,1,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@50/even1259_w007897
+even1259_w007899,even1259_GKL,o r o r N @ n @ d_j @ r @,o r r o r l @ n @ d_j @ r @,o r o r N a n a d_j @ r @,16.67,16.67,12,1,2,0,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB@50/even1259_w007899
+even1259_w007902,even1259_GKL,g u g a r @ t tS @ r @,o k o r o tS u r,g u g o r i tS o r @ n,72.73,45.45,11,5,3,3,1,0,1,doreco_even1259_2008_Tura_Lapuko_FB@55/even1259_w007902
+even1259_w007904,even1259_GKL,g u g a r @ l @ d o: l d } m,m o k r d u l m,g u g @: r a n d o l d i n,71.43,50.00,14,4,6,6,1,0,0,doreco_even1259_2008_Tura_Lapuko_FB@55/even1259_w007904
+even1259_w007907,even1259_GKL,k @ N g i l o: r t } n,k o n l o r t @ l,h o n g i: l o: r t @ k,63.64,54.55,11,5,6,2,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@60/even1259_w007907
+even1259_w007909,even1259_GKL,k @ N g i l o: r i n,k o l l l l r,k a N d i l o: r i m,70.00,30.00,10,4,3,3,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@60/even1259_w007909
+even1259_w007913,even1259_GKL,e: k u n m a l,i h u l m a r,e: k u n m a l o:,57.14,14.29,7,4,0,0,0,0,1,doreco_even1259_2008_Tura_Lapuko_FB@65/even1259_w007913
+even1259_w007915,even1259_GKL,h u k t } p d_j a p k i:,h @ t u l tS @ k i,h u k t @ g d_j a p k i:,72.73,18.18,11,6,2,2,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@65/even1259_w007915
+even1259_w007917,even1259_GKL,a N i l,a N,a N i n,50.00,25.00,4,0,1,2,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@70/even1259_w007917
+even1259_w007919,even1259_GKL,b @ j @ l,m @ j r l,b @ j @ r,40.00,20.00,5,2,1,0,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@70/even1259_w007919
+even1259_w007921,even1259_GKL,a N i l t } n,a n b @ n,a t a n,71.43,57.14,7,3,1,2,3,0,0,doreco_even1259_2008_Tura_Lapuko_FB@70/even1259_w007921
+even1259_w007925,even1259_GKL,d o: l d } w r a,b o l d @ l w a a:,d o: l d u: r @,75.00,37.50,8,5,2,0,1,1,0,doreco_even1259_2008_Tura_Lapuko_FB@75/even1259_w007925
+even1259_w007927,even1259_GKL,b i a N i m,b i n u m,b i a N i m,50.00,0.00,6,2,0,1,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@80/even1259_w007927
+even1259_w007930,even1259_GKL,N o: l @ l i m b i,N o: l @ l n @,N l @ N i n b,44.44,44.44,9,2,2,2,2,0,0,doreco_even1259_2008_Tura_Lapuko_FB@80/even1259_w007930
+even1259_w007933,even1259_GKL,e: k u n o: d a n,i u n u d a r,e: k u n u d a,50.00,25.00,8,3,1,1,1,0,0,doreco_even1259_2008_Tura_Lapuko_FB@85/even1259_w007933
+even1259_w007936,even1259_GKL,i l i m,j i n,i h i n,75.00,50.00,4,2,2,1,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@90/even1259_w007936
+even1259_w007938,even1259_GKL,i t @ p k @ l i m t a d u k,i t @ k o n @ n t a: r h @ k,i t @ p k @: n i n t a: l u k,64.29,35.71,14,7,5,1,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB@90/even1259_w007938
+even1259_w007944,even1259_GKL,o: k i r b i t @ p k @ l i m d @:,o: l a: l w t o: l k @ r u d o:,o k i b i t @: f k @ d_j i n d o:,68.75,43.75,16,9,6,2,1,0,0,doreco_even1259_2008_Tura_Lapuko_FB@95/even1259_w007944
+even1259_w007948,even1259_GKL,t a d u k,t r u g u l,t a d u k @,80.00,20.00,5,3,0,0,0,1,1,doreco_even1259_2008_Tura_Lapuko_FB@95/even1259_w007948
+even1259_w007950,even1259_GKL,t a r i l,t a: r @ l,t a r i w,40.00,20.00,5,2,1,0,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@95/even1259_w007950
+even1259_w007954,even1259_GKL,b i g u n i m,n @ g u n @ m,b i g u n_j @ m,42.86,28.57,7,3,2,0,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@100/even1259_w007954
+even1259_w007959,even1259_GKL,e: k u n m a l t a o: d a n m o: l k @ w u t tS a m,i r u m a r k @ l o d a: r m a: l k tS n,e: k u n m a l t a o d a n m o @: l k @ u tS @ m,70.83,25.00,24,10,3,6,2,1,1,doreco_even1259_2008_Tura_Lapuko_FB@100/even1259_w007959
+even1259_w007963,even1259_GKL,t u g d o: b i,t u d o l u j,t u l d o: b i,71.43,14.29,7,5,1,0,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@105/even1259_w007963
+even1259_w007966,even1259_GKL,d_j u l o: s k i: h u k t } w u h i n @ m,d_j u r a t i m t u m u n w,d_j o u l o: s k i: G u k t u w o a,73.68,47.37,19,8,4,6,4,0,1,doreco_even1259_2008_Tura_Lapuko_FB@105/even1259_w007966
+even1259_w007969,even1259_GKL,e: k u n d a,j u k u d a: n,k u n d a,83.33,16.67,6,4,0,0,1,1,0,doreco_even1259_2008_Tura_Lapuko_FB@110/even1259_w007969
+even1259_w007971,even1259_GKL,a s_j i n,a s n,a s_j i n,50.00,0.00,4,1,0,1,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB@110/even1259_w007971
+even1259_w007979,even1259_GKL,u m u k o: n b @ j @ t u t o n tS a n @ G a n,@ m u k o: b @ @ t u tS a n tS a: n a a n,o m u k o n b a j a r t o t a n tS a: n a N a n,36.36,45.45,22,5,9,3,0,0,1,doreco_even1259_2008_Tura_Lapuko_FB_2@10/even1259_w007979
+even1259_w007983,even1259_GKL,m i n d u: u l g u tS o: n @ n,i d u l u o: n a n,m i n d o: l g u s_j o: n a n,42.86,28.57,14,1,3,5,1,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@15/even1259_w007983
+even1259_w007986,even1259_GKL,@ r o,o r r,o r r o,66.67,66.67,3,2,1,0,0,0,1,doreco_even1259_2008_Tura_Lapuko_FB_2@15/even1259_w007986
+even1259_w007988,even1259_GKL,b @ j @,b @ w @,b @ j o,25.00,25.00,4,1,1,0,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@25/even1259_w007988
+even1259_w007992,even1259_GKL,a N i d u k g u l @ l d u k,a d u: g u n @ l l @ k o,h a m i: d u g u l @ r d u k,57.14,35.71,14,4,3,3,1,1,1,doreco_even1259_2008_Tura_Lapuko_FB_2@30/even1259_w007992
+even1259_w007997,even1259_GKL,h @ t i: s_j i b i n @,o a k i s_j i l i n @,h o r t i tS @ m i n a m,50.00,80.00,10,5,6,0,0,0,2,doreco_even1259_2008_Tura_Lapuko_FB_2@35/even1259_w007997
+even1259_w008002,even1259_GKL,a N i l a: i,a r m u n a: l i: n,a N i l a: i,116.67,0.00,6,4,0,0,0,3,0,doreco_even1259_2008_Tura_Lapuko_FB_2@40/even1259_w008002
+even1259_w008004,even1259_GKL,b u l t a n a: s tS a,b u t o: r a s tS a a:,b u l t a n a w tS a:,50.00,30.00,10,3,3,1,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB_2@40/even1259_w008004
+even1259_w008008,even1259_GKL,o r o r d u l a: i,o r o d u n a: r @,o r o r d u l a: h i,44.44,11.11,9,2,0,1,0,1,1,doreco_even1259_2008_Tura_Lapuko_FB_2@45/even1259_w008008
+even1259_w008010,even1259_GKL,a N i d u:,a i n u,a N i d u:,60.00,0.00,5,2,0,1,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@50/even1259_w008010
+even1259_w008012,even1259_GKL,d o l b o l t o n o,d a l b @ r l t o r,d a l b a l t a n a,50.00,40.00,10,3,4,1,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB_2@50/even1259_w008012
+even1259_w008014,even1259_GKL,i s t a n,i a: m,i s t a n,80.00,0.00,5,2,0,2,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@50/even1259_w008014
+even1259_w008018,even1259_GKL,a N i d a: j i,a i: d a r @,a N i: i l d a j a,71.43,57.14,7,4,2,1,0,0,2,doreco_even1259_2008_Tura_Lapuko_FB_2@55/even1259_w008018
+even1259_w008020,even1259_GKL,d_j u w i,d_j u w i:,d_j u w i,25.00,0.00,4,1,0,0,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@55/even1259_w008020
+even1259_w008023,even1259_GKL,n @ k @ d_j @ r @ n,a n @ k @ d_j @ r @,n u k @ d_j @ r @ n,22.22,11.11,9,0,1,1,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB_2@60/even1259_w008023
+even1259_w008025,even1259_GKL,i l d a,i r d a l,i l l o:,50.00,50.00,4,1,2,0,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB_2@60/even1259_w008025
+even1259_w008027,even1259_GKL,@ r d a,@ r n t o:,o r d o:,75.00,50.00,4,2,2,0,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB_2@60/even1259_w008027
+even1259_w008029,even1259_GKL,d_j u k tS a w a,@ i n i tS r,d_j u k tS a,100.00,28.57,7,6,0,1,2,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@65/even1259_w008029
+even1259_w008031,even1259_GKL,a N i w a n b i d_j @: k p o n,a a N b i d_j a l a:,a N i j a b i d_j o: p o n,64.29,28.57,14,4,2,5,2,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@65/even1259_w008031
+even1259_w008036,even1259_GKL,a N i l w i,a l w i,a N i l w i,33.33,0.00,6,0,0,2,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@70/even1259_w008036
+even1259_w008038,even1259_GKL,h a w o d a l w i,h r w l a w i n,h a w o d a l w i,55.56,0.00,9,2,0,2,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB_2@70/even1259_w008038
+even1259_w008040,even1259_GKL,h @ t i: l w i,k a k i l,w a t i l i m,85.71,71.43,7,4,5,2,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@75/even1259_w008040
+even1259_w008043,even1259_GKL,@ d_j a m a: t t @ G r o,i j a m a: r t a r @ n,d_j a m a t i r @,63.64,54.55,11,7,3,0,3,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@75/even1259_w008043
+even1259_w008050,even1259_GKL,u r k u r a,u r r k @ l a:,u r k u r @,66.67,16.67,6,3,1,0,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB_2@80/even1259_w008050
+even1259_w008052,even1259_GKL,a N i l i n,a l @ m,a m i l i n,66.67,16.67,6,2,1,2,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@80/even1259_w008052
+even1259_w008056,even1259_GKL,t o l g o k i: d u: b i d_j @ r @,t u l l a l a: h i: d u w d_j @ r @,t o r l g o k i: d b i d_j @ r @,60.00,13.33,15,6,0,1,1,2,1,doreco_even1259_2008_Tura_Lapuko_FB_2@85/even1259_w008056
+even1259_w008061,even1259_GKL,m o: r t } n a tS i r,m o: r @ l n a l,m o: r t a n a s_j i l,50.00,30.00,10,3,3,2,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@90/even1259_w008061
+even1259_w008064,even1259_GKL,i l o: o: d a,i j l o: w d a: n,i l o: d a: n,66.67,50.00,6,2,3,0,0,2,0,doreco_even1259_2008_Tura_Lapuko_FB_2@90/even1259_w008064
+even1259_w008067,even1259_GKL,u N u n d u k,h u d u l,u n d u k,57.14,28.57,7,2,0,2,2,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@95/even1259_w008067
+even1259_w008073,even1259_GKL,d_j a l i n,d_j a m,d_j a N @ n,60.00,40.00,5,1,2,2,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@100/even1259_w008073
+even1259_w008075,even1259_GKL,a N i d u k,a b @ k,a N i n d u k,66.67,16.67,6,2,0,2,0,0,1,doreco_even1259_2008_Tura_Lapuko_FB_2@100/even1259_w008075
+even1259_w008078,even1259_GKL,g u l @ l d u k @ m @ r @ d @: i s_j @ n o:,o l @ l d @ l k @ l m @ r l a k a: n a w,g u l @ l d u k @ m a r @ d o: i s_j o n @,65.00,20.00,20,9,4,2,0,2,0,doreco_even1259_2008_Tura_Lapuko_FB_2@100/even1259_w008078
+even1259_w008082,even1259_GKL,a N i l a:,a u n a:,a N i l a:,60.00,0.00,5,2,0,1,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@105/even1259_w008082
+even1259_w008084,even1259_GKL,i s_j @ n o: r @ g u n n @,b i o: l o r u n n u n,i s_j o n o: r w u n n a,75.00,33.33,12,6,3,2,1,1,0,doreco_even1259_2008_Tura_Lapuko_FB_2@105/even1259_w008084
+even1259_w008087,even1259_GKL,i d u: n u N a n u r i n @ r @ n,i e: n @ l n a l a: a r r h @ r j n n @ r r r a n,i d u n u N a n u r i n @ r r @ n,100.00,12.50,16,8,1,0,0,8,1,doreco_even1259_2008_Tura_Lapuko_FB_2@105/even1259_w008087
+even1259_w008093,even1259_GKL,a N i l a: n,a n a: n,a N i l a n,50.00,16.67,6,1,1,2,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@110/even1259_w008093
+even1259_w008095,even1259_GKL,n u N a r t } n,n u r k o n,n u N a r t i n,50.00,12.50,8,2,1,2,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@115/even1259_w008095
+even1259_w008097,even1259_GKL,u d_j a l i: n N @ n @ d_j @ r @,d_j a w i n N @ n @ d_j i r @,u d_j a d i N N o: n a d_j @ r @,28.57,35.71,14,3,5,1,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@115/even1259_w008097
+even1259_w008100,even1259_GKL,@ m @ r @ d @:,o m @ r @ d a w n,a m o r @ d o:,57.14,42.86,7,2,3,0,0,2,0,doreco_even1259_2008_Tura_Lapuko_FB_2@115/even1259_w008100
+even1259_w008104,even1259_GKL,d_j u n a tS i n @ tS @,d_j u n tS i l @ tS @,d_j u n a a tS i n a tS @ l,20.00,30.00,10,1,1,1,0,0,2,doreco_even1259_2008_Tura_Lapuko_FB_2@120/even1259_w008104
+even1259_w008108,even1259_GKL,a N i d_j a r a,a n u j a r @ r,a N i d_j a w a,71.43,14.29,7,4,1,0,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB_2@120/even1259_w008108
+even1259_w008112,even1259_GKL,t o l g o k i: l,p a l a k i l,t a r l g a k i: w @ n,62.50,75.00,8,4,3,1,0,0,3,doreco_even1259_2008_Tura_Lapuko_FB_2@125/even1259_w008112
+even1259_w008114,even1259_GKL,b i m n_j i n b i d_j @ r @,b i n @ l i d_j @ r @,b i m n_j i: n b i d_j @ r @ n,41.67,16.67,12,3,1,2,0,0,1,doreco_even1259_2008_Tura_Lapuko_FB_2@125/even1259_w008114
+even1259_w008117,even1259_GKL,o r o r i n,o r o r r @,o r o r i m,33.33,16.67,6,2,1,0,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@130/even1259_w008117
+even1259_w008121,even1259_GKL,o N k o d_j o r o,h a k o d d_j @ r @ w,u N k o d_j @ r r @,75.00,50.00,8,4,3,0,0,2,1,doreco_even1259_2008_Tura_Lapuko_FB_2@135/even1259_w008121
+even1259_w008125,even1259_GKL,u d_j a l t } n,@ d_j a k u m,u d_j a r k i n,71.43,42.86,7,4,3,1,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@140/even1259_w008125
+even1259_w008127,even1259_GKL,a tS i r,a s_j i l,a s_j i,50.00,50.00,4,2,1,0,1,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@145/even1259_w008127
+even1259_w008129,even1259_GKL,i d u: d o:,i u d_j d u d o o n,i: d u l d o:,120.00,60.00,5,2,2,0,0,4,1,doreco_even1259_2008_Tura_Lapuko_FB_2@145/even1259_w008129
+even1259_w008131,even1259_GKL,i: l o:,j l o: w,i l o:,66.67,33.33,3,1,1,0,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB_2@145/even1259_w008131
+even1259_w008134,even1259_GKL,h u r u r @,k h u r u l r,h u r u G @,50.00,16.67,6,2,1,0,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB_2@150/even1259_w008134
+even1259_w008136,even1259_GKL,u d_j a l t } n a tS i r,d_j a r k @ n a l,u d_j a t i n a s_j i r,63.64,27.27,11,4,2,3,1,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@150/even1259_w008136
+even1259_w008139,even1259_GKL,@ tS @ l t @: i tS @ w r @,@ i s_j @ k @ s_j r a,@ tS @ k t @ j i i tS @ w u r @,75.00,41.67,12,6,2,3,0,0,3,doreco_even1259_2008_Tura_Lapuko_FB_2@150/even1259_w008139
+even1259_w008142,even1259_GKL,t a d u k g u n i m t @,t a r @ g u n @ d @,t a l u w u i l @,50.00,50.00,12,4,3,2,3,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@155/even1259_w008142
+even1259_w008145,even1259_GKL,a N u l d a d_j i w o l d a,a l t @ j d_j u w n d o: @,a N k t @ d_j i w @ l d o:,76.92,46.15,13,9,5,1,1,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@155/even1259_w008145
+even1259_w008149,even1259_GKL,i: l a n u N a r t } n o: r a,j l @ r a w a: a r t u m @ w a r o,i l a n a w a r k i n o: r @,85.71,42.86,14,9,6,0,0,3,0,doreco_even1259_2008_Tura_Lapuko_FB_2@160/even1259_w008149
+even1259_w008153,even1259_GKL,o n o: d a,o o: r r a w d a:,o n u d a,120.00,20.00,5,3,1,0,0,3,0,doreco_even1259_2008_Tura_Lapuko_FB_2@160/even1259_w008153
+even1259_w008157,even1259_GKL,@ d u: b i s_j o b i m tS @ l,@ l d u b i o: b i N k,o d u l b i s_j o: w b i N tS o l,61.54,53.85,13,4,5,3,0,1,2,doreco_even1259_2008_Tura_Lapuko_FB_2@165/even1259_w008157
+even1259_w008161,even1259_GKL,t u g d o:,t u d @,t u l d o w,40.00,60.00,5,1,2,1,0,0,1,doreco_even1259_2008_Tura_Lapuko_FB_2@165/even1259_w008161
+even1259_w008166,even1259_GKL,n u N a r w a t } n,N r w a t o m,n u N a r w a r t i n,50.00,20.00,10,2,1,3,0,0,1,doreco_even1259_2008_Tura_Lapuko_FB_2@170/even1259_w008166
+even1259_w008168,even1259_GKL,a N i tS a h i n tS a,a m tS a m tS w,a m i s_j a h a n tS a,60.00,30.00,10,3,3,3,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@170/even1259_w008168
+even1259_w008170,even1259_GKL,h u r u p tS o,o r u l u k @,h u r u k tS o,85.71,14.29,7,4,1,1,0,1,0,doreco_even1259_2008_Tura_Lapuko_FB_2@170/even1259_w008170
+even1259_w008172,even1259_GKL,e: k u n b i n o: n,g i r @ g @ n a n,e: k u n b i n o: n,77.78,0.00,9,7,0,0,0,0,0,doreco_even1259_2008_Tura_Lapuko_FB_2@175/even1259_w008172
+even1259_w008175,even1259_GKL,n_j i: d o: @ s_j @ h a: r @,@ j @ d u: s_j a: h a:,u n a d o: s_j o h a r @,72.73,54.55,11,6,4,2,1,0,1,doreco_even1259_2008_Tura_Lapuko_FB_2@175/even1259_w008175
+even1259_w008800,even1259_MDK,b i b a l d i tS a: w t u t o n tS a n a d u,b i b @ b i s k u t a n tS n @ d u: n,b i b a l d i tS a w t u t a n tS a n a d u:,57.14,14.29,21,7,3,4,0,1,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@0/even1259_w008800
+even1259_w008806,even1259_MDK,i: d u d @ @ tS @ w h a w a l d_j a r a,i r b u: g @ tS @ h a l @ g @ r @,i d u: d @ @ tS o: h a w a l d_j a r @,66.67,27.78,18,10,4,2,1,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@0/even1259_w008806
+even1259_w008810,even1259_MDK,b u l t a d_j a m m o G a d u,b u k k a d_j i m o: N d u: m,b u l t a d_j a m m o: h a d u,64.29,14.29,14,8,2,1,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@5/even1259_w008810
+even1259_w008815,even1259_MDK,b i b u l t a d_j @ m,l_j i b u: N k a g @ n,b i b u l t a d a m,60.00,20.00,10,6,2,0,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@20/even1259_w008815
+even1259_w008818,even1259_MDK,tS i p k a: n d u l i:,tS i p k a: n n u: i,tS u p k a: n d u l i,40.00,20.00,10,3,2,1,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@25/even1259_w008818
+even1259_w008820,even1259_MDK,h o r o k i l w a,o r @ k i: l a,o h o r o k i: w @,44.44,44.44,9,2,2,2,1,0,1,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@30/even1259_w008820
+even1259_w008822,even1259_MDK,p @ k t i r u d_j a m,h u k t u d_j i m,b @ k t u: r u d @ m,50.00,40.00,10,3,4,2,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@30/even1259_w008822
+even1259_w008824,even1259_MDK,m o: t } l w a,m u: t i w u n,m o: t i w a,71.43,28.57,7,5,1,0,1,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@35/even1259_w008824
+even1259_w008826,even1259_MDK,b @ j N o l w @,b @ j n N a n,b @ N o: w @,62.50,37.50,8,4,1,1,2,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@35/even1259_w008826
+even1259_w008828,even1259_MDK,b i r a l d u: h i n d a t tS a: w,b @ o d u: h i n d i t tS a,b i r a l d u h i n d a t tS a w,43.75,12.50,16,4,2,3,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@40/even1259_w008828
+even1259_w008831,even1259_MDK,d_j e: l i: l w @,g i w w @ n,d_j @ l i l w @,85.71,28.57,7,3,2,2,0,1,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@45/even1259_w008831
+even1259_w008833,even1259_MDK,n_j i r u s_j a r w @ m a j g u l w @,n_j i r u s o r @ w @ m a j i g w @,n_j r u s a r w @ m a j g u w @,35.29,17.65,17,4,1,1,2,1,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@45/even1259_w008833
+even1259_w008837,even1259_MDK,b i i n d_j @ m,b i d_j @ n,b i n d @ m,42.86,28.57,7,1,1,2,1,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@60/even1259_w008837
+even1259_w008840,even1259_MDK,t a j g a d u,t a @ g o: d u: n,t a j i g a d u:,57.14,28.57,7,3,1,0,0,1,1,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@60/even1259_w008840
+even1259_w008844,even1259_MDK,@ n_j i n u n m i,@ m i m i n,@ n N i n m u n m i,62.50,37.50,8,3,1,2,0,0,2,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@65/even1259_w008844
+even1259_w008846,even1259_MDK,a m i n u n m i,a N i N n,a m i n n u,62.50,37.50,8,2,1,3,2,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@65/even1259_w008846
+even1259_w008848,even1259_MDK,l u s a m a d i N n @ w,m u s a m a d_j i n @ n,l u s a m a d i N n @ m,33.33,8.33,12,3,1,1,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@75/even1259_w008848
+even1259_w008850,even1259_MDK,g u l @ l d u l o:,r n d u w n,g u l @ w l d u l o:,77.78,11.11,9,4,0,3,0,0,1,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@75/even1259_w008850
+even1259_w008852,even1259_MDK,d_j u G a b o l o,g i r a @ b o w n,d_j u G a b l o n,75.00,25.00,8,5,0,0,1,1,1,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@80/even1259_w008852
+even1259_w008855,even1259_MDK,n_j a N n_j a,n_j i n n m,n_j @ N i n @,80.00,80.00,5,4,3,0,0,0,1,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@80/even1259_w008855
+even1259_w008857,even1259_MDK,b i r a d u,d_j @ r o u: n,b i r a d u:,83.33,16.67,6,5,1,0,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@95/even1259_w008857
+even1259_w008863,even1259_MDK,b i r a h @ g d i d_j i g a l i:,d @ r o h @ n g i g i g @ l i,b i r o: h @ g d i d_j i g @ l i,53.33,20.00,15,8,3,0,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@110/even1259_w008863
+even1259_w008869,even1259_MDK,m a j g u,m @ h g n,m a j g u,60.00,0.00,5,3,0,0,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@120/even1259_w008869
+even1259_w008871,even1259_MDK,n_j i r u s_j a n,n_j i N r u s a: n,n_j i r u s a n,42.86,14.29,7,2,1,0,0,1,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@120/even1259_w008871
+even1259_w008873,even1259_MDK,h u r i t k o r,g u r i p k o: r n,h u r i: k o: r @,50.00,50.00,8,3,2,0,1,1,1,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@120/even1259_w008873
+even1259_w008875,even1259_MDK,o r o r,a r @,o r o r,75.00,0.00,4,2,0,1,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@140/even1259_w008875
+even1259_w008881,even1259_MDK,o r o r w o,@ r r u n,o r o r,66.67,33.33,6,3,0,1,2,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@160/even1259_w008881
+even1259_w008893,even1259_MDK,o r o r d u,@ r @ d u:,@ r o d u,66.67,33.33,6,3,1,1,1,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@190/even1259_w008893
+even1259_w008898,even1259_MDK,t o l g o k i: l d_j i,t u g u k i l g i n,t o: l g o k i: l d_j i,60.00,10.00,10,4,1,1,0,1,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@205/even1259_w008898
+even1259_w008900,even1259_MDK,n a m a w u n d_j i,n @ n @ n g i,n a m a w u n d_j i,66.67,0.00,9,4,0,2,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@205/even1259_w008900
+even1259_w008902,even1259_MDK,h o k o r i w s a: t i n,h a: h u k u r i i s a: t i n,o h o u k o r i f s a t i n,41.67,33.33,12,3,2,0,0,2,2,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@220/even1259_w008902
+even1259_w008904,even1259_MDK,b u r a n d_j i g i r k u n a,h @ r o r n g i g i r k u n a n,u r a n d_j i g i r g u n a,42.86,14.29,14,4,1,0,1,2,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@235/even1259_w008904
+even1259_w008908,even1259_MDK,o n t i k i n t,u n k i k i t,o n t i k i n d @,37.50,25.00,8,2,1,1,0,0,1,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@240/even1259_w008908
+even1259_w008912,even1259_MDK,d i G i n d_j a n k i l o m e t r,i i n g a n tS i m u t a k @,d i G i n_j d a n k i: l w o: m i t a r,62.50,43.75,16,8,5,2,0,0,2,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@265/even1259_w008912
+even1259_w008915,even1259_MDK,b i b u l t a d_j a m,b i g u k t a i n,b i b u l t a d_j @ m,50.00,10.00,10,4,1,1,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@270/even1259_w008915
+even1259_w008918,even1259_MDK,b i r a l d u d_j i g a l i:,l i r @ r d u: g i b g i n,b i r a l d u: d_j i g a l i,69.23,15.38,13,9,2,0,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@270/even1259_w008918
+even1259_w008921,even1259_MDK,tS i k t i,tS u i: r k i,tS i k t i,80.00,0.00,5,3,0,0,0,1,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@270/even1259_w008921
+even1259_w008956,even1259_MDK,d i: G i n d_j a n k i l o m e t r,b i i N n_j a n tS u w k a,d u: i n n_j d a n k i: l o: m t r @,81.25,50.00,16,9,4,4,2,0,2,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@330/even1259_w008956
+even1259_w008963,even1259_MDK,g i r k u n a,g i r k n @,d_j u r k u n @,28.57,42.86,7,1,3,1,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@340/even1259_w008963
+even1259_w008965,even1259_MDK,h i: G @ l @ b u r a n d_j i,tS l @ b g u r @ i,k e @ l @ b u r a n d_j i,61.54,23.08,13,2,2,5,1,1,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@345/even1259_w008965
+even1259_w008971,even1259_MDK,d_j i k t @ l w @,g i t @,d_j i k t @ l w @,62.50,0.00,8,1,0,4,0,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@365/even1259_w008971
+even1259_w008974,even1259_MDK,b o r o N g o l w @,b o r u N n m g r @,b o r o o w,50.00,40.00,10,5,0,0,4,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@370/even1259_w008974
+even1259_w008976,even1259_MDK,h i m i k t @ l w @,h i t @ n,h i m i k t @ w,60.00,20.00,10,1,0,5,2,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@370/even1259_w008976
+even1259_w008980,even1259_MDK,@ w @ d i t t u r o: n d_j @ r @ w,u w @ g i f t u r @ n N i @ s,@ w a d i t r o: d i r @,50.00,43.75,16,7,3,1,4,0,0,doreco_even1259_2008_Tutonchany_Khukochar_Maksim_LR@385/even1259_w008980
+even1259_w013516,even1259_IIT,i l @ d } t,n i @ t i t,i l @ d i t,66.67,16.67,6,4,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@0/even1259_w013516
+even1259_w013519,even1259_IIT,a m a: k a: j,o m a k,a m a: k a,66.67,33.33,6,2,1,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@0/even1259_w013519
+even1259_w013522,even1259_IIT,a m a: k a: w b i tS o: n o n_j o: k o f,a w a k a g b i tS a g @ l a: k @ f,a N a k a w b i tS a n u n_j a k @ w,58.82,47.06,17,10,8,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@0/even1259_w013522
+even1259_w013526,even1259_IIT,a j a t,a l,a j @,75.00,50.00,4,1,1,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@0/even1259_w013526
+even1259_w013529,even1259_IIT,a m a: k a: w,@ m a k @ w n,a m a k a w u,66.67,50.00,6,3,2,0,0,1,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@5/even1259_w013529
+even1259_w013532,even1259_IIT,u r @ l d u:,r d u,u r @ l d u:,66.67,0.00,6,1,0,3,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@5/even1259_w013532
+even1259_w013534,even1259_IIT,m o: t i: m i: d_j a N k i: n d @,g o t @ G u n tS a N t i d a,m o: t u N d_j a N k i n d @,78.57,28.57,14,9,3,1,1,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@5/even1259_w013534
+even1259_w013538,even1259_IIT,b i d_j @ tS o: w u n,p @ tS o: n,b i tS a n,55.56,55.56,9,1,1,4,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@10/even1259_w013538
+even1259_w013541,even1259_IIT,a m a: k a: w u n u n @,a m k a w @ n o:,a m a k a w u n u n @,54.55,18.18,11,3,2,3,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@10/even1259_w013541
+even1259_w013544,even1259_IIT,a tS i n o r a n,a tS i b u r a n,a tS i n u r @ n,25.00,25.00,8,2,2,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@10/even1259_w013544
+even1259_w013550,even1259_IIT,d } l w i,b @ w i,d i l w i,60.00,20.00,5,2,1,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@15/even1259_w013550
+even1259_w013553,even1259_IIT,a N i d u:,n d u n,a N i d u:,100.00,0.00,5,4,0,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@15/even1259_w013553
+even1259_w013555,even1259_IIT,@ d u:,i d u n,@ d u:,100.00,0.00,3,2,0,0,0,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@15/even1259_w013555
+even1259_w013557,even1259_IIT,a h o t a d u: i a N i tS a: n,h @ h u k @ d u: l i t a n,@ h u t @ d u: j @ a N i tS a n,71.43,42.86,14,7,5,2,0,1,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@20/even1259_w013557
+even1259_w013563,even1259_IIT,@ m @ p tS o: t } n n u N a n m a n j @ r b @ k @ d u:,@ w @ t a t @ n u m @ j @ r @ k @ d u:,@ m @ p tS a t i n u m a j @ r b @ k @ d u:,46.15,26.92,26,5,2,7,5,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@20/even1259_w013563
+even1259_w013567,even1259_IIT,i,n,@,100.00,100.00,1,1,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@20/even1259_w013567
+even1259_w013569,even1259_IIT,@ j a d a: o d_j a m i,@ t i @ n,@ d u: u d_j @ m i,90.00,50.00,10,4,3,5,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@25/even1259_w013569
+even1259_w013572,even1259_IIT,a tS i n @ d u: o r a n @ d u:,a tS i n a d u: r @ n u d u,a tS i n @ d o: r @ n u d u:,35.71,28.57,14,4,3,1,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@25/even1259_w013572
+even1259_w013579,even1259_IIT,h u k u l o: d_j @ r @ n,h u k u l a: d_j @ n,g u k u l a: d_j @ r @ n,27.27,18.18,11,1,2,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@25/even1259_w013579
+even1259_w013582,even1259_IIT,o n_j o: k o f g o r o m o m o b i tS o: n b a l i:,@ d a: k @ l w a: r o m a m o w @ b i tS a g b a i,@ n_j a k o f n N o r o m a m a w @ b i tS a n b a l i,60.87,43.48,23,11,7,1,0,2,3,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@30/even1259_w013582
+even1259_w013587,even1259_IIT,i l a n d_j a r t u n N a w a,a n d_j a r t a w o,i l a n d_j a r t u n N @ w a,42.86,7.14,14,1,1,5,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@30/even1259_w013587
+even1259_w013590,even1259_IIT,b i d_j @ tS o: n,b @ d i tS o a m,b i d i tS o n,85.71,42.86,7,5,3,0,0,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@35/even1259_w013590
+even1259_w013595,even1259_IIT,a N @,@,a n @,66.67,33.33,3,0,1,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@35/even1259_w013595
+even1259_w013597,even1259_IIT,j e G i n d_j o r d } G i n d u,i n d_j a r d i d,i i n n_j d_j a r d i n d u:,53.33,53.33,15,1,3,7,4,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@35/even1259_w013597
+even1259_w013600,even1259_IIT,a tS i n o tS a: n,a tS u g tS a n,a tS i n u N tS a n,50.00,37.50,8,3,2,1,0,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@40/even1259_w013600
+even1259_w013604,even1259_IIT,w e: w a l l a n,m i l a w n n,w i w a l l @,75.00,37.50,8,5,2,1,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@40/even1259_w013604
+even1259_w013609,even1259_IIT,a tS i n o d_j a r a k i n b i,a tS i b u d @ r @ t i n b i,a tS i n o: d_j @ r @ k i n b i,42.86,21.43,14,6,3,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@40/even1259_w013609
+even1259_w013613,even1259_IIT,t a d u: t e: t e: d u: b i d_j @ r @,k @ d u t u d u d u i d_j @ r o,t a d u t i t @ d u: b i d_j @ r @,56.25,18.75,16,8,3,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@45/even1259_w013613
+even1259_w013618,even1259_IIT,h u N t u,h u l t u:,h u N t u:,40.00,20.00,5,2,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@45/even1259_w013618
+even1259_w013620,even1259_IIT,b i tS o n k l a r a,b s a k @ l a: r o,b i tS o n k @ l o: r @,70.00,30.00,10,6,2,1,0,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@45/even1259_w013620
+even1259_w013623,even1259_IIT,k l a r a d u: a tS i n o tS a: n,l a: r @ b a tS i b @ t u n,l a: r @ d u: a tS i n o: tS a n,60.00,33.33,15,7,4,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@45/even1259_w013623
+even1259_w013628,even1259_IIT,a b i j @ r b @ k @ d u: m i r @ tS o: w @ d u: j @ r b @ k @ d u:,a b i i r u k @ d u: @ r r tS o G w @ d G @ k k u d u:,a b i j @ r w @ k @ d u: N i r @ tS a w @ d j @ r b @ k @ d u:,48.39,12.90,31,10,3,5,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@50/even1259_w013628
+even1259_w013636,even1259_IIT,@ d u: b i d_j @ tS @: w,b i t @ n,b i d_j @ tS a,70.00,50.00,10,2,1,5,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@50/even1259_w013636
+even1259_w013640,even1259_IIT,@ n_j i n @ n_j i n m u n u m u k i n,@ n_j i g g n i n m u: n u u t i n,@ n_j i m n n_j i n m n u N o k i n,35.29,29.41,17,5,4,1,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@55/even1259_w013640
+even1259_w013644,even1259_IIT,m u n @,g u m o n,m u n o:,100.00,25.00,4,3,1,0,0,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@55/even1259_w013644
+even1259_w013646,even1259_IIT,a N @ d_j @ tS a: n,b u tS a n,a i N i tS a n,75.00,62.50,8,3,4,3,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@55/even1259_w013646
+even1259_w013652,even1259_IIT,o m N o m o n @,m @ g o n n,a m a m o n i:,62.50,50.00,8,3,3,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@60/even1259_w013652
+even1259_w013658,even1259_IIT,o n @,@ n,@ n i:,66.67,66.67,3,1,2,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@65/even1259_w013658
+even1259_w013661,even1259_IIT,u m u k i n m u n @,u l u k i: n @ @,u k i n m u n a,50.00,30.00,10,3,1,2,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@65/even1259_w013661
+even1259_w013665,even1259_IIT,a N i d_j @ tS a: n,m i n a m,a N i tS a m,87.50,50.00,8,4,2,3,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@65/even1259_w013665
+even1259_w013668,even1259_IIT,@ d } n a tS i n b i tS o n @ n_j i n N i: w,@ t i l a: tS i n b i tS a g i g i n f,@ d i n a tS i n b i tS a n @ n_j i n N i,55.00,20.00,20,9,3,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@70/even1259_w013668
+even1259_w013674,even1259_IIT,b i d_j @ N k i: w u n,t @ n d i n n,i d_j @ n k i: n,80.00,40.00,10,5,1,3,3,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@70/even1259_w013674
+even1259_w013678,even1259_IIT,@ r u p tS u t,r t tS u t,u r u p tS u t,42.86,14.29,7,1,1,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@75/even1259_w013678
+even1259_w013687,even1259_IIT,b i d_j @ N k i: w,b i t i n k i,b i s_j i n k i: m,62.50,50.00,8,4,4,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@80/even1259_w013687
+even1259_w013689,even1259_IIT,t u G @ n_j i: w @ i n t e r n a t t u: b i d_j @ N k i: w u n d_j u G a d_j u l a: w @ r,t u G @ n_j @ w @ n g a m a t u b t @ t i n d_j u G @ d u: l a: w r,t u @ n_j i: w i n t @ r n a t u b i d_j @ N k i: u n d_j u w @ d_j u l a: w @ r,48.72,20.51,39,11,4,8,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@80/even1259_w013689
+even1259_w013700,even1259_IIT,i tS @ t tS @ N k i: w @ n_j i: n m i,b i tS @ t tS @ n N t i w @ n_j i n m @,i s_j @ t tS @ N k i: w @ n_j i n m i,37.50,12.50,16,4,2,0,0,2,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@85/even1259_w013700
+even1259_w013706,even1259_IIT,@ d u: d @: h a w a l d_j a m i k @ a tS i n h a w a,i d u d o: h @ @ l d_j @ m i k a: t i k a l a:,e: d u d @ h a w @ l d_j @ m i k a: a t i n h a w a,58.33,29.17,24,11,7,3,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@90/even1259_w013706
+even1259_w013711,even1259_IIT,u l l i: d_j @ N k i: n k o k o l l o l w a,l l i t i n k i k o k o w @,u l i d_j i N k i n k o k o l w @,60.00,40.00,20,6,4,6,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@90/even1259_w013711
+even1259_w013714,even1259_IIT,a N i d u k,d u k,a N i d u k,50.00,0.00,6,0,0,3,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@95/even1259_w013714
+even1259_w013717,even1259_IIT,i r @ k s @ d u k,j o @ s a: d u k,i r @ k s @ d u k,44.44,0.00,9,3,0,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@95/even1259_w013717
+even1259_w013726,even1259_IIT,p r o d a j d_j a N k i: n,r u d @ d_j a n t i n,p u r o d @ d_j a N k i,58.33,41.67,12,5,2,2,2,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@100/even1259_w013726
+even1259_w013731,even1259_IIT,m a g a z i n d u: d a: t a r,b a g @ s_j i n d t d @ k a r,m a N a d_j i n d u: d @ t a r @,42.86,28.57,14,6,3,0,0,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@105/even1259_w013731
+even1259_w013737,even1259_IIT,@ j a w @ l g a N k i: n,i a p n t i n,i j a w a l g a n k i: m,83.33,33.33,12,5,4,5,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@105/even1259_w013737
+even1259_w013742,even1259_IIT,@ k u n a,i k u n a,e: k u n @,20.00,40.00,5,1,2,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@105/even1259_w013742
+even1259_w013745,even1259_IIT,d_j @ p i N k i: w u n d_j @ r @ w n_j a d u: @ k u n d a: a tS i n,d_j @ b i n tS u n d_j @ r @ n @ t i i k n d a l t i n,d_j @ p i n k i: n d_j @ r i n_j @ d @ k u n d a t i n,51.72,31.03,29,11,4,4,5,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@110/even1259_w013745
+even1259_w013750,even1259_IIT,j a b l o k @ l @ k u r d a: a tS i r,j a g u: k u n @ k u g a tS @,j a b l @ k @ l @ k u r d a tS u r,55.56,16.67,18,6,2,4,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@110/even1259_w013750
+even1259_w013757,even1259_IIT,@ N @ n i: b i @ N n @ m a j a w r @ @ k u r w @ l t a r g a tS i r a,@ N a N i d_j @ l l @ b a j a w @ @ i k u r @ w @ p a r g tS a,@ N a n i b i @ N n @ m a j a w r k u r w a l t a r g @ tS r @,47.06,23.53,34,10,5,5,3,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@115/even1259_w013757
+even1259_w013764,even1259_IIT,@ tS @: w t a t } k a: n b i r @,i t @ k a @ p u k a n d @ r,@ tS @ w t a t u k a n b i r @,80.00,20.00,15,11,3,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@115/even1259_w013764
+even1259_w013769,even1259_IIT,d_j @ p i N k i: w u n,d_j @ b i k i w u n,d_j @ p i n k i: n,30.00,30.00,10,2,1,1,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@120/even1259_w013769
+even1259_w013775,even1259_IIT,t e: t e: l a n_j i: n u N a n d u l a: n,t u b @ l @ i N b u l a: n,t d @ l a n_j i: n u N u n d u l a: m,61.11,27.78,18,6,4,5,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@120/even1259_w013775
+even1259_w013780,even1259_IIT,@ k u n d a:,i k u n b @,e: k u n d @,50.00,33.33,6,3,2,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@120/even1259_w013780
+even1259_w013783,even1259_IIT,b i N k i: n,t u t @,b i N k i:,100.00,16.67,6,4,0,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@125/even1259_w013783
+even1259_w013787,even1259_IIT,k o l o b o,k o l @ k @,k o l @ b,50.00,33.33,6,3,1,0,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@125/even1259_w013787
+even1259_w013794,even1259_IIT,d_j @ p d_j @ N k i: w u n,g i k i N k i n,b i p tS i n N k i: m,72.73,72.73,11,5,5,3,2,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@130/even1259_w013794
+even1259_w013796,even1259_IIT,u l l @,u @,u d_j @,50.00,50.00,4,0,1,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@130/even1259_w013796
+even1259_w013798,even1259_IIT,o l l o l,o u,o l l o,80.00,20.00,5,1,0,3,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@130/even1259_w013798
+even1259_w013801,even1259_IIT,t u G @,t u g @,t u N @,25.00,25.00,4,1,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@130/even1259_w013801
+even1259_w013805,even1259_IIT,a j a m a m a t a b g a r a: l b i N k i: w u n,a j a N o m k a k @ r l d i n tS i m n,a j a m a m t a b g a r @ l b i N k i: w u n @,60.87,13.04,23,10,1,4,1,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@135/even1259_w013805
+even1259_w013810,even1259_IIT,@ r u p tS u j @,w u p tS @ j,l u p tS i j @,50.00,37.50,8,2,2,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@135/even1259_w013810
+even1259_w013812,even1259_IIT,d_j @ p t } l @ j @,d_j @ p t u k @,d_j @ p t } l @,44.44,22.22,9,2,0,2,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@135/even1259_w013812
+even1259_w013814,even1259_IIT,@ s_j i: k o: t k o: n d_j @ p d_j @ N n @ r @ @ N k i: w u n d_j @ w r @,@ s k @ r k @ n d_j @ b d_j @ m @ r @ n g i: n d_j @ r @,@ s u k o t k a n d_j @ d_j u N n @ r @ u @ N k i: u n d_j @ w r @,45.16,25.81,31,8,5,6,2,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@140/even1259_w013814
+even1259_w013820,even1259_IIT,b i tS o: n,i tS o n,w i tS a n,40.00,40.00,5,1,2,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@140/even1259_w013820
+even1259_w013822,even1259_IIT,e k o l o g i tS e s k a j i l,k @ l b i t i p a j @,@ k @ l @ g i tS @ s k a j @ w,66.67,40.00,15,6,6,4,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@140/even1259_w013822
+even1259_w013826,even1259_IIT,d_j a p k u n m a k l a s i l @ t @ m,d_j @ a k u m @ k a l a s_j i l @ t @ n,d_j a p k u m a k a l a s i l @ t @ m,38.89,11.11,18,5,0,1,1,1,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@145/even1259_w013826
+even1259_w013830,even1259_IIT,i l a: d a: @ tS @: w h u r u r @ a l a w u p n a: h i n @ m i r @ n i m,l a d i tS u u r o r @ w o l a h i m a m r u n_j i m,i l a d @ tS @ h u r u r @ l u n a h i n a m i r @ n_j i: m m,58.82,38.24,34,9,6,10,6,1,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@150/even1259_w013830
+even1259_w013842,even1259_IIT,@ t @ m b a k a r a k a N k i t m i r @ n i m,k o n b @ k @ l g @ l n t i m i r @ n_j @ n,t o: m b a k a r g @ N k i t m i r @ n_j @ m,69.57,30.43,23,14,5,2,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@155/even1259_w013842
+even1259_w013847,even1259_IIT,n_j u N u n m @ h u t @ w b a l d } m,@ N @ n g u l t @ l b a l d @ n,n_j i N u n m @ r t @ l b a l d i m,55.56,27.78,18,8,4,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@155/even1259_w013847
+even1259_w013852,even1259_IIT,h u t @ l w i,@ t @ i,h u t @ l l @,57.14,28.57,7,1,2,3,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@155/even1259_w013852
+even1259_w013856,even1259_IIT,i n d_j @ r @ u p k a t,i n d_j @ r u k @ t,i n d_j @ r @ k a t,27.27,18.18,11,1,0,2,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@160/even1259_w013856
+even1259_w013859,even1259_IIT,h a w a l d_j @ r @,h o: l a d_j @ r,h a w a l d_j @ r @,44.44,0.00,9,2,0,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@160/even1259_w013859
+even1259_w013865,even1259_IIT,v n u tS a t } l w i b i h @,n tS a t u b i s_j i,u u n u tS a t @ w u b i k i,57.14,50.00,14,3,5,5,1,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@165/even1259_w013865
+even1259_w013868,even1259_IIT,@ s_j i: k o: t k o: n u m u k o: n w n u k i w,s k @ k @ k o g n u t @,a tS u k o t k @ n u N o k o n n u tS i: w,76.19,52.38,21,7,10,9,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@165/even1259_w013868
+even1259_w013872,even1259_IIT,a r m i j a l a: g a r a,a h a m i l a: g r @,a r m i j a l a g @ r @,50.00,25.00,12,2,3,3,0,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@170/even1259_w013872
+even1259_w013875,even1259_IIT,k o l @ d Z w @ @ t @ r @ n m i r n } j d u:,h u l @ t g @ l t @ r m @ n i l d @,g o l i d w @ @ t @ r i n m i n n @ d u:,59.09,31.82,22,9,5,4,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@170/even1259_w013875
+even1259_w013879,even1259_IIT,b i d_j @ r @ d_j u r h u n a: d_j i l w i,b i r @ d_j @ r w @ l a d u i,b i r @ d_j u r h u n a d_j @ l i,61.11,27.78,18,7,2,4,3,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@170/even1259_w013879
+even1259_w013883,even1259_IIT,b i d_j @ r @,b i d_j @ r @,b i d_j @ r @,0.00,0.00,6,0,0,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@175/even1259_w013883
+even1259_w013885,even1259_IIT,d_j u r,d_j o u n,d_j u r @,66.67,33.33,3,1,0,0,0,1,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@175/even1259_w013885
+even1259_w013888,even1259_IIT,u p k a t @ d u:,k @ d u: d u:,@ k @ a t @ d u:,62.50,37.50,8,3,3,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@175/even1259_w013888
+even1259_w013892,even1259_IIT,o m o l g i: w,h u m @,a m l g i:,100.00,42.86,7,4,1,3,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@175/even1259_w013892
+even1259_w013896,even1259_IIT,h a g d a G i w,d @,h @ d @ i,87.50,62.50,8,1,2,6,3,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@180/even1259_w013896
+even1259_w013898,even1259_IIT,h u n a: d_j i w @ d u:,u a: d_j @ b u d u:,h u n a d_j @ w @ d u:,50.00,20.00,10,3,2,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@180/even1259_w013898
+even1259_w013902,even1259_IIT,r e n g e n d u: h a w a l d_j @ r @ n,@ i i d a h @ l tS @ r n,@ r i n g i n d u h @ w a l tS a r n,66.67,44.44,18,6,6,6,1,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@180/even1259_w013902
+even1259_w013906,even1259_IIT,n a k a n n o d u: d_j u r b i d_j @ r @,u k a m u d u: d_j u: r b i tS @ r @,n a k a n n u @ d d_j u r b i d_j @ r @,38.89,16.67,18,5,3,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@185/even1259_w013906
+even1259_w013910,even1259_IIT,m l a d S i i l w i h u t @ l w i,g a tS @ l i t u k,m a l a tS i l u k t @ l,76.47,58.82,17,5,5,8,5,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@185/even1259_w013910
+even1259_w013916,even1259_IIT,@ tS @,@ t i,@ t i,66.67,66.67,3,2,2,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@190/even1259_w013916
+even1259_w013918,even1259_IIT,b i r @ i n i w,i h @ i,b i r @ N i:,62.50,50.00,8,1,2,4,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@195/even1259_w013918
+even1259_w013929,even1259_IIT,i l @ d } t,i l @ d @ t,i l @ d i t,16.67,16.67,6,1,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@210/even1259_w013929
+even1259_w013932,even1259_IIT,i n d_j @ tS o: n d_j u d u: @ d u:,i n d_j @ tS a g d_j @ d u: l d u: k,i n d_j i tS a n d_j u d u d u:,35.71,28.57,14,4,3,0,1,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@210/even1259_w013932
+even1259_w013936,even1259_IIT,j @ r b @ k @ d u: @ n_j i: n u n m i,@ b @ k @ d u: @ m i n @ n,j @ r b a k @ d u: @ N i n u n n,41.18,29.41,17,3,4,4,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@210/even1259_w013936
+even1259_w013940,even1259_IIT,a @ n_j i: n m i,@ n i m i,@ n_j i: m i,57.14,28.57,7,2,0,2,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@215/even1259_w013940
+even1259_w013943,even1259_IIT,d_j a p k u n a n N a n_j i: l,d_j @ k u n a n a n @,d_j a p k u m a n N a n_j i:,46.15,15.38,13,3,1,3,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@215/even1259_w013943
+even1259_w013946,even1259_IIT,a tS i n o tS a @ k u n n u n,a tS i m b tS a k i k u n n n,a tS a n o: tS a @ k u n n u n,35.71,14.29,14,3,2,1,0,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@215/even1259_w013946
+even1259_w013952,even1259_IIT,n_j i: n u n d @:,i n i t,N i n u n d u:,85.71,42.86,7,3,3,3,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@220/even1259_w013952
+even1259_w013954,even1259_IIT,@ N n @ m u l g u tS @ m a: t t @,n u p t u,a n @ m a b i t a m a t,81.25,68.75,16,2,7,11,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@220/even1259_w013954
+even1259_w013961,even1259_IIT,t e: t e: l a: N @ n @ m i,t u t @ l @ N @ n i,t i t @ l a N a n @ m i,41.67,33.33,12,3,4,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@220/even1259_w013961
+even1259_w013969,even1259_IIT,u p k a t,u k @ t,u f k a t,40.00,20.00,5,1,1,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@225/even1259_w013969
+even1259_w013974,even1259_IIT,u p k a t h @ N k @ t tS @ p k i: l,u k a t u k tS i p k,u: k a h @ N k @ tS @ p k i,52.94,35.29,17,2,2,7,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@230/even1259_w013974
+even1259_w013984,even1259_IIT,a N i w,k,a N i: f,100.00,50.00,4,1,2,3,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@235/even1259_w013984
+even1259_w013986,even1259_IIT,tS o l i: w,s_j o j @,tS o: l i w,80.00,40.00,5,3,2,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@235/even1259_w013986
+even1259_w013988,even1259_IIT,i l @ d },b i @ g i,i l @ d i,80.00,20.00,5,4,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@235/even1259_w013988
+even1259_w013991,even1259_IIT,o n,n,@,50.00,100.00,2,0,1,1,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@235/even1259_w013991
+even1259_w014001,even1259_IIT,t u G @ h a: l w a t } n,t u j a k h a l @ t i n,t u j @ h a l u t i n,58.33,41.67,12,5,4,1,1,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@245/even1259_w014001
+even1259_w014004,even1259_IIT,a j a t @ tS @ w h a: r @,@ j @ t i tS u f a r @,a j a t @ tS u f h a: r @ w,58.33,25.00,12,6,2,1,0,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@245/even1259_w014004
+even1259_w014012,even1259_IIT,@ t @: m o m N o r @,k @ m n w @ r @,@ t a m a m m o: r @,70.00,40.00,10,5,4,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LB1@250/even1259_w014012
+even1259_w014018,even1259_IIT,u l g u tS o: n d_j @ m,u G u tS a l t d_j @ m,u g u tS a n d_j @ m,50.00,20.00,10,3,1,1,1,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@0/even1259_w014018
+even1259_w014020,even1259_IIT,@ n_j o k @ f,@ d_j k @ f,@ n_j a k @ w,33.33,33.33,6,1,2,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@0/even1259_w014020
+even1259_w014025,even1259_IIT,h a g d },a d @,h a d i,60.00,40.00,5,1,1,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@5/even1259_w014025
+even1259_w014027,even1259_IIT,n_j i m N a k a: n m @,i m a k a: n w a,N i m a k a n m @,40.00,30.00,10,2,2,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@5/even1259_w014027
+even1259_w014030,even1259_IIT,u m u k o: n a h i:,w u k n a i,u m u k o: n a h i:,55.56,0.00,9,2,0,3,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@5/even1259_w014030
+even1259_w014034,even1259_IIT,b i tS o: n,b i tS o n,b i tS o: n,20.00,0.00,5,1,0,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@10/even1259_w014034
+even1259_w014036,even1259_IIT,S a m a n k a,a: m a n k @ r,a m a n k @,57.14,28.57,7,2,1,1,1,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@10/even1259_w014036
+even1259_w014040,even1259_IIT,u r g @,u r k @,u r g @,25.00,0.00,4,1,0,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@10/even1259_w014040
+even1259_w014042,even1259_IIT,g u l u w u n m i d a G a d u: n @ d } n u n m i,g u m i g a: d u m @ d u n i m n,g u l u n m i l a: d u: n @ d i n u n m i,62.50,29.17,24,7,3,8,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@15/even1259_w014042
+even1259_w014046,even1259_IIT,m a N i: l h u k t } d_j @ r @,w a N i h u t @ tS @ r @,m a N i l h u k t } d_j @ r @,42.86,7.14,14,4,1,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@15/even1259_w014046
+even1259_w014049,even1259_IIT,i j u n_j d u:,i i n d u:,@ i j u n d u:,50.00,33.33,6,2,1,1,0,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@20/even1259_w014049
+even1259_w014058,even1259_IIT,h u k t } d_j @ r @ u m u k o: n m @,k u k t @ tS @ r @ m u k a: n b @,h u k t i d_j @ r @ u m o k a n m,35.29,23.53,17,5,3,1,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@25/even1259_w014058
+even1259_w014061,even1259_IIT,m a N i: w a a h a d_j @ r @,a N i: a k a d_j @ r o,m a N i: w a h a d_j @ r @,38.46,7.69,13,2,0,3,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@30/even1259_w014061
+even1259_w014064,even1259_IIT,n_j u N u n b i n @ l,i n u n b i n o,n u N u n b i n @ l,50.00,10.00,10,3,1,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@30/even1259_w014064
+even1259_w014067,even1259_IIT,a h i: w a m a N i: w a,a s_j h i: @ m m i w @,a h i: w a m i N i w @,63.64,27.27,11,4,3,2,0,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@30/even1259_w014067
+even1259_w014073,even1259_IIT,n u N a n t @ G @ t tS @ tS @: n,b a k @ G t i tS o n,n o: n d @ t t i tS o n,60.00,60.00,15,4,5,5,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@35/even1259_w014073
+even1259_w014077,even1259_IIT,@ d } n u n m i h u k i t @ j i g a r a n d a:,@ t i N u n @ h u p i k @ j i g a r a d @,@ d i n u n m i h u k i: t @ j i g a r @ n d u:,39.13,17.39,23,7,4,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@35/even1259_w014077
+even1259_w014081,even1259_IIT,@ d } t k i: j i,@ d u k i:,@ d i k i:,50.00,50.00,8,1,1,3,3,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@40/even1259_w014081
+even1259_w014083,even1259_IIT,l a m b a r a: n @ n m o: n i n,g @ r b a r a m u n m a: i n,l a m b a r a n @ n m @: n_j i n,53.33,20.00,15,7,3,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@40/even1259_w014083
+even1259_w014087,even1259_IIT,tS a: s k i:,tS a s t i,tS a s k i:,60.00,20.00,5,3,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@40/even1259_w014087
+even1259_w014089,even1259_IIT,N @ n @ r @ n d @:,m m @ r @ l b @ l,N @ n @ r @ n d @,77.78,11.11,9,5,1,1,0,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@40/even1259_w014089
+even1259_w014091,even1259_IIT,o: r a n,r o n,o: r a n,50.00,0.00,4,1,0,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@45/even1259_w014091
+even1259_w014093,even1259_IIT,h u k t } l l @ n,h u k t @ @ n,h u k t } l l @ n,33.33,0.00,9,1,0,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@45/even1259_w014093
+even1259_w014096,even1259_IIT,i l a n t } r g a n_j i: l N @ n @ tS a l a t } n @ m @ r @ n,i l a k @ r g a n i N @ N a tS o l a t u k @ m i r @ n,i l a n t i r g @ n_j i: N a n a tS a l a t i n @ m @ r @ n,41.38,20.69,29,10,5,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@45/even1259_w014096
+even1259_w014101,even1259_IIT,@ d } d u k k i h u k i t @ j @,@ d i d u t i l k @ t @ j,@ d u: d u p k i: h u k i t @ @,43.75,25.00,16,4,3,3,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@50/even1259_w014101
+even1259_w014104,even1259_IIT,g a r a n t @ G @ r @ n,g @ r @ t @ r @ n,g @ r @ n t @ r @ n,41.67,33.33,12,2,2,3,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@50/even1259_w014104
+even1259_w014111,even1259_IIT,i l @ o tS a b i n @ a h i:,w u tS a d_j @ n a a s_j i,i l @ w o tS a j b i n a h i:,69.23,23.08,13,7,0,2,1,0,2,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@55/even1259_w014111
+even1259_w014116,even1259_IIT,@ d } n,@ d u:,@ d u:,50.00,50.00,4,1,1,1,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@55/even1259_w014116
+even1259_w014118,even1259_IIT,h a n N u k t a l l a n,h @ N p @ G @ n,h a N t a l @ n,75.00,41.67,12,5,1,4,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@55/even1259_w014118
+even1259_w014122,even1259_IIT,k @ d_j @ n n @ e: d a t u G i,k @ t i n n_j i @ t @ t u,k @ d i n N i: d a t j @,64.29,57.14,14,7,6,2,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@60/even1259_w014122
+even1259_w014126,even1259_IIT,a g u n d_j @ r @ n t a r a h i: w a,@ g u n d_j @ r @ d a g a s_j i l w @,a g u n d_j @ r @ n t a r a h i: w a,47.06,0.00,17,6,0,1,0,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@60/even1259_w014126
+even1259_w014131,even1259_IIT,m a N i: w a,m @ i w @,m a N i: w @,66.67,16.67,6,3,1,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@60/even1259_w014131
+even1259_w014135,even1259_IIT,b @ l @ d_j @ tS a: w,b @ l @ d i tS o w,b i l @ d_j i tS a w,33.33,33.33,9,3,3,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@65/even1259_w014135
+even1259_w014139,even1259_IIT,n_j u N u n b i tS o: t } n a N i l,l u n b i tS o t u n i,n_j u N u n b i tS a t i n n N i l,50.00,18.75,16,3,3,5,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@65/even1259_w014139
+even1259_w014146,even1259_IIT,a N i r @ w,@ r @,a N i r @,66.67,16.67,6,1,0,3,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@70/even1259_w014146
+even1259_w014148,even1259_IIT,h @ r @ k @ r @ w,h @ r k r f,h @ r u k @ r @ w,44.44,11.11,9,1,1,3,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@70/even1259_w014148
+even1259_w014150,even1259_IIT,h @ l @ m a N i: a h i:,h o m a N i @ h i:,t a r @ m a N i h i:,45.45,45.45,11,3,4,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@70/even1259_w014150
+even1259_w014155,even1259_IIT,h u k t } l l @ n i l a n d_j i m a N i: l,@ t @ l @ m i l @ k i l m a i l,h u k t i l l @ n i l a n d_j @ m a N i l,60.00,15.00,20,8,3,4,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@75/even1259_w014155
+even1259_w014159,even1259_IIT,b @ j @ l d_j i b i @ r t i k i: h u k t } l i m,b @ j l d_j i g i r t i k i h u t i j a n,b @ j @ l d_j @ b i @ r t i k i: h u k t i l i m,39.13,8.70,23,6,2,3,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@75/even1259_w014159
+even1259_w014164,even1259_IIT,n o,g @,n o:,100.00,50.00,2,2,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@75/even1259_w014164
+even1259_w014166,even1259_IIT,i l a n m @ t } r g a n_j i: N @ n @ tS @ l @ n,l @ m @ p @ r k @ n n b i tS o l a n,l a n m a t i r g a n_j u N @ n @ tS a l a n,68.18,27.27,22,11,5,4,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@80/even1259_w014166
+even1259_w014171,even1259_IIT,@ n_j o k @ j i h a n N u k t a d_j a m a,h n_j a: k @ j a h u t u tS @ N a a,@ n_j a k @ j @ h a N t i d_j a m,57.89,36.84,19,8,3,3,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@80/even1259_w014171
+even1259_w014177,even1259_IIT,i l a n,l @ n,i l @ m,50.00,50.00,4,1,2,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@85/even1259_w014177
+even1259_w014179,even1259_IIT,t } r g a n_j i: l,t @ r g @ n @ n,t a r g a n_j i: l,62.50,12.50,8,5,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@85/even1259_w014179
+even1259_w014182,even1259_IIT,g u n d_j @ r @ n,u d_j @ a @ n,g u n d_j @ r @ n,37.50,0.00,8,1,0,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@85/even1259_w014182
+even1259_w014186,even1259_IIT,t } r g a n_j i: l,t @ r k @ n i,t } r g a n_j i: l,75.00,0.00,8,5,0,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@90/even1259_w014186
+even1259_w014188,even1259_IIT,h i r a: n i p k i: l,@ r a n i k i l n,h i r a n_j i p k i: l n,60.00,30.00,10,3,2,2,0,1,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@90/even1259_w014188
+even1259_w014191,even1259_IIT,a N @,a,N i,66.67,66.67,3,0,1,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@90/even1259_w014191
+even1259_w014194,even1259_IIT,o: d a: t } n,@ d a t i n,o d a t i n,50.00,50.00,6,3,3,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@95/even1259_w014194
+even1259_w014198,even1259_IIT,k @ t @ j @ u l g u tS o: n d_j @ N k i: n @ n_j o k @ f,k @ k @ u G t a m i n d_j i n @ n a: k @ l,k @ t @ l u tS a n_j i: N k i n u n_j a k @ w,60.00,48.00,25,10,7,5,5,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@100/even1259_w014198
+even1259_w014203,even1259_IIT,b i h i m b i h u j u k u k o: n b i tS o: w,i r r @ k @ k u k a n b i tS o,b i k i b i h u u p u k a n b i tS a,61.90,33.33,21,7,4,6,3,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@105/even1259_w014203
+even1259_w014211,even1259_IIT,u m n o:,b u n m a,h u m n a,100.00,50.00,4,3,1,0,0,1,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@105/even1259_w014211
+even1259_w014213,even1259_IIT,u l g u tS o: n d_j @ r @ n,u G u tS a n d_j @ r @ n,u l g u tS a n d_j @ r @ n,25.00,8.33,12,2,1,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@110/even1259_w014213
+even1259_w014216,even1259_IIT,n_j i m N a k a: n l i e: k u n l i,n_j i n N a k a n n @ k u n @,n_j i m N a k a n l @ k u n l i,43.75,18.75,16,5,2,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@110/even1259_w014216
+even1259_w014219,even1259_IIT,n u N a r t } n,@ r t @ @,n o r t @ n,75.00,50.00,8,3,2,3,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@110/even1259_w014219
+even1259_w014222,even1259_IIT,tS i p i tS a,t i b i tS a,t i p i tS a,33.33,16.67,6,2,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@115/even1259_w014222
+even1259_w014224,even1259_IIT,k i N g i t,k i n N k t,k i N g i t,50.00,0.00,6,3,0,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@115/even1259_w014224
+even1259_w014228,even1259_IIT,m i t k i t,i t k i:,m i t k i:,50.00,33.33,6,1,1,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@115/even1259_w014228
+even1259_w014230,even1259_IIT,b i r k @ h @ g d },i r k @ h @ d @,b i r k @ h @ g d i,30.00,10.00,10,1,1,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@115/even1259_w014230
+even1259_w014234,even1259_IIT,@ n l @ o,@ g u n u,@ n u l u,80.00,60.00,5,4,3,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@120/even1259_w014234
+even1259_w014238,even1259_IIT,n o n o n,b a n n,n o: n,60.00,60.00,5,2,1,1,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@120/even1259_w014238
+even1259_w014240,even1259_IIT,n u N a n,a N a n,n u N a n,40.00,0.00,5,1,0,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@120/even1259_w014240
+even1259_w014242,even1259_IIT,@ N k i: t } n,@ n g i k @ n,@ N k i: t a n,71.43,14.29,7,5,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@125/even1259_w014242
+even1259_w014245,even1259_IIT,h a: r @,h a: r @,h a r @,0.00,25.00,4,0,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@125/even1259_w014245
+even1259_w014247,even1259_IIT,e: k u r t a r b i tS o: t } n,@ k u r t a b i tS a t i n,@ k u r t a r b i tS a t i n,28.57,21.43,14,3,3,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@125/even1259_w014247
+even1259_w014252,even1259_IIT,g u n d_j @ r @ n d_j u: d u:,n d @ r @ l d u: d u:,g u n d_j @ r @ n d_j d u:,41.67,8.33,12,3,0,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@125/even1259_w014252
+even1259_w014256,even1259_IIT,i l @ l,l @,i l @ w,50.00,25.00,4,0,1,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@130/even1259_w014256
+even1259_w014258,even1259_IIT,e: k u k a: k u n m @ l g u n d_j @ r @ n,@ k u k a: k u w @ l k u n @ r n m i n,i k u k a: a k u n m a l g u n_j d_j @ r @ n,42.11,21.05,19,4,3,2,0,2,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@130/even1259_w014258
+even1259_w014261,even1259_IIT,h @ l @ m @,h @ l @ m,h @ l @ m @,16.67,0.00,6,0,0,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@130/even1259_w014261
+even1259_w014264,even1259_IIT,d o: r @ n h @ g d } m @ m @,d u w @ l @ h @ d @ m @ i n,d o: r @ n h @ d i m a m i,57.14,28.57,14,6,3,1,1,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@135/even1259_w014264
+even1259_w014267,even1259_IIT,g i r g i n a d_j a n a,g i r k i: m @ d_j @ m @,g i r k i: n a d_j a n @,63.64,27.27,11,7,3,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@135/even1259_w014267
+even1259_w014269,even1259_IIT,d_j u w u n b u r u r @ n,d_j u u n b g N u n,d_j o u n b u r u r @ n,41.67,16.67,12,2,1,3,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@135/even1259_w014269
+even1259_w014274,even1259_IIT,@ tS @ n_j i: w @ d @: w a: r @,@ tS i n w @ d @ w a r,@ tS @ n_j i: w @ d a w a r @,46.15,15.38,13,4,2,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@140/even1259_w014274
+even1259_w014278,even1259_IIT,d_j u:,d_j u,d_j u,50.00,50.00,2,1,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@140/even1259_w014278
+even1259_w014280,even1259_IIT,n u N a r d u l a: t } n o j o l @: t } n b u r u r @ n,N o: d u l o t i b @ l a t n b u r u l n,n o: r d u l a t n o: j @ l a t i n b u r u r n,51.85,37.04,27,7,6,7,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@140/even1259_w014280
+even1259_w014284,even1259_IIT,h o: m a m a t,o o: m u m @ t,h o: o m a m a t,42.86,14.29,7,3,0,0,0,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@145/even1259_w014284
+even1259_w014288,even1259_IIT,g u n d_j @ r @ n,k i d_j @ r i n,g u n d_j @ r @ n,50.00,0.00,8,3,0,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@145/even1259_w014288
+even1259_w014290,even1259_IIT,N @: l @ t tS @ p k i: l j u: d a: w @ r t u l i s k i:,N o: l a t @ p k n i l d a w a r t u s k i:,N o: l @ tS @ p p l w u d a w @ r t u l i s k i:,44.00,28.00,25,7,5,4,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@145/even1259_w014290
+even1259_w014294,even1259_IIT,t u g h u k u l @: d_j @ r @,h u k u l o d @ r,h u k u l o: d_j @ r @,46.15,30.77,13,2,1,4,3,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@150/even1259_w014294
+even1259_w014298,even1259_IIT,t a r i N i t } n,t @ r i s @ n,t a r i N i t @ n,55.56,11.11,9,3,1,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@150/even1259_w014298
+even1259_w014302,even1259_IIT,u w i: r i w r @ n,u l @ r @ @ n,u G @ r i w r @ n,55.56,22.22,9,3,2,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@150/even1259_w014302
+even1259_w014304,even1259_IIT,d @ G i l l @ n,b i m @ n,d @ i l l @ n,62.50,12.50,8,2,0,3,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@155/even1259_w014304
+even1259_w014307,even1259_IIT,@ n_j o k @ n u n u l g u tS @: m a: t tS @ m,@ n a k @ g g g u tS a m a t @ m,@ n_j a k o n u n g u t a m a t tS u,50.00,45.00,20,6,6,4,3,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@155/even1259_w014307
+even1259_w014311,even1259_IIT,@ n_j o k @ f,n o k @,@ n_j o k @ w u,50.00,33.33,6,1,1,2,0,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@160/even1259_w014311
+even1259_w014314,even1259_IIT,a tS i n o: tS a: n,a tS u m u o,a tS i n o: tS a,75.00,25.00,8,4,1,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@160/even1259_w014314
+even1259_w014317,even1259_IIT,g u n d_j @ m,g u n d @,g u n d_j @ m,33.33,0.00,6,1,0,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@160/even1259_w014317
+even1259_w014319,even1259_IIT,t a r,t a r,t @ r @,0.00,66.67,3,0,1,0,0,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@165/even1259_w014319
+even1259_w014321,even1259_IIT,@ n l @ o b i r k @ a w a d } w a l t a r e l k a,g @ g @ r k @ G @ d @ u k @ r i N k,N u l @: w u b i r k a w a d u: w u l t a r i l k @,72.00,40.00,25,11,8,7,1,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@165/even1259_w014321
+even1259_w014326,even1259_IIT,n u N a n g u n d_j @ r @ n,h u n @ n i,t a g u n @,76.92,61.54,13,3,1,7,7,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@165/even1259_w014326
+even1259_w014329,even1259_IIT,b i r k @,b i r k @,b i r k a,0.00,20.00,5,0,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@165/even1259_w014329
+even1259_w014332,even1259_IIT,n o n o n r a n_j S @ k a g u n i N k i: t } n,a m @ b @ r a tS @ s k n_j i n k i t u n,n u n u n @ r a n i s_j i k @ k u n_j i N k i: t i n,68.18,50.00,22,12,9,3,0,0,2,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@170/even1259_w014332
+even1259_w014336,even1259_IIT,k i N g i t,t k i n k i t,k i N g i t,50.00,0.00,6,2,0,0,0,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@170/even1259_w014336
+even1259_w014340,even1259_IIT,h @ l @ m @ k @: k u n,h @ l @ m u k o l k,h @ l @ m @ k o: k o,45.45,27.27,11,4,2,1,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LF_1@175/even1259_w014340
+even1259_w014353,even1259_IIT,t @ w l a: h i d_j @ tS a: w u n,t o l a: tS o w @,t @ l a: j @ tS a w @ n,64.29,42.86,14,3,3,6,3,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@0/even1259_w014353
+even1259_w014355,even1259_IIT,d_j u r a n N a n_j i: l,d_j @ r @ N a i,d_j u r @ n N a n_j i l,60.00,20.00,10,3,2,3,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@0/even1259_w014355
+even1259_w014358,even1259_IIT,a N @,[],l a N i,100.00,66.67,3,0,1,3,0,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@0/even1259_w014358
+even1259_w014362,even1259_IIT,a n N a n_j i: l,@ n N @ n_j @,a n N a n i:,57.14,28.57,7,3,1,1,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@5/even1259_w014362
+even1259_w014364,even1259_IIT,N @ n @ r @,n i m @ r @,N i n @ r @,50.00,16.67,6,3,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@5/even1259_w014364
+even1259_w014366,even1259_IIT,@ r t } k i:,@ r t u t i,@ r t u k i:,50.00,16.67,6,3,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@5/even1259_w014366
+even1259_w014370,even1259_IIT,d_j u r N @ n @ r @ w,d_j u r n @ n @ r u k,d_j u r u N n @ r @ f,30.00,30.00,10,3,3,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@5/even1259_w014370
+even1259_w014373,even1259_IIT,t @ w l a: d_j @ r @ w h o k t o d u: i tS @ r @ w,t o l o i r h a p @ d u: b i tS o r u f,t a l a d @ r @ h @ k t @ a d u: i tS @ r @ f,65.22,39.13,23,9,6,5,2,1,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@10/even1259_w014373
+even1259_w014381,even1259_IIT,s_j i s t r a w,s i r t,s_j i t r a,71.43,28.57,7,2,0,3,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@10/even1259_w014381
+even1259_w014383,even1259_IIT,k a t_j a @ s_j i: k o: t k o: n n u N a n a tS i n o tS a,k a tS a b i s k @ r k @ m u m a: tS i G tS @,k a tS @ s u k o k o n n u n a tS u n o: tS a,64.00,44.00,25,12,7,4,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@15/even1259_w014383
+even1259_w014389,even1259_IIT,n u N a n,n o n,n o: n,60.00,60.00,5,1,1,2,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@15/even1259_w014389
+even1259_w014391,even1259_IIT,n o n o n i tS @ r @ n,m @ n @ N i tS @ r @ m,n n a n N i tS @ r @ n,45.45,27.27,11,5,1,0,1,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@15/even1259_w014391
+even1259_w014394,even1259_IIT,g u n d_j @ r @ n,g u n d_j @ r @ n,g u n d_j @ r @ n,0.00,0.00,8,0,0,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@15/even1259_w014394
+even1259_w014396,even1259_IIT,t i: n_j i w @ tS a: w u: d u: N @ n @ d_j @ tS o: w u n a tS i n b i tS o: n @ d u: m u g d @ k o: n e: d u k o r a n m u g d @ k o: n,t i n_j @ @ tS a @ d g n @ tS a l l a: t i n b i tS o n @ d u m u g d u k @ @ d u g u: r u n d u k @ n,t n_j i: w @ tS a w @ d u N u n @ i tS a w u n a tS i n b i tS a n u d u m @ g d u k @ n i d u k u r u n m u g d u k @ n,52.54,33.90,59,20,18,11,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@20/even1259_w014396
+even1259_w014408,even1259_IIT,b i,b i,b i,0.00,0.00,2,0,0,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@25/even1259_w014408
+even1259_w014410,even1259_IIT,d a G a m,d a m,d o: m,40.00,60.00,5,0,1,2,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@25/even1259_w014410
+even1259_w014412,even1259_IIT,i tS @ m,i tS o,i tS @ m,50.00,0.00,4,1,0,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@25/even1259_w014412
+even1259_w014415,even1259_IIT,t @ G @ t tS @ r @ n,t @ N t a r o n,t u @ t tS @ r @ n,50.00,20.00,10,3,1,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@25/even1259_w014415
+even1259_w014421,even1259_IIT,h u k t } l l @ m u n t } k i:,@ k t @ n a N @ l n t i k i,h u k t } i l l @ m u n t i k i:,66.67,13.33,15,9,1,1,0,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@30/even1259_w014421
+even1259_w014425,even1259_IIT,t @ G @ t tS @ r @ n,t @ t t @ r @ @ n,t @: t tS @ r @ n,40.00,30.00,10,1,1,2,2,1,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@30/even1259_w014425
+even1259_w014427,even1259_IIT,i tS @ tS @ l i m a j a m a m a t,i tS @ t i l m a j u m @ n,tS @ t i l @ m a j a m u m a t,50.00,31.25,16,5,4,3,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@35/even1259_w014427
+even1259_w014432,even1259_IIT,u p k a tS i n,u k a tS i n,u k @ t i,14.29,57.14,7,0,2,1,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@35/even1259_w014432
+even1259_w014435,even1259_IIT,a N @ g a r,N i g a r,a N i d a r,33.33,33.33,6,1,2,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@35/even1259_w014435
+even1259_w014438,even1259_IIT,@ tS @ d_j @ g d @: @ r @ b i r @,@ tS i i @ k @ G r @ g @ r,@ tS @ d_j @ b d @: @ r @ b i r @,60.00,6.67,15,7,1,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@40/even1259_w014438
+even1259_w014444,even1259_IIT,b i r @ k i n t a r m u g d @ k o: n,d @ r @ k i n d @ m u n d u k @ n,b i r @ k i n t a m @ g d u k @ n,44.44,22.22,18,7,3,1,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@40/even1259_w014444
+even1259_w014450,even1259_IIT,tS u: k a l,s_j u k @ t,tS u k @ l,80.00,40.00,5,4,2,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@45/even1259_w014450
+even1259_w014455,even1259_IIT,e: k u n d a: @ tS @,i k u n b @ l tS @ l,j @ k u n d @ tS a,55.56,44.44,9,4,2,0,1,1,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@45/even1259_w014455
+even1259_w014458,even1259_IIT,i tS @ tS @ l i m,i t i t i n,i d_j @ d_j i n m,75.00,62.50,8,4,4,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@45/even1259_w014458
+even1259_w014460,even1259_IIT,a j a m a m a t,a m @ t,a m @ t,62.50,62.50,8,1,1,4,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@45/even1259_w014460
+even1259_w014462,even1259_IIT,n u N a n m u n t } k i: i tS @ t tS @ n @ h e: r i n h o: m n a d_j a r a t u G @,n @ n n n k @ t i t i t i m @ h i d_j @ g u: l l @ t a r @ t i,n a n m u n t i k i: t i t tS @ n i h e r i n u N n a d_j a r @ t u,73.68,36.84,38,20,8,8,6,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@50/even1259_w014462
+even1259_w014471,even1259_IIT,o r e: l l a w,o @ r i l @,o r e l l @,71.43,42.86,7,4,2,1,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@50/even1259_w014471
+even1259_w014473,even1259_IIT,a N @ k a l a k a tS a: n,@ N @ k a: k a tS a b n,a N i k @ l @ k @ tS a n,50.00,41.67,12,5,5,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@55/even1259_w014473
+even1259_w014476,even1259_IIT,b i tS o: n m u n N i: t a s,b i tS a b u n n i k a: s,b i tS a n m u n N i t a s,53.85,15.38,13,6,2,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@55/even1259_w014476
+even1259_w014480,even1259_IIT,t a r k a: k u n d_j i a N i l l a w,t a r k a k u n d_j @ a N i l a w o,t a r k a k u n d_j @ a N i l l @ w @,23.53,23.53,17,2,3,1,0,1,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@55/even1259_w014480
+even1259_w014483,even1259_IIT,a r a k u k a: n a m a s k i:,@ a r a k u k a: n N a m a,a r @ k u k a n a m a s_j i n,35.71,35.71,14,0,5,3,0,2,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@60/even1259_w014483
+even1259_w014486,even1259_IIT,o r e: d_j a n a l,@ r d_j @ n @,o r i d_j @ n @,62.50,50.00,8,3,3,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@60/even1259_w014486
+even1259_w014490,even1259_IIT,n u N a n t @ G @ t m @ t a d u: @ m @: n m u tS o: n t @ G @ t tS @ tS o: n,n o t @ G @ @ d @ d o: l a: m @ tS a d t @ tS t a n,n o: n t @ @ t m @ t @ d o: m a n m u tS a n t @ t tS a n,62.86,40.00,35,11,6,11,8,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@60/even1259_w014490
+even1259_w014496,even1259_IIT,@ tS @,@ tS o:,@ tS a,33.33,33.33,3,1,1,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@65/even1259_w014496
+even1259_w014498,even1259_IIT,@ tS @ h u k t } l l @ m u n @ a h a h i n @,@ t u h @ k @ l @ g n a k @ k i,@ d_j @ h u p t @ l n @ m u n a h @ k i n,63.64,36.36,22,8,6,6,2,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@65/even1259_w014498
+even1259_w014504,even1259_IIT,t u k s a: d_j a r a w,s u s a a r o,t u f s @ d_j @ r a w,60.00,30.00,10,3,3,3,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@65/even1259_w014504
+even1259_w014508,even1259_IIT,@ r p o r t a l a: @ m @ l l @ w,@ s k u r t @ l @ w u l @,@ r p o r t @ l a: @ m @ l l @ w,56.25,6.25,16,6,1,3,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@70/even1259_w014508
+even1259_w014514,even1259_IIT,d @ G @ l i l l @ n,@ j @ N a n,d @ l i l @ n,70.00,30.00,10,3,0,4,3,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@70/even1259_w014514
+even1259_w014516,even1259_IIT,g u d_j @ l,u d_j @,g u d_j @ l,40.00,0.00,5,0,0,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@70/even1259_w014516
+even1259_w014520,even1259_IIT,i tS @ r @ w l u tS a m n_j i: l g i r k u d_j a r a,a @ r @ G @ t a r d_j i g a r k u d_j a r @,i tS @ r @ l u tS @ m n_j i l g i r k u d_j @ r @,52.17,21.74,23,9,4,3,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@75/even1259_w014520
+even1259_w014524,even1259_IIT,g r i b i l w a t a: p d_j a r a,g @ r b i @ t a N tS a r,d @ r i b i l w u t a m d_j a r,60.00,40.00,15,6,4,3,1,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@75/even1259_w014524
+even1259_w014529,even1259_IIT,t a r,t a,t a,33.33,33.33,3,0,0,1,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@80/even1259_w014529
+even1259_w014532,even1259_IIT,u m n o: i tS @ tS o: w,u n l a i t @ t a n,o N n o: i tS @ tS a w,70.00,30.00,10,7,3,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@80/even1259_w014532
+even1259_w014535,even1259_IIT,h a b @ l t u G @,h o: w @ t @ @,h a: b a s t u n,55.56,55.56,9,3,4,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@80/even1259_w014535
+even1259_w014540,even1259_IIT,a m o: t i: l w a k @,a g o d o: l o k @,a m o: t i l w @ k @,60.00,20.00,10,5,2,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@85/even1259_w014540
+even1259_w014544,even1259_IIT,t u G i l a: w @ l N @ n @ d_j @ n @ i tS @ N n @ m,d o: j a: l a a d @ w @ d_j a u a n,t u: i l a: n @ n a d_j @ m i d_j @ N n @ m,79.17,41.67,24,11,5,8,5,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@85/even1259_w014544
+even1259_w014551,even1259_IIT,t e: t e: t k i: N @ n @ d_j @ tS a: w u n m o: t i: l w a i tS @ tS a: w u n,d a d a n u r o: l o l o z a: o d u u t @ t o N @ n,t u t @ t k N i n i tS a w u n m o: t i l l u tS i tS a w u n,87.88,42.42,33,21,10,8,4,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@90/even1259_w014551
+even1259_w014556,even1259_IIT,d_j u r h u t @ l i n,j o r l h t @ j i n,d_j u r h u t @ l i n,50.00,0.00,10,5,0,0,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@90/even1259_w014556
+even1259_w014560,even1259_IIT,g e: w a m o: t i: w a,@ w @ u t @ k,g @ w a m o: t w @,80.00,30.00,10,5,2,3,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@90/even1259_w014560
+even1259_w014564,even1259_IIT,u m u k o: n h u t @ n,m u k o g u t @ n,u m u k o n h u t @ n,36.36,9.09,11,2,1,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@95/even1259_w014564
+even1259_w014569,even1259_IIT,h u j u k u k o: n g e: i g d_j a m a k a: n a g i l k @,h u n k u k o n b i t tS @ m a k a N a g i l k u:,h u j u k u k a n g i i k d_j @ m a k a n a N i l k u:,42.31,26.92,26,9,7,2,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@95/even1259_w014569
+even1259_w014576,even1259_IIT,o tS a l,@ tS @,o tS a s,75.00,25.00,4,2,1,1,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@100/even1259_w014576
+even1259_w014578,even1259_IIT,m u: d u:,g d u:,m d u:,50.00,25.00,4,1,0,1,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@100/even1259_w014578
+even1259_w014581,even1259_IIT,@ r k @ a N @,@ r k @ i n,@ r k o: N i,42.86,42.86,7,2,2,1,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@100/even1259_w014581
+even1259_w014584,even1259_IIT,i r g @ k t @ l d u k t @ G @ t tS @ tS o: t } n,i r g @ r p u l d u k t u t i t a t,i r g @ k t a l d u k t u l i t i tS a t a n,52.17,34.78,23,7,7,5,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@100/even1259_w014584
+even1259_w014587,even1259_IIT,@ p k i: l @ l a: d o: h u r u r @,@ k i t a o d u r @,@ f k i: l i l a: d u h u r u r @,62.50,18.75,16,4,3,6,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@105/even1259_w014587
+even1259_w014592,even1259_IIT,@ N n @ r @ w t a r g a tS i r a w a: r @,m @ r k a g @ t u r o l a: r @,u N n @ r u w t a r g @ t i r @ w a r @,60.00,30.00,20,7,6,5,0,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@105/even1259_w014592
+even1259_w014597,even1259_IIT,b a l d } d_j a k t } n @ n_j i n t } n u k u b d_j @ G i n,b @ d u d_j @ t i g u n t k u k k i n,w a l d u d_j @ k t i n o: N i n t i n u u k u b d_j i,62.96,40.74,27,8,7,9,3,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@110/even1259_w014597
+even1259_w014604,even1259_IIT,u m n o: k o: n,n o k @ n,u n o: k a n,57.14,28.57,7,2,1,2,1,0,0,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@115/even1259_w014604
+even1259_w014606,even1259_IIT,m a N i: w a i tS @ m i,m u m i i l k i n n,m a n N i w a i tS i m i,90.91,27.27,11,9,2,1,0,0,1,doreco_even1259_2016_Yerbogachyon_TsurkanII_LR2@115/even1259_w014606

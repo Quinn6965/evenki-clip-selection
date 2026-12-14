@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "revision": "8b89364cf8d6cfaa8474281f545f7044c83ef1a0",
+  "language": "even1259",
+  "table_sha256": {
+    "contributions.csv": "50f714244f5f624de3722201737e8b5499413fdb5e1d347c9488d3b636377cda",
+    "media.csv": "16895544b39e2964a6afcb0f8f3f7a0bff07a20e9d24162ac94b674b56c8ca3b",
+    "phones.csv.zip": "3d0b7de97850011e178bde3a19c5f7c23847b02c256ccc726a67548e5d4e88ee",
+    "words.csv.zip": "d20f0c4bad087235922f54fefecc6a7a845f9f89f44ab6f776ba12aeb6ff6a6f"
+  },
+  "corpus_citation": "Kazakevich, Olga and Klyachko, Elena. 2024. Evenki DoReCo dataset. In Seifart, Frank, Ludger Paschen and Matthew Stave (eds.). Language Documentation Reference Corpus (DoReCo) 2.0. Berlin & Lyon: Leibniz-Zentrum Allgemeine Sprachwissenschaft & laboratoire Dynamique Du Langage (UMR5596, CNRS & Université Lyon 2). https://doreco.huma-num.fr/languages/even1259. DOI:10.34847/nkl.5e0d27cu",
+  "annotation_license": "CC BY",
+  "audio_license": "CC BY",
+  "split_seed": 300,
+  "recordings": 36,
+  "speakers": 23,
+  "recording_counts": {
+    "train": 21,
+    "dev": 7,
+    "test": 8
+  },
+  "total_wav_seconds": 10764.370501133786,
+  "phones": 54383,
+  "symbols": 41,
+  "phone_counts": {
+    "train": 38039,
+    "dev": 6371,
+    "test": 9973
+  },
+  "phone_seconds": 4477.17,
+  "out_of_bounds": 0,
+  "duplicate_pcm": 0,
+  "overlapping_interval_pairs": []
+}
